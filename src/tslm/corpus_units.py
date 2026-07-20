@@ -243,17 +243,21 @@ def _pair_sequential(rows: list[EncodedRow], domain: str) -> list[UnitSpec]:
 
 
 def build_unit_specs(
-    records: Iterable[Mapping[str, Any]], backend: Tokenizer, sequence_length: int
+    records: Iterable[Mapping[str, Any]],
+    backend: Tokenizer,
+    sequence_length: int,
+    *,
+    split: str = "train",
 ) -> list[UnitSpec]:
-    train = [record for record in records if record["split"] == "train"]
-    by_id = {record["record_id"]: record for record in train}
+    selected = [record for record in records if record["split"] == split]
+    by_id = {record["record_id"]: record for record in selected}
     units: list[UnitSpec] = []
     for domain in ("general_english_natural", "code"):
         rows: list[EncodedRow] = []
         for record in sorted(
             (
                 item
-                for item in train
+                for item in selected
                 if DOMAIN_FOR_FAMILY[item["semantic_family"]] == domain
             ),
             key=lambda item: item["record_id"],
@@ -267,7 +271,7 @@ def build_unit_specs(
         ("exodus_orbit_worlds", set(ORBIT_FAMILIES)),
     ):
         domain_records = [
-            item for item in train if item["semantic_family"] in families
+            item for item in selected if item["semantic_family"] in families
         ]
         groups: dict[str, list[Mapping[str, Any]]] = {}
         for record in domain_records:
@@ -339,7 +343,7 @@ def build_unit_specs(
                         "intervention",
                     )
                 )
-    if set(by_id) != {record["record_id"] for record in train}:
+    if set(by_id) != {record["record_id"] for record in selected}:
         raise AssertionError("Train record index changed during unit construction")
     return units
 

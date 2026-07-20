@@ -70,6 +70,20 @@ def training_step(
     output = model(input_ids)
     result = compute_objective(output, objective_batch, objective_config)
     result.total.backward()
+    auxiliary_gradient_norms: dict[str, float] = {}
+    for scope, module in (
+        ("verifier_head", model.verifier_head),
+        ("tension_head", model.tension_head),
+    ):
+        if module is None:
+            continue
+        squared = sum(
+            float(parameter.grad.detach().float().square().sum())
+            for parameter in module.parameters()
+            if parameter.grad is not None
+        )
+        metrics_name = f"gradient_norm_{scope}"
+        auxiliary_gradient_norms[metrics_name] = squared**0.5
     gradient_norm = None
     if gradient_clip_norm is not None:
         gradient_norm = float(
@@ -77,6 +91,7 @@ def training_step(
         )
     optimizer.step()
     metrics = result.metrics()
+    metrics.update(auxiliary_gradient_norms)
     if gradient_norm is not None:
         metrics["gradient_norm_before_clip"] = gradient_norm
     metrics["learning_rate"] = float(optimizer.param_groups[0]["lr"])
