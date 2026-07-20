@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://boggersthefish.github.io/ts-lm-genesis/corpus_record_v1.schema.json",
+  "title": "TS-LM Genesis corpus record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "record_id", "text", "source", "source_revision",
+    "licence", "content_hash", "natural_generated", "semantic_family",
+    "split", "leakage_group", "semantic_task_id", "orbit_id",
+    "transformation_type", "symbol_palette", "verifier", "intervention_type",
+    "target_labels", "pair_links"
+  ],
+  "properties": {
+    "schema_version": {"const": "tslm.corpus_record.v1"},
+    "record_id": {"type": "string", "minLength": 1},
+    "text": {"type": "string", "minLength": 1},
+    "source": {"type": "string", "minLength": 1},
+    "source_revision": {"type": "string", "minLength": 1},
+    "licence": {"type": "string", "minLength": 1},
+    "content_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "natural_generated": {"enum": ["natural", "generated"]},
+    "semantic_family": {"type": "string", "minLength": 1},
+    "split": {"enum": ["train", "validation", "test"]},
+    "leakage_group": {"type": "string", "minLength": 1},
+    "semantic_task_id": {"type": ["string", "null"]},
+    "orbit_id": {"type": ["string", "null"]},
+    "transformation_type": {"type": ["string", "null"]},
+    "symbol_palette": {"type": ["string", "null"]},
+    "verifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identity", "version", "result", "schema_valid", "expected_answer", "candidate_answer"],
+      "properties": {
+        "identity": {"type": ["string", "null"]},
+        "version": {"type": ["string", "null"]},
+        "result": {"enum": ["correct", "incorrect", "schema_invalid", "not_applicable"]},
+        "schema_valid": {"type": ["boolean", "null"]},
+        "expected_answer": {"type": ["string", "null"]},
+        "candidate_answer": {"type": ["string", "null"]}
+      }
+    },
+    "intervention_type": {"enum": ["none", "direct", "cheap_decomposition", "repair", "regression", "schema_control"]},
+    "target_labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verifier_class", "tension", "relation", "response_schema", "answer_polarity"],
+      "properties": {
+        "verifier_class": {"type": ["integer", "null"], "minimum": 0, "maximum": 2},
+        "tension": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "relation": {"enum": ["not_applicable", "stable", "repair", "regression"]},
+        "response_schema": {"enum": ["natural_text", "bare_json", "invalid_candidate"]},
+        "answer_polarity": {"type": ["string", "null"]}
+      }
+    },
+    "pair_links": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["orbit_partner_ids", "decomposition_partner_ids"],
+      "properties": {
+        "orbit_partner_ids": {"type": "array", "items": {"type": "string"}},
+        "decomposition_partner_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

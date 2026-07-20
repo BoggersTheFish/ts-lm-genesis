@@ -1,0 +1,128 @@
+{
+  "schema_version": "tslm.corpus_build.v1",
+  "config_name": "genesis_corpus_v1",
+  "frozen": true,
+  "seed": 20260721,
+  "planned_manifest_path": "data/manifests/genesis_corpus_v1.json",
+  "planned_manifest_sha256": "fe67104177a5803901a484d404cb140b753d79a48ff8e7d1ba37adcdff2648b7",
+  "external_source_root": "/mnt/ts-data/tslm-genesis/dataset-v1/sources",
+  "licence_policy": {
+    "allow": ["CC0-1.0", "CC0-1.0 AND Public-Domain"],
+    "reject": ["NOASSERTION", "unknown", "conflicting", "unverifiable"]
+  },
+  "natural_sources": [
+    {
+      "source_id": "standardebooks-pride-and-prejudice",
+      "repository": "https://github.com/standardebooks/jane-austen_pride-and-prejudice.git",
+      "revision": "59e21f2da09be16b2bdf0bb9a94ce7911452ee55"
+    },
+    {
+      "source_id": "standardebooks-alice",
+      "repository": "https://github.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland.git",
+      "revision": "dfe3e6099b7633b729bec1ce65a66997c515c845"
+    },
+    {
+      "source_id": "standardebooks-christmas-carol",
+      "repository": "https://github.com/standardebooks/charles-dickens_a-christmas-carol.git",
+      "revision": "272fb8e4d872d0be6a1fb500568cfd3a57da7892"
+    },
+    {
+      "source_id": "standardebooks-sherlock-holmes",
+      "repository": "https://github.com/standardebooks/arthur-conan-doyle_the-adventures-of-sherlock-holmes.git",
+      "revision": "2b42e83045d122bc5489f60cc4e6ccf3256640db"
+    }
+  ],
+  "natural_processing": {
+    "include_glob": "src/epub/text/*.xhtml",
+    "exclude_name_fragments": ["colophon", "imprint", "titlepage", "halftitlepage", "uncopyright", "toc"],
+    "minimum_paragraph_characters": 80,
+    "maximum_chunk_characters": 900,
+    "near_duplicate_word_shingle_size": 5,
+    "near_duplicate_jaccard_threshold": 0.9
+  },
+  "generated_counts": {
+    "code_semantic_tasks": 1200,
+    "mathematics_semantic_tasks": 1200,
+    "tslc_semantic_tasks": 800,
+    "orbit_semantic_tasks_per_family": 160
+  },
+  "orbit_families": [
+    "boolean_dag",
+    "deterministic_fsm",
+    "typed_stack_machine",
+    "modular_chain",
+    "labelled_graph",
+    "finite_constraint"
+  ],
+  "split": {
+    "hash": "sha256",
+    "modulus": 10,
+    "test_residues": [0, 1],
+    "validation_residues": [2],
+    "train_residues": [3, 4, 5, 6, 7, 8, 9],
+    "held_out_family_forced_test": "finite_constraint"
+  },
+  "transformations": {
+    "train": ["canonical", "lexical_contrast"],
+    "held_out": ["structural_contrast", "adjudicator"],
+    "train_palettes": ["identity", "palette_a"],
+    "held_out_palettes": ["palette_b", "generated_palette_holdout_v1"]
+  },
+  "persistent_training_mixture_by_tokens": {
+    "general_english_natural": 0.4,
+    "code": 0.15,
+    "mathematics": 0.15,
+    "tslc": 0.1,
+    "exodus_orbit_worlds": 0.2
+  },
+  "generated_licence": "CC0-1.0",
+  "response_contract": {
+    "version": "genesis_bare_json_v1",
+    "fields": ["answer", "support"],
+    "support_values": ["accept", "reject"],
+    "strict_no_markdown": true
+  },
+  "verifier_classes": {
+    "supported_correct": 0,
+    "unsupported_or_incorrect": 1,
+    "schema_invalid": 2
+  },
+  "tokenizer": {
+    "vocab_size": 4096,
+    "model": "BPE",
+    "unk_token": "[UNK]",
+    "normalizer": "NFC",
+    "pre_tokenizer": "ByteLevel(add_prefix_space=false,use_regex=true)",
+    "decoder": "ByteLevel",
+    "min_frequency": 1,
+    "special_tokens": ["[PAD]", "[UNK]", "[BOS]", "[EOS]", "[SEP]"]
+  },
+  "tokenized_units": {
+    "sequence_length": 256,
+    "rows_per_unit": 2,
+    "pad_label": -100,
+    "domain_schedule_period": 20,
+    "domain_slots": {
+      "general_english_natural": 8,
+      "code": 3,
+      "mathematics": 3,
+      "tslc": 2,
+      "exodus_orbit_worlds": 4
+    }
+  },
+  "evaluation_sample": {
+    "semantic_tasks_per_nonheldout_family": 16,
+    "finite_constraint_tasks": 32,
+    "selection": "lowest_sha256_semantic_task_ids_in_test_split"
+  },
+  "outputs": {
+    "artifact_root": "artifacts/dataset_v1",
+    "train": "artifacts/dataset_v1/corpus/train.jsonl",
+    "validation": "artifacts/dataset_v1/corpus/validation.jsonl",
+    "test": "artifacts/dataset_v1/corpus/test.jsonl",
+    "semantic_tasks": "artifacts/dataset_v1/semantic_tasks.jsonl",
+    "exclusions": "artifacts/dataset_v1/exclusion_ledger.jsonl",
+    "tokenizer": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+    "units": "artifacts/dataset_v1/tokenized/units.npz"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "tslm.corpus_manifest.v1",
+  "manifest_revision": 0,
+  "release_state": "planned_preconstruction",
+  "corpus_id": "genesis-corpus-v1",
+  "sealed_parent_commit": "23109afa51e3fbd2b59ad316680d7cd528d8cda6",
+  "record_schema": "schemas/corpus_record_v1.schema.json",
+  "licence_policy": {
+    "accepted": ["CC0-1.0", "CC0-1.0 AND Public-Domain"],
+    "rejected": ["NOASSERTION", "unknown", "conflicting", "unverifiable"],
+    "formal_training_requires_allowed_true": true
+  },
+  "sources": [
+    {
+      "source_id": "standardebooks-pride-and-prejudice",
+      "kind": "natural_english",
+      "repository": "https://github.com/standardebooks/jane-austen_pride-and-prejudice.git",
+      "revision": "59e21f2da09be16b2bdf0bb9a94ce7911452ee55",
+      "paths": ["src/epub/text/*.xhtml"],
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "author_death_year": 1817,
+      "allowed": true
+    },
+    {
+      "source_id": "standardebooks-alice",
+      "kind": "natural_english",
+      "repository": "https://github.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland.git",
+      "revision": "dfe3e6099b7633b729bec1ce65a66997c515c845",
+      "paths": ["src/epub/text/*.xhtml"],
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "author_death_year": 1898,
+      "allowed": true
+    },
+    {
+      "source_id": "standardebooks-christmas-carol",
+      "kind": "natural_english",
+      "repository": "https://github.com/standardebooks/charles-dickens_a-christmas-carol.git",
+      "revision": "272fb8e4d872d0be6a1fb500568cfd3a57da7892",
+      "paths": ["src/epub/text/*.xhtml"],
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "author_death_year": 1870,
+      "allowed": true
+    },
+    {
+      "source_id": "standardebooks-sherlock-holmes",
+      "kind": "natural_english",
+      "repository": "https://github.com/standardebooks/arthur-conan-doyle_the-adventures-of-sherlock-holmes.git",
+      "revision": "2b42e83045d122bc5489f60cc4e6ccf3256640db",
+      "paths": ["src/epub/text/*.xhtml"],
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "author_death_year": 1930,
+      "allowed": true
+    },
+    {
+      "source_id": "genesis-generated-code-v1",
+      "kind": "verified_code",
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "generator_and_frozen_config_hash",
+      "paths": ["generated in construction receipt"],
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "allowed": true
+    },
+    {
+      "source_id": "genesis-generated-mathematics-v1",
+      "kind": "verified_mathematics",
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "generator_and_frozen_config_hash",
+      "paths": ["generated in construction receipt"],
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "allowed": true
+    },
+    {
+      "source_id": "genesis-generated-tslc-v1",
+      "kind": "deterministic_structured_text",
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "generator_and_frozen_config_hash",
+      "paths": ["generated in construction receipt"],
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "allowed": true
+    },
+    {
+      "source_id": "genesis-orbit-v1",
+      "kind": "fresh_verified_semantic_orbits",
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "generator_and_frozen_config_hash",
+      "paths": ["generated in construction receipt"],
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "allowed": true
+    }
+  ],
+  "planned_outputs": {
+    "train": "artifacts/dataset_v1/corpus/train.jsonl",
+    "validation": "artifacts/dataset_v1/corpus/validation.jsonl",
+    "test": "artifacts/dataset_v1/corpus/test.jsonl",
+    "semantic_tasks": "artifacts/dataset_v1/semantic_tasks.jsonl",
+    "tokenizer": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+    "tokenized_units": "artifacts/dataset_v1/tokenized/units.npz",
+    "hashes": null
+  },
+  "lineage": {
+    "next_revision": 1,
+    "rule": "Replace this file only in a separate final-corpus freeze commit; preserve revision 0 in Git history and record its blob/hash."
+  }
+}
