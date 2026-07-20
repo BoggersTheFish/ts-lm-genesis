@@ -1,0 +1,81 @@
+{
+  "schema_version": "tslm.backend_benchmark.v1",
+  "config_name": "backend_shootout_v1",
+  "frozen": true,
+  "seed": 20260720,
+  "device": "cpu",
+  "dtype": "float32",
+  "vocab_size": 4096,
+  "context_length": 256,
+  "sequence_lengths": [128, 256],
+  "batch_size": 2,
+  "torch_threads": 4,
+  "torch_interop_threads": 1,
+  "deterministic_algorithms": true,
+  "warmup_steps": 2,
+  "steady_state_repetitions": 5,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0003,
+    "betas": [0.9, 0.95],
+    "weight_decay": 0.01
+  },
+  "backends": [
+    {
+      "name": "pytorch_cpu_eager",
+      "kind": "eager"
+    },
+    {
+      "name": "pytorch_cpu_compiled",
+      "kind": "compiled",
+      "compiler": "inductor",
+      "mode": "default",
+      "dynamic": false,
+      "fullgraph": false
+    }
+  ],
+  "model_shapes": [
+    {
+      "name": "approx_1m",
+      "d_model": 128,
+      "n_layers": 4,
+      "n_heads": 4,
+      "d_ff": 384,
+      "expected_parameters": 1214720
+    },
+    {
+      "name": "approx_5m",
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 8,
+      "d_ff": 768,
+      "expected_parameters": 5052928
+    },
+    {
+      "name": "approx_10m",
+      "d_model": 320,
+      "n_layers": 8,
+      "n_heads": 8,
+      "d_ff": 960,
+      "expected_parameters": 9595520
+    },
+    {
+      "name": "approx_20m",
+      "d_model": 448,
+      "n_layers": 9,
+      "n_heads": 8,
+      "d_ff": 1344,
+      "expected_parameters": 20030080
+    }
+  ],
+  "numerical_parity": {
+    "loss_absolute_tolerance": 0.00005,
+    "gradient_max_absolute_tolerance": 0.0001,
+    "parameter_max_absolute_tolerance": 0.0001,
+    "gradient_cosine_minimum": 0.9999
+  },
+  "checkpoint": {
+    "include_optimizer": true,
+    "verify_tensor_equality": true
+  }
+}
