@@ -1,0 +1,147 @@
+{
+  "schema_version": "tslm.floor_pilot.v1",
+  "config_name": "genesis_v0_floor_pilot_baseline",
+  "pilot_id": "genesis-v0-floor-pilot-v1",
+  "frozen": true,
+  "executable": true,
+  "arm": "A_next_token_only",
+  "derived_from_config": {
+    "path": "configs/genesis_v0_baseline.json",
+    "sha256": "386ddee3a7991be51cafbf2485dc5000e5f340b9e73ac627bf0e2d5f68960915"
+  },
+  "runner": {
+    "training": "scripts/train_floor_pilot.py",
+    "evaluation": "scripts/evaluate_floor_pilot.py",
+    "commit": "43e5345788bb338ccc095e1d88512fc951ea76b8"
+  },
+  "backend": {
+    "name": "pytorch_cpu_eager",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 4,
+    "torch_interop_threads": 1
+  },
+  "tokenizer": {
+    "kind": "ByteLevel_BPE",
+    "vocab_size": 4096,
+    "path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+    "sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e"
+  },
+  "model": {
+    "vocab_size": 4096,
+    "context_length": 256,
+    "d_model": 256,
+    "n_layers": 6,
+    "n_heads": 8,
+    "d_ff": 768,
+    "dropout": 0.1,
+    "bias": false,
+    "auxiliary_heads": false,
+    "verifier_classes": 3
+  },
+  "parameter_accounting": {
+    "shared": 5052928,
+    "auxiliary": 0,
+    "total": 5052928
+  },
+  "data": {
+    "artifact_root": "artifacts/dataset_v1",
+    "manifest_path": "data/manifests/genesis_corpus_v1.json",
+    "manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+    "units_path": "artifacts/dataset_v1/tokenized/units.npz",
+    "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58",
+    "same_serialized_tokens_for_both_arms": true,
+    "domain_cycle": [
+      "general_english_natural",
+      "code",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "tslc",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "code",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "tslc",
+      "general_english_natural",
+      "code",
+      "mathematics",
+      "exodus_orbit_worlds"
+    ]
+  },
+  "training": {
+    "seed": 101,
+    "tokens": 2097152,
+    "batch_size": 2,
+    "tokens_per_step": 512,
+    "optimizer_steps": 4096,
+    "sample_log_every_steps": 16,
+    "checkpoint_steps": [0, 1024, 2048, 3072, 4096],
+    "resume_probe_after_step": 2048,
+    "checkpoint_root": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-floor-pilot-v1",
+    "primary_checkpoint": "final_step_4096",
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate_peak": 0.0003,
+      "learning_rate_minimum": 0.00003,
+      "warmup_steps": 1024,
+      "schedule": "linear_warmup_cosine_decay",
+      "betas": [0.9, 0.95],
+      "epsilon": 1e-8,
+      "weight_decay": 0.1,
+      "gradient_clip_norm": 1.0
+    }
+  },
+  "objectives": {
+    "next_token_weight": 1.0,
+    "orbit_weight": 0.0,
+    "verifier_weight": 0.0,
+    "tension_weight": 0.0,
+    "decomposition_weight": 0.0
+  },
+  "evaluation": {
+    "split": "validation",
+    "manifest_path": "data/manifests/genesis_v0_floor_pilot_eval_v1.json",
+    "manifest_sha256": "278ee3ecad16127b75d82aabb0f2646eaf24fc872843475a622f7f251ffa7f03",
+    "validation_steps": 40,
+    "semantic_tasks_per_family": {
+      "boolean_dag": 8,
+      "deterministic_fsm": 8,
+      "typed_stack_machine": 8,
+      "modular_chain": 8,
+      "labelled_graph": 8
+    },
+    "lawful_transformations": [
+      "canonical",
+      "lexical_contrast",
+      "structural_contrast",
+      "adjudicator"
+    ],
+    "decomposition_intervention": "cheap_decomposition",
+    "maximum_new_tokens": 32,
+    "exact_parser": "genesis_bare_json_v1",
+    "diagnostic_parser": "genesis_diagnostic_tolerant_v1",
+    "exact_verifier_retained": true,
+    "final_checkpoint_primary": true
+  },
+  "floor_gate": {
+    "maximum_validation_loss_ratio": 0.9,
+    "minimum_validation_loss_improvement": 0.5,
+    "minimum_semantic_response_validity_each_arm": 0.1,
+    "minimum_token_answer_accuracy_each_arm": 0.05,
+    "minimum_meaningful_verifier_tier_any_arm": 0.1,
+    "minimum_auxiliary_gradient_norm": 1e-12,
+    "minimum_auxiliary_probability_std": 0.0001,
+    "require_all_three_verifier_target_classes": true,
+    "require_both_tension_target_classes": true,
+    "require_exact_resume_each_arm": true,
+    "require_no_nan_divergence_or_collapse": true,
+    "formal_runs_blocked_if_any_check_fails": true
+  },
+  "claim_boundary": "Capability-floor and plumbing pilot only; no Genesis objective comparison claim."
+}
