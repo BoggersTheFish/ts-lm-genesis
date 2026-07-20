@@ -1,0 +1,42 @@
+{
+  "genesis-generated-code-v1": {
+    "canonical_record_set_sha256": "32684b59f4ebd12ee0bba38a684641180e66fdd180e7666bf8b66735f3efc2d9",
+    "content_bytes": 378931,
+    "records": 1200
+  },
+  "genesis-generated-mathematics-v1": {
+    "canonical_record_set_sha256": "e499e7597ee8f6fdb2ddf05b0de21a7fe3305b1cf829faf96a6bd1e5a53a59b9",
+    "content_bytes": 306036,
+    "records": 2400
+  },
+  "genesis-generated-tslc-v1": {
+    "canonical_record_set_sha256": "66a1ef40a669d7c2da494bf9586d6889c458a560d2967b13633674b034deaf8b",
+    "content_bytes": 273868,
+    "records": 1600
+  },
+  "genesis-orbit-v1": {
+    "canonical_record_set_sha256": "c0d421c6ee7053098dc00e950ea238bed37040e0afe998f7d754bbfa3c0069de",
+    "content_bytes": 1865295,
+    "records": 5632
+  },
+  "standardebooks-alice": {
+    "canonical_record_set_sha256": "aaff4bed1ed00bf30736a22b62535d733bf6fc80ebcaf3c3acc335c8699b7b6b",
+    "content_bytes": 138294,
+    "records": 182
+  },
+  "standardebooks-christmas-carol": {
+    "canonical_record_set_sha256": "172e64a3c93d9f574ea170e8836fc641adda6ba04ba423aa5415bb22df66a85b",
+    "content_bytes": 148918,
+    "records": 200
+  },
+  "standardebooks-pride-and-prejudice": {
+    "canonical_record_set_sha256": "3ee3a9713c9247b787817fbe1d4e1daf1c1d498e19d85249ec89da27e07ae7fc",
+    "content_bytes": 672381,
+    "records": 940
+  },
+  "standardebooks-sherlock-holmes": {
+    "canonical_record_set_sha256": "0e86eb9e5d003b4d08ce0d99e3812a3b540f3e60e5eecedcef974603fef8473b",
+    "content_bytes": 527288,
+    "records": 733
+  }
+}

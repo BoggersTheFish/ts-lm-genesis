@@ -1,0 +1,282 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9793,
+      "path": "artifacts/dataset_v1/audit.json",
+      "sha256": "75fa1f822fea957be812254d712a786e0848ae65c531508e303deada803ada65"
+    },
+    {
+      "bytes": 5133377,
+      "path": "artifacts/dataset_v1/corpus/test.jsonl",
+      "sha256": "c1fd96459c5f016ef7d8d3d87fb1a7bea56bbf228bda6130a7da828c430ae465"
+    },
+    {
+      "bytes": 10423152,
+      "path": "artifacts/dataset_v1/corpus/train.jsonl",
+      "sha256": "7f96c5b6721ae6a722583a515267699d88cb010bdffb13fd7618565f6974c001"
+    },
+    {
+      "bytes": 1923234,
+      "path": "artifacts/dataset_v1/corpus/validation.jsonl",
+      "sha256": "2b31d8a00f773dbb441e0a28da7872ea71dc6ec3587dd43c66b61d567e39e302"
+    },
+    {
+      "bytes": 0,
+      "path": "artifacts/dataset_v1/exclusion_ledger.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2358501,
+      "path": "artifacts/dataset_v1/semantic_tasks.jsonl",
+      "sha256": "064cafdcf3a274fc3aea73f3c2c765fa8b5d78ab1e7a43705bc20a56209fbb94"
+    },
+    {
+      "bytes": 1532,
+      "path": "artifacts/dataset_v1/source_canonical_hashes.json",
+      "sha256": "61e1ddacd4be5f49d1411e9d7fc71cc81a8b170b6fbe785575a666186ff0620f"
+    },
+    {
+      "bytes": 603449,
+      "path": "artifacts/dataset_v1/tokenized/record_table.jsonl",
+      "sha256": "ae45eecbb45c5471b7f4c16ea8830538ddc3c6ba24a3d39ee2e0835907a6bde4"
+    },
+    {
+      "bytes": 1151922,
+      "path": "artifacts/dataset_v1/tokenized/units.npz",
+      "sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+    },
+    {
+      "bytes": 263811,
+      "path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+      "sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e"
+    },
+    {
+      "bytes": 2268,
+      "path": "docs/DATASET_CARD.md",
+      "sha256": "7fb7cd69d7acb7803f02a28a588526c3bceedc82193399fb22c1198f413cc6f7"
+    },
+    {
+      "bytes": 3470,
+      "path": "docs/DATASET_V1_AUDIT.md",
+      "sha256": "eafb18356da24e07bf3ed071bd98984b1846f479cf6ad9d262d8a3e60d106332"
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "path": "artifacts/dataset_v1/audit.json",
+    "sha256": "75fa1f822fea957be812254d712a786e0848ae65c531508e303deada803ada65"
+  },
+  "build_config": {
+    "lock_sha256": "cc19b886b5e67ef8fe1d5fcf4dd8e3442b6daf4168fc964d05eb2ec95007e0a0",
+    "path": "configs/genesis_corpus_v1.json",
+    "sha256": "f394fd15a27f8448c565959e94340fe40e63479a04f93187614c2a321c8d5b93"
+  },
+  "claim_boundary": "Licensed small-corpus release for the registered objective comparison; no broad language or reasoning claim.",
+  "corpus_id": "genesis-corpus-v1",
+  "generator_commit": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+  "manifest_revision": 1,
+  "planned_manifest_revision_0_sha256": "fe67104177a5803901a484d404cb140b753d79a48ff8e7d1ba37adcdff2648b7",
+  "record_counts": {
+    "generated_records": 10832,
+    "natural_records": 2055,
+    "records_by_domain": {
+      "code": 1200,
+      "exodus_orbit_worlds": 5632,
+      "general_english_natural": 2055,
+      "mathematics": 2400,
+      "tslc": 1600
+    },
+    "records_by_family": {
+      "boolean_dag": 899,
+      "code": 1200,
+      "deterministic_fsm": 899,
+      "finite_constraint": 1123,
+      "general_english": 2055,
+      "labelled_graph": 901,
+      "mathematics": 2400,
+      "modular_chain": 903,
+      "tslc": 1600,
+      "typed_stack_machine": 907
+    },
+    "records_by_natural_generated": {
+      "generated": 10832,
+      "natural": 2055
+    },
+    "records_by_split": {
+      "test": 3783,
+      "train": 7706,
+      "validation": 1398
+    },
+    "records_total": 12887,
+    "semantic_tasks": 4160,
+    "tasks_by_family": {
+      "boolean_dag": 160,
+      "code": 1200,
+      "deterministic_fsm": 160,
+      "finite_constraint": 160,
+      "labelled_graph": 160,
+      "mathematics": 1200,
+      "modular_chain": 160,
+      "tslc": 800,
+      "typed_stack_machine": 160
+    },
+    "tasks_by_split": {
+      "test": 968,
+      "train": 2787,
+      "validation": 405
+    }
+  },
+  "release_state": "audited_frozen",
+  "schema_version": "tslm.corpus_manifest.v1",
+  "sealed_parent_commit": "23109afa51e3fbd2b59ad316680d7cd528d8cda6",
+  "source_acquisition": {
+    "path": "artifacts/dataset_v1/source_acquisition.json",
+    "receipt_id": "9ddf66bde609cb48d5facc0d902552e59ea25ce1cbf045b7affb2f243102662d",
+    "sha256": "c953dafce628eeff0bd6567f9835a69165632dc8474032dfd5c2b54adc36e34b"
+  },
+  "sources": [
+    {
+      "allowed": true,
+      "author_death_year": 1817,
+      "kind": "natural_english",
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "paths": [
+        "src/epub/text/*.xhtml"
+      ],
+      "repository": "https://github.com/standardebooks/jane-austen_pride-and-prejudice.git",
+      "revision": "59e21f2da09be16b2bdf0bb9a94ce7911452ee55",
+      "source_id": "standardebooks-pride-and-prejudice"
+    },
+    {
+      "allowed": true,
+      "author_death_year": 1898,
+      "kind": "natural_english",
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "paths": [
+        "src/epub/text/*.xhtml"
+      ],
+      "repository": "https://github.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland.git",
+      "revision": "dfe3e6099b7633b729bec1ce65a66997c515c845",
+      "source_id": "standardebooks-alice"
+    },
+    {
+      "allowed": true,
+      "author_death_year": 1870,
+      "kind": "natural_english",
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "paths": [
+        "src/epub/text/*.xhtml"
+      ],
+      "repository": "https://github.com/standardebooks/charles-dickens_a-christmas-carol.git",
+      "revision": "272fb8e4d872d0be6a1fb500568cfd3a57da7892",
+      "source_id": "standardebooks-christmas-carol"
+    },
+    {
+      "allowed": true,
+      "author_death_year": 1930,
+      "kind": "natural_english",
+      "licence": "CC0-1.0 AND Public-Domain",
+      "licence_file": "LICENSE.md",
+      "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+      "paths": [
+        "src/epub/text/*.xhtml"
+      ],
+      "repository": "https://github.com/standardebooks/arthur-conan-doyle_the-adventures-of-sherlock-holmes.git",
+      "revision": "2b42e83045d122bc5489f60cc4e6ccf3256640db",
+      "source_id": "standardebooks-sherlock-holmes"
+    },
+    {
+      "allowed": true,
+      "kind": "verified_code",
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "paths": [
+        "generated in construction receipt"
+      ],
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+      "source_id": "genesis-generated-code-v1"
+    },
+    {
+      "allowed": true,
+      "kind": "verified_mathematics",
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "paths": [
+        "generated in construction receipt"
+      ],
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+      "source_id": "genesis-generated-mathematics-v1"
+    },
+    {
+      "allowed": true,
+      "kind": "deterministic_structured_text",
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "paths": [
+        "generated in construction receipt"
+      ],
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+      "source_id": "genesis-generated-tslc-v1"
+    },
+    {
+      "allowed": true,
+      "kind": "fresh_verified_semantic_orbits",
+      "licence": "CC0-1.0",
+      "licence_file": "data/licenses/genesis_generated_cc0.md",
+      "licence_sha256": "fe0396857c63dc4def4e7ae25548468455d068844b249df425e25f537942bb4d",
+      "paths": [
+        "generated in construction receipt"
+      ],
+      "repository": "BoggersTheFish/ts-lm-genesis",
+      "revision": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+      "source_id": "genesis-orbit-v1"
+    }
+  ],
+  "tokenized_units": {
+    "domain_unit_counts": {
+      "code": 415,
+      "exodus_orbit_worlds": 1839,
+      "general_english_natural": 669,
+      "mathematics": 848,
+      "tslc": 556
+    },
+    "no_padding_or_masked_lm_tokens": true,
+    "path": "artifacts/dataset_v1/tokenized/units.npz",
+    "sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58",
+    "shape": [
+      4327,
+      2,
+      256
+    ],
+    "tension_target_counts": {
+      "0.0": 4676,
+      "1.0": 1810
+    },
+    "tokens_per_unit": 512,
+    "units": 4327,
+    "verifier_target_counts": {
+      "0": 5581,
+      "1": 543,
+      "2": 362
+    }
+  },
+  "tokenizer": {
+    "changed_from_sprint": true,
+    "path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+    "sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+    "training_text_sha256": "c9bc0d867204d587fa315409ee501cb74b33d4d7c139c4c5acafa08420a459ba",
+    "vocab_size": 4096
+  }
+}

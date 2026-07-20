@@ -1,0 +1,149 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Natural text is public-domain literary prose, not a representative language distribution.",
+      "Generated tasks cannot establish broad reasoning or natural-language competence."
+    ],
+    "command": "scripts/build_genesis_corpus.py",
+    "configs": [
+      {
+        "lock_path": "configs/genesis_corpus_v1.sha256",
+        "lock_sha256": "cc19b886b5e67ef8fe1d5fcf4dd8e3442b6daf4168fc964d05eb2ec95007e0a0",
+        "path": "configs/genesis_corpus_v1.json",
+        "sha256": "f394fd15a27f8448c565959e94340fe40e63479a04f93187614c2a321c8d5b93"
+      }
+    ],
+    "inputs": [
+      {
+        "manifest_revision": 0,
+        "path": "data/manifests/genesis_corpus_v1.json",
+        "sha256": "fe67104177a5803901a484d404cb140b753d79a48ff8e7d1ba37adcdff2648b7"
+      },
+      {
+        "path": "artifacts/dataset_v1/source_acquisition.json",
+        "receipt_id": "9ddf66bde609cb48d5facc0d902552e59ea25ce1cbf045b7affb2f243102662d",
+        "sha256": "c953dafce628eeff0bd6567f9835a69165632dc8474032dfd5c2b54adc36e34b"
+      }
+    ],
+    "metrics": {
+      "all_audit_gates_passed": true,
+      "exclusions": 0,
+      "records": 12887,
+      "semantic_tasks": 4160,
+      "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+      "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+    },
+    "outputs": [
+      {
+        "bytes": 9793,
+        "path": "artifacts/dataset_v1/audit.json",
+        "sha256": "75fa1f822fea957be812254d712a786e0848ae65c531508e303deada803ada65"
+      },
+      {
+        "bytes": 5133377,
+        "path": "artifacts/dataset_v1/corpus/test.jsonl",
+        "sha256": "c1fd96459c5f016ef7d8d3d87fb1a7bea56bbf228bda6130a7da828c430ae465"
+      },
+      {
+        "bytes": 10423152,
+        "path": "artifacts/dataset_v1/corpus/train.jsonl",
+        "sha256": "7f96c5b6721ae6a722583a515267699d88cb010bdffb13fd7618565f6974c001"
+      },
+      {
+        "bytes": 1923234,
+        "path": "artifacts/dataset_v1/corpus/validation.jsonl",
+        "sha256": "2b31d8a00f773dbb441e0a28da7872ea71dc6ec3587dd43c66b61d567e39e302"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/dataset_v1/exclusion_ledger.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 9642,
+        "path": "artifacts/dataset_v1/final_manifest_candidate.json",
+        "sha256": "8e868deb77e095b3da43d86af254f1468e1b3cb3a49ac4de0bf3a124a0f500f1"
+      },
+      {
+        "bytes": 2358501,
+        "path": "artifacts/dataset_v1/semantic_tasks.jsonl",
+        "sha256": "064cafdcf3a274fc3aea73f3c2c765fa8b5d78ab1e7a43705bc20a56209fbb94"
+      },
+      {
+        "bytes": 1532,
+        "path": "artifacts/dataset_v1/source_canonical_hashes.json",
+        "sha256": "61e1ddacd4be5f49d1411e9d7fc71cc81a8b170b6fbe785575a666186ff0620f"
+      },
+      {
+        "bytes": 603449,
+        "path": "artifacts/dataset_v1/tokenized/record_table.jsonl",
+        "sha256": "ae45eecbb45c5471b7f4c16ea8830538ddc3c6ba24a3d39ee2e0835907a6bde4"
+      },
+      {
+        "bytes": 1151922,
+        "path": "artifacts/dataset_v1/tokenized/units.npz",
+        "sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+      },
+      {
+        "bytes": 263811,
+        "path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+        "sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e"
+      },
+      {
+        "bytes": 2268,
+        "path": "docs/DATASET_CARD.md",
+        "sha256": "7fb7cd69d7acb7803f02a28a588526c3bceedc82193399fb22c1198f413cc6f7"
+      },
+      {
+        "bytes": 3470,
+        "path": "docs/DATASET_V1_AUDIT.md",
+        "sha256": "eafb18356da24e07bf3ed071bd98984b1846f479cf6ad9d262d8a3e60d106332"
+      }
+    ],
+    "receipt_type": "genesis_corpus_v1_construction_and_audit",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 20260721
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "M docs/DATASET_CARD.md",
+        "?? artifacts/dataset_v1/audit.json",
+        "?? artifacts/dataset_v1/corpus/test.jsonl",
+        "?? artifacts/dataset_v1/corpus/train.jsonl",
+        "?? artifacts/dataset_v1/corpus/validation.jsonl",
+        "?? artifacts/dataset_v1/exclusion_ledger.jsonl",
+        "?? artifacts/dataset_v1/final_manifest_candidate.json",
+        "?? artifacts/dataset_v1/semantic_tasks.jsonl",
+        "?? artifacts/dataset_v1/source_canonical_hashes.json",
+        "?? artifacts/dataset_v1/tokenized/record_table.jsonl",
+        "?? artifacts/dataset_v1/tokenized/units.npz",
+        "?? artifacts/dataset_v1/tokenizer/tokenizer.json",
+        "?? docs/DATASET_V1_AUDIT.md"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T22:24:02+00:00"
+  },
+  "receipt_id": "27a2de85ee8180b8a8c5b1153764020a98e8e133247aab30775666044c70da5f",
+  "schema_version": "tslm.receipt.v1"
+}

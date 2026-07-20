@@ -1,0 +1,350 @@
+{
+  "balance": {
+    "train_answer_polarity": {
+      "false": 571,
+      "integer": 3085,
+      "symbol": 1112,
+      "symbolic": 1106,
+      "true": 518
+    },
+    "train_intervention": {
+      "cheap_decomposition": 553,
+      "direct": 4744,
+      "none": 1314,
+      "regression": 362,
+      "repair": 371,
+      "schema_control": 362
+    },
+    "train_response_schema": {
+      "bare_json": 5200,
+      "invalid_candidate": 362,
+      "natural_text": 2144
+    },
+    "train_symbol_palette": {
+      "None": 1314,
+      "identity": 4073,
+      "palette_a": 2319
+    },
+    "train_tension": {
+      "0.0": 4114,
+      "1.0": 1448
+    },
+    "train_transformation": {
+      "None": 1314,
+      "canonical": 4073,
+      "lexical_contrast": 2319
+    },
+    "train_verifier_class": {
+      "0": 4838,
+      "1": 362,
+      "2": 362
+    }
+  },
+  "corpus_id": "genesis-corpus-v1",
+  "counts": {
+    "generated_records": 10832,
+    "natural_records": 2055,
+    "records_by_domain": {
+      "code": 1200,
+      "exodus_orbit_worlds": 5632,
+      "general_english_natural": 2055,
+      "mathematics": 2400,
+      "tslc": 1600
+    },
+    "records_by_family": {
+      "boolean_dag": 899,
+      "code": 1200,
+      "deterministic_fsm": 899,
+      "finite_constraint": 1123,
+      "general_english": 2055,
+      "labelled_graph": 901,
+      "mathematics": 2400,
+      "modular_chain": 903,
+      "tslc": 1600,
+      "typed_stack_machine": 907
+    },
+    "records_by_natural_generated": {
+      "generated": 10832,
+      "natural": 2055
+    },
+    "records_by_split": {
+      "test": 3783,
+      "train": 7706,
+      "validation": 1398
+    },
+    "records_total": 12887,
+    "semantic_tasks": 4160,
+    "tasks_by_family": {
+      "boolean_dag": 160,
+      "code": 1200,
+      "deterministic_fsm": 160,
+      "finite_constraint": 160,
+      "labelled_graph": 160,
+      "mathematics": 1200,
+      "modular_chain": 160,
+      "tslc": 800,
+      "typed_stack_machine": 160
+    },
+    "tasks_by_split": {
+      "test": 968,
+      "train": 2787,
+      "validation": 405
+    }
+  },
+  "deduplication": {
+    "exact_generated_duplicates": 0,
+    "excluded_records": 0,
+    "exclusions_by_reason": {},
+    "natural_duplicate_rate_before_exclusion": 0.0,
+    "retained_natural_records": 2055
+  },
+  "generator_commit": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+  "heldouts": {
+    "all_absent_from_train": true,
+    "family": "finite_constraint",
+    "palettes": [
+      "palette_b",
+      "generated_palette_holdout_v1"
+    ],
+    "transformations": [
+      "structural_contrast",
+      "adjudicator"
+    ]
+  },
+  "licence": {
+    "all_formal_records_allowed": true,
+    "allowed": [
+      "CC0-1.0",
+      "CC0-1.0 AND Public-Domain"
+    ],
+    "historical_exodus_records_included": false,
+    "rejected": [
+      "NOASSERTION",
+      "unknown",
+      "conflicting",
+      "unverifiable"
+    ]
+  },
+  "persistent_schedule": {
+    "all_foundational_streams_in_every_period": true,
+    "domain_slots": {
+      "code": 3,
+      "exodus_orbit_worlds": 4,
+      "general_english_natural": 8,
+      "mathematics": 3,
+      "tslc": 2
+    },
+    "period_steps": 20,
+    "rows_per_step": 2,
+    "token_fractions": {
+      "code": 0.15,
+      "exodus_orbit_worlds": 0.2,
+      "general_english_natural": 0.4,
+      "mathematics": 0.15,
+      "tslc": 0.1
+    },
+    "tokens_per_row": 256
+  },
+  "schema_version": "tslm.dataset_v1_audit.v1",
+  "sealed_parent_commit": "23109afa51e3fbd2b59ad316680d7cd528d8cda6",
+  "source_hashes": {
+    "genesis-generated-code-v1": {
+      "canonical_record_set_sha256": "32684b59f4ebd12ee0bba38a684641180e66fdd180e7666bf8b66735f3efc2d9",
+      "content_bytes": 378931,
+      "records": 1200
+    },
+    "genesis-generated-mathematics-v1": {
+      "canonical_record_set_sha256": "e499e7597ee8f6fdb2ddf05b0de21a7fe3305b1cf829faf96a6bd1e5a53a59b9",
+      "content_bytes": 306036,
+      "records": 2400
+    },
+    "genesis-generated-tslc-v1": {
+      "canonical_record_set_sha256": "66a1ef40a669d7c2da494bf9586d6889c458a560d2967b13633674b034deaf8b",
+      "content_bytes": 273868,
+      "records": 1600
+    },
+    "genesis-orbit-v1": {
+      "canonical_record_set_sha256": "c0d421c6ee7053098dc00e950ea238bed37040e0afe998f7d754bbfa3c0069de",
+      "content_bytes": 1865295,
+      "records": 5632
+    },
+    "standardebooks-alice": {
+      "canonical_record_set_sha256": "aaff4bed1ed00bf30736a22b62535d733bf6fc80ebcaf3c3acc335c8699b7b6b",
+      "content_bytes": 138294,
+      "records": 182
+    },
+    "standardebooks-christmas-carol": {
+      "canonical_record_set_sha256": "172e64a3c93d9f574ea170e8836fc641adda6ba04ba423aa5415bb22df66a85b",
+      "content_bytes": 148918,
+      "records": 200
+    },
+    "standardebooks-pride-and-prejudice": {
+      "canonical_record_set_sha256": "3ee3a9713c9247b787817fbe1d4e1daf1c1d498e19d85249ec89da27e07ae7fc",
+      "content_bytes": 672381,
+      "records": 940
+    },
+    "standardebooks-sherlock-holmes": {
+      "canonical_record_set_sha256": "0e86eb9e5d003b4d08ce0d99e3812a3b540f3e60e5eecedcef974603fef8473b",
+      "content_bytes": 527288,
+      "records": 733
+    }
+  },
+  "tokenized_units": {
+    "domain_unit_counts": {
+      "code": 415,
+      "exodus_orbit_worlds": 1839,
+      "general_english_natural": 669,
+      "mathematics": 848,
+      "tslc": 556
+    },
+    "no_padding_or_masked_lm_tokens": true,
+    "shape": [
+      4327,
+      2,
+      256
+    ],
+    "tension_target_counts": {
+      "0.0": 4676,
+      "1.0": 1810
+    },
+    "tokens_per_unit": 512,
+    "units": 4327,
+    "verifier_target_counts": {
+      "0": 5581,
+      "1": 543,
+      "2": 362
+    }
+  },
+  "tokenizer": {
+    "changed_from_sprint": true,
+    "formal": {
+      "path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+      "settings": {
+        "decoder": "ByteLevel",
+        "initial_alphabet": "ByteLevel.alphabet",
+        "min_frequency": 1,
+        "model": "BPE",
+        "normalizer": "NFC",
+        "pre_tokenizer": "ByteLevel(add_prefix_space=false,use_regex=true)",
+        "special_tokens": [
+          "[PAD]",
+          "[UNK]",
+          "[BOS]",
+          "[EOS]",
+          "[SEP]"
+        ],
+        "unk_token": "[UNK]",
+        "vocab_size": 4096
+      },
+      "sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+      "training_records": 7706,
+      "training_text_sha256": "c9bc0d867204d587fa315409ee501cb74b33d4d7c139c4c5acafa08420a459ba",
+      "vocab_size": 4096
+    },
+    "formal_fragmentation": {
+      "code": {
+        "characters": 378931,
+        "characters_per_token": 3.9466223675713956,
+        "records": 1200,
+        "tokens": 96014,
+        "tokens_per_character": 0.2533812224389137,
+        "unknown_tokens": 0
+      },
+      "exodus_orbit_worlds": {
+        "characters": 1865295,
+        "characters_per_token": 2.7599082050265293,
+        "records": 5632,
+        "tokens": 675854,
+        "tokens_per_character": 0.36233089136034785,
+        "unknown_tokens": 0
+      },
+      "general_english_natural": {
+        "characters": 1460068,
+        "characters_per_token": 3.799816264017676,
+        "records": 2055,
+        "tokens": 384247,
+        "tokens_per_character": 0.26317061945060094,
+        "unknown_tokens": 0
+      },
+      "mathematics": {
+        "characters": 306036,
+        "characters_per_token": 4.067301941708863,
+        "records": 2400,
+        "tokens": 75243,
+        "tokens_per_character": 0.24586323177665373,
+        "unknown_tokens": 0
+      },
+      "tslc": {
+        "characters": 273868,
+        "characters_per_token": 3.529226804123711,
+        "records": 1600,
+        "tokens": 77600,
+        "tokens_per_character": 0.2833481823360159,
+        "unknown_tokens": 0
+      }
+    },
+    "lm_head_parameters_d_model_256": 1048576,
+    "sprint_fragmentation_on_same_corpus": {
+      "code": {
+        "characters": 378931,
+        "characters_per_token": 3.2398341313269494,
+        "records": 1200,
+        "tokens": 116960,
+        "tokens_per_character": 0.30865777674563444,
+        "unknown_tokens": 0
+      },
+      "exodus_orbit_worlds": {
+        "characters": 1865295,
+        "characters_per_token": 2.026190755513843,
+        "records": 5632,
+        "tokens": 920592,
+        "tokens_per_character": 0.49353694723890856,
+        "unknown_tokens": 0
+      },
+      "general_english_natural": {
+        "characters": 1460068,
+        "characters_per_token": 1.941032581240395,
+        "records": 2055,
+        "tokens": 752212,
+        "tokens_per_character": 0.515189703493262,
+        "unknown_tokens": 0
+      },
+      "mathematics": {
+        "characters": 306036,
+        "characters_per_token": 2.553342733423997,
+        "records": 2400,
+        "tokens": 119857,
+        "tokens_per_character": 0.3916434667816858,
+        "unknown_tokens": 0
+      },
+      "tslc": {
+        "characters": 273868,
+        "characters_per_token": 2.4326523361165395,
+        "records": 1600,
+        "tokens": 112580,
+        "tokens_per_character": 0.4110739480333591,
+        "unknown_tokens": 0
+      }
+    },
+    "sprint_sha256": "baf2443361c1904e6b9f5212385d6fec1f5f46a9ef7175b17b52b58f2aa7b1f7",
+    "tied_embedding_fp32_bytes": 4194304
+  },
+  "validation": {
+    "all_deterministic_verifiers_replayed": true,
+    "formal_tokenizer_retrained_byte_exact": true,
+    "formal_tokenizer_zero_unknown_tokens": true,
+    "generated_content_hashes_unique": true,
+    "heldouts_absent_from_train": true,
+    "leakage_groups": 4253,
+    "no_split_crossings": true,
+    "orbit_groups": 2960,
+    "record_ids_unique": true,
+    "record_schema": true,
+    "records": 12887,
+    "semantic_task_ids": 4160,
+    "semantic_tasks_replayed": 4160,
+    "tokenized_units_rebuilt_byte_exact": true,
+    "utf8_and_nfc": true,
+    "verifier_records_replayed": 10832
+  }
+}

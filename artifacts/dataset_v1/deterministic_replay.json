@@ -1,0 +1,27 @@
+{
+  "schema_version": "tslm.dataset_deterministic_replay.v1",
+  "generator_commit": "b4fd313e3649245e7b107204c1bf92d2fc2182ce",
+  "source_checkout": "/mnt/ts-data/tslm-genesis/dataset-v1/deterministic-replay-b4fd313",
+  "command": "GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=safe.directory GIT_CONFIG_VALUE_0=/mnt/ts-data/tslm-genesis/dataset-v1/deterministic-replay-b4fd313 PYTHONPATH=/mnt/ts-data/tslm-genesis/dataset-v1/deterministic-replay-b4fd313/src /home/boggersthefish/ts-lm-genesis/.venv/bin/python scripts/build_genesis_corpus.py",
+  "primary_receipt_id": "27a2de85ee8180b8a8c5b1153764020a98e8e133247aab30775666044c70da5f",
+  "replay_receipt_id": "27a2de85ee8180b8a8c5b1153764020a98e8e133247aab30775666044c70da5f",
+  "byte_identical": true,
+  "compared_outputs": {
+    "artifacts/dataset_v1/audit.json": "75fa1f822fea957be812254d712a786e0848ae65c531508e303deada803ada65",
+    "artifacts/dataset_v1/corpus/test.jsonl": "c1fd96459c5f016ef7d8d3d87fb1a7bea56bbf228bda6130a7da828c430ae465",
+    "artifacts/dataset_v1/corpus/train.jsonl": "7f96c5b6721ae6a722583a515267699d88cb010bdffb13fd7618565f6974c001",
+    "artifacts/dataset_v1/corpus/validation.jsonl": "2b31d8a00f773dbb441e0a28da7872ea71dc6ec3587dd43c66b61d567e39e302",
+    "artifacts/dataset_v1/exclusion_ledger.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/dataset_v1/final_manifest_candidate.json": "8e868deb77e095b3da43d86af254f1468e1b3cb3a49ac4de0bf3a124a0f500f1",
+    "artifacts/dataset_v1/semantic_tasks.jsonl": "064cafdcf3a274fc3aea73f3c2c765fa8b5d78ab1e7a43705bc20a56209fbb94",
+    "artifacts/dataset_v1/source_canonical_hashes.json": "61e1ddacd4be5f49d1411e9d7fc71cc81a8b170b6fbe785575a666186ff0620f",
+    "artifacts/dataset_v1/tokenized/record_table.jsonl": "ae45eecbb45c5471b7f4c16ea8830538ddc3c6ba24a3d39ee2e0835907a6bde4",
+    "artifacts/dataset_v1/tokenized/units.npz": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58",
+    "artifacts/dataset_v1/tokenizer/tokenizer.json": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+    "docs/DATASET_CARD.md": "7fb7cd69d7acb7803f02a28a588526c3bceedc82193399fb22c1198f413cc6f7",
+    "docs/DATASET_V1_AUDIT.md": "eafb18356da24e07bf3ed071bd98984b1846f479cf6ad9d262d8a3e60d106332"
+  },
+  "excluded_from_byte_comparison": {
+    "artifacts/dataset_v1/construction_receipt.json": "Observed timestamp and repository-root path are intentionally volatile; deterministic receipt bodies and receipt IDs match exactly."
+  }
+}
