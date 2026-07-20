@@ -1,0 +1,45 @@
+{
+  "change_scope": "auxiliary validation sampling only",
+  "claim_boundary": "Corrective capability-floor audit; no primary scientific result.",
+  "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+  "frozen": true,
+  "label_counts": {
+    "tension": {
+      "0.0": 672,
+      "1.0": 310
+    },
+    "verifier": {
+      "0": 827,
+      "1": 93,
+      "2": 62
+    }
+  },
+  "manifest_id": "genesis-v0-floor-pilot-v2-all-validation-units",
+  "parent_failed_pilot": "genesis-v0-floor-pilot-v1",
+  "parent_units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58",
+  "record_table": {
+    "path": "artifacts/floor_pilot_v2/validation_record_table.jsonl",
+    "records": 1224,
+    "sha256": "876444ec1f253bbb3f4fb7a5db622e93d11e208d1355c35fdcfc32d560abc0b0"
+  },
+  "schema_version": "tslm.floor_pilot_aux_audit_manifest.v2",
+  "selection": "every deterministic validation unit from frozen corpus v1",
+  "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+  "units": {
+    "count": 692,
+    "domain_counts": {
+      "code": 61,
+      "exodus_orbit_worlds": 295,
+      "general_english_natural": 140,
+      "mathematics": 125,
+      "tslc": 71
+    },
+    "path": "artifacts/floor_pilot_v2/validation_aux_units.npz",
+    "sha256": "dc9874ffe85e5116a921823b21b50124a5c8518787aa7b03b3e4dee097764d2b",
+    "shape": [
+      692,
+      2,
+      256
+    ]
+  }
+}

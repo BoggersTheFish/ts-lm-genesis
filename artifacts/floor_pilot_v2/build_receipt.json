@@ -1,0 +1,85 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Sampling correction only; no model output was read to build units."
+    ],
+    "command": "scripts/build_floor_pilot_corrective_v2.py",
+    "configs": [
+      {
+        "lock_sha256": "4f813970946054d562f82a9a27e3dd637c09299340ffeefbb66289d17dfeafc3",
+        "path": "configs/genesis_v0_floor_pilot_ts_objective.json",
+        "sha256": "9b45e1468a6f885b671c5d82ece9799fd128c661d4e2666e6e319e128800860b"
+      }
+    ],
+    "inputs": [
+      {
+        "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+        "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e"
+      }
+    ],
+    "metrics": {
+      "tension_label_counts": {
+        "0.0": 672,
+        "1.0": 310
+      },
+      "units": 692,
+      "verifier_label_counts": {
+        "0": 827,
+        "1": 93,
+        "2": 62
+      }
+    },
+    "outputs": [
+      {
+        "bytes": 1450,
+        "path": "artifacts/floor_pilot_v2/validation_aux_manifest.json",
+        "sha256": "b04c51445fa1af14e18aa459097ee735991e06442ce5c2d4d6b3d0ac234b170d"
+      },
+      {
+        "bytes": 220915,
+        "path": "artifacts/floor_pilot_v2/validation_aux_units.npz",
+        "sha256": "dc9874ffe85e5116a921823b21b50124a5c8518787aa7b03b3e4dee097764d2b"
+      },
+      {
+        "bytes": 95199,
+        "path": "artifacts/floor_pilot_v2/validation_record_table.jsonl",
+        "sha256": "876444ec1f253bbb3f4fb7a5db622e93d11e208d1355c35fdcfc32d560abc0b0"
+      }
+    ],
+    "receipt_type": "genesis_v0_floor_pilot_v2_auxiliary_manifest_build",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 101
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "4cc104ae0bf072803f1b9b793e40d4a3cc5dda8b",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/floor_pilot_v2/validation_aux_manifest.json",
+        "?? artifacts/floor_pilot_v2/validation_aux_units.npz",
+        "?? artifacts/floor_pilot_v2/validation_record_table.jsonl"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T23:23:25+00:00"
+  },
+  "receipt_id": "7e3ab944e15f6923b4d2f857b0f6c7fc535c870ea7abd1965e95b9f6e3409290",
+  "schema_version": "tslm.receipt.v1"
+}
