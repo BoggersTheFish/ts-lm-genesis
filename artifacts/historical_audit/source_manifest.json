@@ -1,0 +1,465 @@
+{
+  "method": "Read-only local Git object inspection; no historical worktree was modified",
+  "observed_at_utc": "2026-07-20T20:46:16+00:00",
+  "repositories": [
+    {
+      "cited_sources": [
+        {
+          "bytes": 4898,
+          "commit": "502937e1ad592e047381218b8dbe0828108e43dc",
+          "git_blob": "c860a65732547047f1adeab172dd43d81d36797a",
+          "path": "PUBLIC_EVIDENCE.md",
+          "revision_requested": "HEAD",
+          "sha256": "6207e29249396b91f5865995ef543974c73d7bbe6e1b353ee065b2c9bf9d885d"
+        },
+        {
+          "bytes": 25709,
+          "commit": "502937e1ad592e047381218b8dbe0828108e43dc",
+          "git_blob": "13fe9601eafa7c34204b1f03419c93e01afe5c85",
+          "path": "PLAN.md",
+          "revision_requested": "HEAD",
+          "sha256": "c8e5302c07f06bdac423fa178faf2a5d344a85b478b050e7012e5c70d82fb116"
+        },
+        {
+          "bytes": 2616,
+          "commit": "502937e1ad592e047381218b8dbe0828108e43dc",
+          "git_blob": "0988e781144046dac8d5a92adb70b30f591a82b6",
+          "path": "README.md",
+          "revision_requested": "HEAD",
+          "sha256": "65a08dc67c6a5b064bb6270bc084bb0fba888d9a4c0a20fc734a03942f65143f"
+        },
+        {
+          "bytes": 36027,
+          "commit": "502937e1ad592e047381218b8dbe0828108e43dc",
+          "git_blob": "0e61c098d05bbbd57186770b7f14792034a53211",
+          "path": "model.py",
+          "revision_requested": "HEAD",
+          "sha256": "bbc801a1abdf66222385166abd5fe10bada58036060b07e97f968feb8ba1d426"
+        },
+        {
+          "bytes": 5903,
+          "commit": "502937e1ad592e047381218b8dbe0828108e43dc",
+          "git_blob": "7f58fb30bafdb66f5937bfaed7e0391cda6df3bf",
+          "path": "baseline.py",
+          "revision_requested": "HEAD",
+          "sha256": "70484aab218ef28dd8ec0356d2980f92c01d0a37a280750ed4e7a55d08415fc6"
+        },
+        {
+          "bytes": 63760,
+          "commit": "502937e1ad592e047381218b8dbe0828108e43dc",
+          "git_blob": "da2e79c43768917a1782b165383065792238090a",
+          "path": "train.py",
+          "revision_requested": "HEAD",
+          "sha256": "136bdda265fdd409bec36121117f67834a575b7d8f5f371dfe6496cadd32a750"
+        },
+        {
+          "bytes": 15600,
+          "commit": "485fdbfad82fd81c1e5b3596900ca5a8ae72ed29",
+          "git_blob": "e3cbfedab5030d247b7f39f12b8381f8fec5e819",
+          "path": "README.md",
+          "revision_requested": "485fdbf",
+          "sha256": "9300a938b51a83ce81d98984a3708aa547e0c5d89728210a02b0089f571916a8"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-06-25T14:23:15+01:00",
+      "head": "502937e1ad592e047381218b8dbe0828108e43dc",
+      "origin": "https://github.com/BoggersTheFish/TensionLM.git",
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/TensionLM",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/TensionLM",
+      "tags_at_head": [],
+      "tree": "5091a8d175f2776e4c289c1a4bdb6ce3f22b0ba5",
+      "writable_entries": []
+    },
+    {
+      "cited_sources": [
+        {
+          "bytes": 2250,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "9183822085749539e87a4804aa37d80941017837",
+          "path": "README.md",
+          "revision_requested": "HEAD",
+          "sha256": "c63e4bca0d75d6af9ab1df64b8bc1e76a46f0876bfba76f56bd9c9ffe1ac6ad1"
+        },
+        {
+          "bytes": 6171,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "5f6467db39030bdeaca0b6d11b4cd3c694c665aa",
+          "path": "docs/scientific_report.md",
+          "revision_requested": "HEAD",
+          "sha256": "67fbb37135ea1d1042f8e168a8f02ff467f3a320794447a9313e3bf983089068"
+        },
+        {
+          "bytes": 1450,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "926d547460b2017e478c9ce52aa34861fc3c09f5",
+          "path": "experiments/milestone1_v1.json",
+          "revision_requested": "HEAD",
+          "sha256": "5463230c27b52adbdd8fbbd63e9c2aa3035af16877dd44f1f5b160e8406127d8"
+        },
+        {
+          "bytes": 2373,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "6f97315da3fcc56757807d1f2ad122c393075e37",
+          "path": "tension_lm/config.py",
+          "revision_requested": "HEAD",
+          "sha256": "0a589d20880ece6143ca737f27f20a60f39d6eb0e5d587edc04201b18f6bc1dc"
+        },
+        {
+          "bytes": 802,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "f70922394735b66bb2201ffa3c96fcd8702aab83",
+          "path": "tension_lm/model/cell.py",
+          "revision_requested": "HEAD",
+          "sha256": "657d617562fa330d6f223fc6cbfb120efd7d7f5725c1c891bc38dd519b1bf5b4"
+        },
+        {
+          "bytes": 1699,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "72feb6e109f97a226d077dd9afdd6cd9383ea0f1",
+          "path": "tension_lm/model/tension.py",
+          "revision_requested": "HEAD",
+          "sha256": "6a3e7a5640dbc2a7a2db6c1fe8c598b6cde80a06b2fc9661c56d0447f3339154"
+        },
+        {
+          "bytes": 1875,
+          "commit": "b4976f6e5846d0df498f6ee82c919b3215914415",
+          "git_blob": "9c9445a73fa260bdf0857b47c99c82325f253160",
+          "path": "scripts/train.py",
+          "revision_requested": "HEAD",
+          "sha256": "59554c5471844df7f9b7d68f6bfe4a4d5489d60263a7b794ab7f2f47730fb32b"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-06-19T15:27:08+01:00",
+      "head": "b4976f6e5846d0df498f6ee82c919b3215914415",
+      "origin": "https://github.com/BoggersTheFish/Ten-SON-LM.git",
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/Ten-SON-LM",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/Ten-SON-LM",
+      "tags_at_head": [],
+      "tree": "d48eb16dfef639775954a87cd5477f3352e891dc",
+      "writable_entries": []
+    },
+    {
+      "cited_sources": [
+        {
+          "bytes": 11405,
+          "commit": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+          "git_blob": "b6b2d4b820bf09dcecd0694f84fa6f0335a74971",
+          "path": "README.md",
+          "revision_requested": "HEAD",
+          "sha256": "c6ff18a365420bc7064a50cd84d63bb027062f8951038e1eb63528d5e3d72267"
+        },
+        {
+          "bytes": 1067,
+          "commit": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+          "git_blob": "4654c376ff0573811250f01338f98c71cba1b296",
+          "path": "receipts/runtime_saxpy_receipt.json",
+          "revision_requested": "HEAD",
+          "sha256": "1a07959cad76cb28fec87f63ae355263e78a79f1998a08b6d0e00eee4701aa11"
+        },
+        {
+          "bytes": 3065,
+          "commit": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+          "git_blob": "fbcc1ff83020fd598ccb4751f25988f62ab6bcea",
+          "path": "receipts/runtime_matmul_receipt.json",
+          "revision_requested": "HEAD",
+          "sha256": "60cac5ad2bf898bef2f65d1c3628cde2c295d6e7ed69bf596deaa39b87a1b913"
+        },
+        {
+          "bytes": 13863,
+          "commit": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+          "git_blob": "dd3990893c672bfccae8e984bfc9a825add3c5ee",
+          "path": "receipts/ten_son_forward_parity_receipt.json",
+          "revision_requested": "HEAD",
+          "sha256": "73a6d9f976876fa31471ef84c8280016296ad19b2718bbb249600b60fdb1392f"
+        },
+        {
+          "bytes": 80833,
+          "commit": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+          "git_blob": "f21ce9b3e9b8cde008b32c13befe0ace5d53131e",
+          "path": "receipts/ten_son_training_step_parity_receipt.json",
+          "revision_requested": "HEAD",
+          "sha256": "d2d77914976ea18cda01105cdc06c05bfea168ec70bd894422d2266a11c95208"
+        },
+        {
+          "bytes": 296350,
+          "commit": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+          "git_blob": "e3c0c8f89ae013c2ffb42002318af4e29f6f0ba7",
+          "path": "receipts/ten_son_training_trajectory_benchmark_receipt.json",
+          "revision_requested": "HEAD",
+          "sha256": "8cdf0f52be46c387fccbc1d5d5964fb863511f5cae1ae3d2954183a35bd94202"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-06-19T17:35:48+01:00",
+      "head": "d1ef0c58e56f753a06b4836bb067cfe16f472652",
+      "origin": "https://github.com/BoggersTheFish/TensionForge.git",
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/TensionForge",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/TensionForge",
+      "tags_at_head": [],
+      "tree": "10cbc19f0caf258f4dac82ca55c8d47a310b6337",
+      "writable_entries": []
+    },
+    {
+      "cited_sources": [
+        {
+          "bytes": 6192,
+          "commit": "a67c78885a29f11aafe4a219ca3797f1fa00803f",
+          "git_blob": "1f73032d9362ad7f757b08b13a0edabc198c591f",
+          "path": "README.md",
+          "revision_requested": "HEAD",
+          "sha256": "7d1c3043584cf73f27bca5534977b1d2112ba82d63f16c92daa185d224b2fa9e"
+        },
+        {
+          "bytes": 9249,
+          "commit": "a67c78885a29f11aafe4a219ca3797f1fa00803f",
+          "git_blob": "4e9aa3fd78eef5973934929ad21a66f69133934d",
+          "path": "artifacts/vertical_slice/evaluation_report.json",
+          "revision_requested": "HEAD",
+          "sha256": "66699ef9964e822599ab0a0fb80c38470526a96932581d19c71df2b6230397eb"
+        },
+        {
+          "bytes": 95033,
+          "commit": "a67c78885a29f11aafe4a219ca3797f1fa00803f",
+          "git_blob": "337841ff6ba47fbd3c887d5828dfd56f189a5b01",
+          "path": "artifacts/vertical_slice_challenge/challenge_report.json",
+          "revision_requested": "HEAD",
+          "sha256": "25524d6e7ab3f58003f79f37a98291374773d0b422fac91ed85dc9b6990f4672"
+        },
+        {
+          "bytes": 93954,
+          "commit": "a67c78885a29f11aafe4a219ca3797f1fa00803f",
+          "git_blob": "370d3295b6314f8a0f678a8e697d35f15b53d3f9",
+          "path": "artifacts/vertical_slice_challenge/challenge_report_baseline.json",
+          "revision_requested": "HEAD",
+          "sha256": "a1a9093958d2b7ccb11aab6c1f83492cb0d74e219801cf16621764e52f725d92"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-06-21T13:27:34+01:00",
+      "head": "a67c78885a29f11aafe4a219ca3797f1fa00803f",
+      "origin": "https://github.com/BoggersTheFish/ts-chat-language.git",
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/ts-chat-language",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/ts-chat-language",
+      "tags_at_head": [
+        "vertical-slice-v1"
+      ],
+      "tree": "b6add7a89c5f47177b5e07da870980c17f84ac89",
+      "writable_entries": []
+    },
+    {
+      "cited_sources": [
+        {
+          "bytes": 62533,
+          "commit": "73fd3e8ee9053e77a56367126ca64713004c5a59",
+          "git_blob": "7dd85ae57cca02f6863662ccb0147abeaf406b6d",
+          "path": "README.md",
+          "revision_requested": "HEAD",
+          "sha256": "47aa7ad7712cffe33930ac51c034b20fe4b5579641f376c5d934ff829c59ca2a"
+        },
+        {
+          "bytes": 3913,
+          "commit": "73fd3e8ee9053e77a56367126ca64713004c5a59",
+          "git_blob": "ae7a9bc8a77f936df74d5531b8841956bf2e9e8d",
+          "path": "core/language/tslc.py",
+          "revision_requested": "HEAD",
+          "sha256": "8f5796606e4872748033eb20de3520438c7308ebd5198a98a5936647776c7359"
+        },
+        {
+          "bytes": 15653,
+          "commit": "73fd3e8ee9053e77a56367126ca64713004c5a59",
+          "git_blob": "e963ca8612b59e1e340a89818295a505d99ccbf8",
+          "path": "inference/tension_lm/model.py",
+          "revision_requested": "HEAD",
+          "sha256": "11d40af5e9fc30f228b1c157bcff62ccba254c41603cdd82b31c960536f4de29"
+        },
+        {
+          "bytes": 5828,
+          "commit": "73fd3e8ee9053e77a56367126ca64713004c5a59",
+          "git_blob": "c34f74188154d00366fe5b649418bfbd0640cc98",
+          "path": "inference/tension_lm/baseline.py",
+          "revision_requested": "HEAD",
+          "sha256": "d7209962ff08a817b8270fa382a7e1cefa27752c583c4dc683fd4ff33779c195"
+        },
+        {
+          "bytes": 11405,
+          "commit": "73fd3e8ee9053e77a56367126ca64713004c5a59",
+          "git_blob": "b6b2d4b820bf09dcecd0694f84fa6f0335a74971",
+          "path": "inference/tension_forge/README.md",
+          "revision_requested": "HEAD",
+          "sha256": "c6ff18a365420bc7064a50cd84d63bb027062f8951038e1eb63528d5e3d72267"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-07-07T17:23:54+01:00",
+      "head": "73fd3e8ee9053e77a56367126ca64713004c5a59",
+      "origin": "https://github.com/BoggersTheFish/BoggersTheAI.git",
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/BoggersTheAI",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/BoggersTheAI",
+      "tags_at_head": [],
+      "tree": "9f314b395cd930bf93658cc34fae019a0aee1202",
+      "writable_entries": []
+    },
+    {
+      "cited_sources": [
+        {
+          "bytes": 3916,
+          "commit": "7c0611f7ef4dc2d150b12dc4197a8d48a462207f",
+          "git_blob": "354d8f3b3a1fa92705587a4eeec7a1341ac79503",
+          "path": "README.md",
+          "revision_requested": "HEAD",
+          "sha256": "c0b0f7d60d27f26d6b18194c1b99ef0a97d10909c32c1fc97e2f8be4107192fe"
+        },
+        {
+          "bytes": 2897,
+          "commit": "7c0611f7ef4dc2d150b12dc4197a8d48a462207f",
+          "git_blob": "df28b50b5da82652f1d567bae431d2b3408aa855",
+          "path": "schemas/benchmark_receipt.schema.json",
+          "revision_requested": "HEAD",
+          "sha256": "1886a9e607acac7bd6e6a090edca171a75d5ac8867c44708afa5a26b00fb4089"
+        },
+        {
+          "bytes": 3822,
+          "commit": "7c0611f7ef4dc2d150b12dc4197a8d48a462207f",
+          "git_blob": "0250f9d87059d8da760a5ef55562fa9a8ad31a09",
+          "path": "ts_benchmarks/receipts.py",
+          "revision_requested": "HEAD",
+          "sha256": "3b1cebfc67fa139c4241ea120d0acedcec8f92548d4c7806dd7d89bbdfe75119"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-05-26T14:22:25+02:00",
+      "head": "7c0611f7ef4dc2d150b12dc4197a8d48a462207f",
+      "origin": "https://github.com/BoggersTheFish/TS-Benchmarks.git",
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/TS-Benchmarks",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/TS-Benchmarks",
+      "tags_at_head": [
+        "v0.4.0"
+      ],
+      "tree": "73acf03871f84231c1e8f52c55e36908872a6833",
+      "writable_entries": []
+    },
+    {
+      "cited_sources": [
+        {
+          "bytes": 20952,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "249fdae2d9d288a71468edb0c1e5428bca3d841e",
+          "path": "docs/CLAIMS.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "02cd3ac08ed58ba206a8ec3bb5d8c4468d57e29f2d6840206d364ad83da61cab"
+        },
+        {
+          "bytes": 4394,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "19c1093848bc6506302fa7e6ad943fc0d05b71b8",
+          "path": "docs/DATASET_CARD.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "e65b9520f5598028172970db5155bf63ee576daac2b129a6560a124853244d3e"
+        },
+        {
+          "bytes": 10647,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "165d9b87d340cda8bf4facca7ba2cdd58f3c8420",
+          "path": "docs/phase1-depth2-report.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "a1723ab7b00b695c19e18fca9a7baa31203cb02db1998c17bb937ee91b0fd5e6"
+        },
+        {
+          "bytes": 12156,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "66a020634dcb386e0745fe50a3821f77e0cc2e29",
+          "path": "docs/phase2-stable-residual-report.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "cbd38842791cd4bcf5f82daf26548188aeff6b97a346cc5f4a5aeb7831b24be4"
+        },
+        {
+          "bytes": 7296,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "877e2f1b75d842574d4d17c1370e4b75b5647383",
+          "path": "docs/phase2a-response-code-report.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "1714ac64b3620245863ace65d13e12079bf22ee8496290527fcf8ff458d768c5"
+        },
+        {
+          "bytes": 1308,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "1cb04bfcb453bea2752555ad97d3112335f3ed07",
+          "path": "docs/phase3-orbit-atlas-report.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "dd0d4464bdc7e13331d6b0c4d1191ace440bba7eb122eb44bc2332492cb3dbc9"
+        },
+        {
+          "bytes": 1006,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "fd87f2f1ac9cb81c1128da725d46fd136bff1555",
+          "path": "docs/phase3-orbit-observer-report.md",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "2ec8bb3b4987bc808bd8f0b80770cfaffb8c9a23e7a0472e70268e7654588e3a"
+        },
+        {
+          "bytes": 2383,
+          "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "git_blob": "dd1b707e5596bbcddd08b19651045d4327d28e71",
+          "path": "configs/phase3-orbit-observer-v1.json",
+          "revision_requested": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+          "sha256": "518ef93f331ef4a18940354c7657588ffbffcd5b36beaafa479c11db8272d2c2"
+        }
+      ],
+      "clean": true,
+      "commit_time": "2026-07-20T20:23:56+01:00",
+      "head": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+      "origin": "https://github.com/BoggersTheFish/ts-exodus.git",
+      "pin": {
+        "required_commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+        "required_tag": "exodus-phase3-orbit-observer-v1",
+        "tag_resolved_commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+        "verified": true
+      },
+      "read_only_snapshot": true,
+      "repository": "BoggersTheFish/ts-exodus",
+      "snapshot_path": "/tmp/tslm-genesis-audit.oZxSiC/ts-exodus",
+      "tags_at_head": [
+        "exodus-phase3-orbit-observer-v1"
+      ],
+      "tree": "3416fafeeedce97e9d8935802f82c8a6abcbe541",
+      "writable_entries": []
+    }
+  ],
+  "schema_version": "tslm.historical_source_manifest.v1",
+  "supplemental": {
+    "available": true,
+    "files": [
+      {
+        "bytes": 47981,
+        "path": "artifacts/h2h/wave02_pilot_report.json",
+        "sha256": "e163919a12df795a839bf715bcdc936522e6c554b3c2f4dc3ddac5918f1a072f"
+      },
+      {
+        "bytes": 938,
+        "path": "artifacts/h2h/wave02_pilot_report.md",
+        "sha256": "36611cea4e65e3df34fdf1335dcf3d3dabf9a5eaa1cc14d79eac4dd095c94c09"
+      },
+      {
+        "bytes": 320,
+        "path": "configs/h2h_22m_softmax.json",
+        "sha256": "f0a49f077a341c011af2cc5cfcdf9cddd1d61c8d414f6609e85d09e15e826e2d"
+      },
+      {
+        "bytes": 322,
+        "path": "configs/h2h_22m_tension.json",
+        "sha256": "4786d099de07470a82841013017aca06044402eb5bd70ba94b73a0f35fd6c543"
+      }
+    ],
+    "is_git_repository": false,
+    "provenance": "local supplemental evidence; weaker than a commit-addressed source",
+    "snapshot_path": "/home/boggersthefish/Desktop/ts-proof-ranker"
+  }
+}

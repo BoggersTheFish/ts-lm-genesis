@@ -1,0 +1,860 @@
+{
+  "command_evidence": {
+    "blas_alternative": {
+      "available": true,
+      "command": [
+        "update-alternatives",
+        "--display",
+        "libblas.so.3-x86_64-linux-gnu"
+      ],
+      "elapsed_seconds": 0.0010295349929947406,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "libblas.so.3-x86_64-linux-gnu - auto mode\n  link best version is /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3\n  link currently points to /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3\n  link libblas.so.3-x86_64-linux-gnu is /usr/lib/x86_64-linux-gnu/libblas.so.3\n/usr/lib/x86_64-linux-gnu/blas/libblas.so.3 - priority 10\n/usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 - priority 100\n",
+      "stdout_sha256": "a8ab7a1983f9121ebbc8c90770a0caf6f9efcf239489dbce21dc65e1ffb9f5bf",
+      "truncated": false
+    },
+    "clang": {
+      "available": false,
+      "command": [
+        "clang",
+        "--version"
+      ],
+      "returncode": null,
+      "stderr": "clang not found",
+      "stderr_sha256": "ecd50a1207ca19a318959bb35daa6093a5fcb4b7d1b95bdfc03b9f7042071472",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "clinfo": {
+      "available": true,
+      "command": [
+        "clinfo"
+      ],
+      "elapsed_seconds": 0.1710211320023518,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Number of platforms                               3\n  Platform Name                                   rusticl\n  Platform Vendor                                 Mesa/X.org\n  Platform Version                                OpenCL 3.0 \n  Platform Profile                                FULL_PROFILE\n  Platform Extensions                             cl_khr_icd cl_khr_byte_addressable_store cl_khr_create_command_queue cl_khr_expect_assume cl_khr_extended_bit_ops cl_khr_extended_versioning cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_il_program cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_integer_dot_product cl_khr_spirv_no_integer_wrap_decoration cl_khr_spirv_queries cl_khr_suggested_local_work_size cl_khr_spirv_linkonce_odr cl_khr_fp16 cl_khr_gl_sharing cles_khr_int64 cl_khr_kernel_clock cl_khr_3d_image_writes cl_khr_depth_images cl_ext_image_unorm_int_2_101010 cl_khr_pci_bus_info cl_khr_priority_hints cl_khr_device_uuid cl_khr_subgroup_shuffle cl_khr_subgroup_shuffle_relative cl_arm_shared_virtual_memory cl_ext_buffer_device_address\n  Platform Extensions with Version                cl_khr_icd                                                       0x800000 (2.0.0)\n                                                  cl_khr_byte_addressable_store                                    0x400000 (1.0.0)\n                                                  cl_khr_create_command_queue                                      0x400000 (1.0.0)\n                                                  cl_khr_expect_assume                                             0x400000 (1.0.0)\n                                                  cl_khr_extended_bit_ops                                          0x400000 (1.0.0)\n                                                  cl_khr_extended_versioning                                       0x400000 (1.0.0)\n                                                  cl_khr_global_int32_base_atomics                                 0x400000 (1.0.0)\n                                                  cl_khr_global_int32_extended_atomics                             0x400000 (1.0.0)\n                                                  cl_khr_il_program                                                0x400000 (1.0.0)\n                                                  cl_khr_local_int32_base_atomics                                  0x400000 (1.0.0)\n                                                  cl_khr_local_int32_extended_atomics                              0x400000 (1.0.0)\n                                                  cl_khr_integer_dot_product                                       0x800000 (2.0.0)\n                                                  cl_khr_spirv_no_integer_wrap_decoration                          0x400000 (1.0.0)\n                                                  cl_khr_spirv_queries                                             0x400000 (1.0.0)\n                                                  cl_khr_suggested_local_work_size                                 0x400000 (1.0.0)\n                                                  cl_khr_spirv_linkonce_odr                                        0x400000 (1.0.0)\n                                                  cl_khr_fp16                                                      0x400000 (1.0.0)\n                                                  cl_khr_gl_sharing                                                0x400000 (1.0.0)\n                                                  cles_khr_int64                                                   0x400000 (1.0.0)\n                                                  cl_khr_kernel_clock                                              0x400000 (1.0.0)\n                                                  cl_khr_3d_image_writes                                           0x400000 (1.0.0)\n                                                  cl_khr_depth_images                                              0x400000 (1.0.0)\n                                                  cl_ext_image_unorm_int_2_101010                                  0x400000 (1.0.0)\n                                                  cl_khr_pci_bus_info                                              0x400000 (1.0.0)\n                                                  cl_khr_priority_hints                                            0x400000 (1.0.0)\n                                                  cl_khr_device_uuid                                               0x400000 (1.0.0)\n                                                  cl_khr_subgroup_shuffle                                          0x400000 (1.0.0)\n                                                  cl_khr_subgroup_shuffle_relative                                 0x400000 (1.0.0)\n                                                  cl_arm_shared_virtual_memory                                     0x400000 (1.0.0)\n                                                  cl_ext_buffer_device_address                                     0x400002 (1.0.2)\n  Platform Numeric Version                        0xc00000 (3.0.0)\n  Platform Extensions function suffix             MESA\n  Platform Host timer resolution                  1ns\n\n  Platform Name                                   Portable Computing Language\n  Platform Vendor                                 The pocl project\n  Platform Version                                OpenCL 3.0 PoCL 5.0+debian  Linux, None+Asserts, RELOC, SPIR, LLVM 16.0.6, SLEEF, DISTRO, POCL_DEBUG\n  Platform Profile                                FULL_PROFILE\n  Platform Extensions                             cl_khr_icd cl_pocl_content_size\n  Platform Extensions with Version                cl_khr_icd                                                       0x400000 (1.0.0)\n                                                  cl_pocl_content_size                                             0x400000 (1.0.0)\n  Platform Numeric Version                        0xc00000 (3.0.0)\n  Platform Extensions function suffix             POCL\n  Platform Host timer resolution                  0ns\n\n  Platform Name                                   AMD Accelerated Parallel Processing\n  Platform Vendor                                 Advanced Micro Devices, Inc.\n  Platform Version                                OpenCL 2.1 AMD-APP (3581.0)\n  Platform Profile                                FULL_PROFILE\n  Platform Extensions                             cl_khr_icd cl_amd_event_callback \n  Platform Extensions function suffix             AMD\n  Platform Host timer resolution                  1ns\n\n  Platform Name                                   rusticl\nNumber of devices                                 1\n  Device Name                                     AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\n  Device Vendor                                   AMD\n  Device Vendor ID                                0x1002\n  Device Version                                  OpenCL 3.0 \n  Device UUID                                     00000000-0100-0000-0000-000000000000\n  Driver UUID                                     414d442d-4d45-5341-2d44-525600000000\n  Valid Device LUID                               No\n  Device LUID                                     0000-000000000000\n  Device Node Mask                                0\n  Device Numeric Version                          0xc00000 (3.0.0)\n  Driver Version                                  25.2.8-0ubuntu0.24.04.2\n  Device OpenCL C Version                         OpenCL C 1.2 \n  Device OpenCL C Numeric Version                 0x402000 (1.2.0)\n  Device OpenCL C all versions                    OpenCL C                                                         0xc00000 (3.0.0)\n                                                  OpenCL C                                                         0x402000 (1.2.0)\n                                                  OpenCL C                                                         0x401000 (1.1.0)\n                                                  OpenCL C                                                         0x400000 (1.0.0)\n  Device OpenCL C features                        __opencl_c_integer_dot_product_input_4x8bit                      0x800000 (2.0.0)\n                                                  __opencl_c_integer_dot_product_input_4x8bit_packed               0x800000 (2.0.0)\n                                                  __opencl_c_int64                                                 0x400000 (1.0.0)\n                                                  __opencl_c_kernel_clock_scope_device                             0x400000 (1.0.0)\n                                                  __opencl_c_kernel_clock_scope_sub_group                          0x400000 (1.0.0)\n                                                  __opencl_c_images                                                0x400000 (1.0.0)\n                                                  __opencl_c_read_write_images                                     0x400000 (1.0.0)\n                                                  __opencl_c_3d_image_writes                                       0x400000 (1.0.0)\n                                                  __opencl_c_ext_image_unorm_int_2_101010                          0x400000 (1.0.0)\n                                                  __opencl_c_subgroups                                             0x400000 (1.0.0)\n  Latest conformance test passed                  v0000-01-01-00\n  Device Type                                     GPU\n  Device PCI bus info (KHR)                       PCI-E, 0000:01:00.0\n  Device Profile                                  EMBEDDED_PROFILE\n  Device Available                                Yes\n  Compiler Available                              Yes\n  Linker Available                                Yes\n  Max compute units                               36\n  Max clock frequency                             1303MHz\n  Device Partition                                (core)\n    Max number of sub-devices                     0\n    Supported partition types                     None\n    Supported affinity domains                    (n/a)\n  Max work item dimensions                        3\n  Max work item sizes                             1024x1024x1024\n  Max work group size                             1024\n  Preferred work group size multiple (device)     64\n  Preferred work group size multiple (kernel)     64\n  Max sub-groups per work group                   16\n  Preferred / native vector sizes                 \n    char                                                 1 / 1       \n    short                                                1 / 1       \n    int                                                  1 / 1       \n    long                                                 1 / 1       \n    half                                                 1 / 1        (cl_khr_fp16)\n    float                                                1 / 1       \n    double                                               0 / 0        (n/a)\n  Half-precision Floating-point support           (cl_khr_fp16)\n    Denormals                                     No\n    Infinity and NANs                             Yes\n    Round to nearest                              Yes\n    Round to zero                                 No\n    Round to infinity                             No\n    IEEE754-2008 fused multiply-add               No\n    Support is emulated in software               No\n  Single-precision Floating-point support         (core)\n    Denormals                                     No\n    Infinity and NANs                             Yes\n    Round to nearest                              Yes\n    Round to zero                                 No\n    Round to infinity                             No\n    IEEE754-2008 fused multiply-add               No\n    Support is emulated in software               No\n    Correctly-rounded divide and sqrt operations  No\n  Double-precision Floating-point support         (n/a)\n  Address bits                                    64, Little-Endian\n  Global memory size                              8589934592 (8GiB)\n  Error Correction support                        No\n  Max memory allocation                           2147483647 (2GiB)\n  Unified memory for Host and Device              No\n  Shared Virtual Memory (SVM) capabilities        (core)\n    Coarse-grained buffer sharing                 Yes\n    Fine-grained buffer sharing                   No\n    Fine-grained system sharing                   No\n    Atomics                                       No\n  Shared Virtual Memory (SVM) capabilities (ARM)  \n    Coarse-grained buffer sharing                 Yes\n    Fine-grained buffer sharing                   No\n    Fine-grained system sharing                   No\n    Atomics                                       No\n  Minimum alignment for any data type             128 bytes\n  Alignment of base address                       4096 bits (512 bytes)\n  Preferred alignment for atomics                 \n    SVM                                           0 bytes\n    Global                                        0 bytes\n    Local                                         0 bytes\n  Atomic memory capabilities                      relaxed, work-group scope\n  Atomic fence capabilities                       relaxed, acquire/release, work-group scope\n  Max size for global variable                    0\n  Preferred total size of global vars             0\n  Global Memory cache type                        None\n  Image support                                   Yes\n    Max number of samplers per kernel             32\n    Max size for 1D images from buffer            134217727 pixels\n    Max 1D or 2D image array size                 2048 images\n    Base address alignment for 2D image buffers   0 bytes\n    Pitch alignment for 2D image buffers          0 pixels\n    Max 2D image size                             16384x16384 pixels\n    Max 3D image size                             2048x2048x2048 pixels\n    Max number of read image args                 32\n    Max number of write image args                16\n    Max number of read/write image args           16\n  Pipe support                                    No\n  Max number of pipe args                         0\n  Max active pipe reservations                    0\n  Max pipe packet size                            0\n  Local memory type                               Global\n  Local memory size                               65536 (64KiB)\n  Max number of constant args                     16\n  Max constant buffer size                        67108864 (64MiB)\n  Generic address space support                   No\n  Max size of kernel argument                     4096 (4KiB)\n  Queue properties (on host)                      \n    Out-of-order execution                        Yes\n    Profiling                                     Yes\n  Device enqueue capabilities                     (n/a)\n  Queue properties (on device)                    \n    Out-of-order execution                        No\n    Profiling                                     No\n    Preferred size                                0\n    Max size                                      0\n  Max queues on device                            0\n  Max events on device                            0\n  Prefer user sync for interop                    Yes\n  Profiling timer resolution                      40ns\n  Execution capabilities                          \n    Run OpenCL kernels                            Yes\n    Run native kernels                            No\n    Non-uniform work-groups                       No\n    Work-group collective functions               No\n    Sub-group independent forward progress        No\n    IL version                                    SPIR-V_1.0 SPIR-V_1.1 SPIR-V_1.2 SPIR-V_1.3 SPIR-V_1.4 SPIR-V_1.5 SPIR-V_1.6\n    ILs with version                              SPIR-V                                                           0x400000 (1.0.0)\n                                                  SPIR-V                                                           0x401000 (1.1.0)\n                                                  SPIR-V                                                           0x402000 (1.2.0)\n                                                  SPIR-V                                                           0x403000 (1.3.0)\n                                                  SPIR-V                                                           0x404000 (1.4.0)\n                                                  SPIR-V                                                           0x405000 (1.5.0)\n                                                  SPIR-V                                                           0x406000 (1.6.0)\n  printf() buffer size                            1048576 (1024KiB)\n  Built-in kernels                                (n/a)\n  Built-in kernels with version                   (n/a)\n  Device Extensions                               cl_khr_byte_addressable_store cl_khr_create_command_queue cl_khr_expect_assume cl_khr_extended_bit_ops cl_khr_extended_versioning cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_il_program cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_integer_dot_product cl_khr_spirv_no_integer_wrap_decoration cl_khr_spirv_queries cl_khr_suggested_local_work_size cl_khr_spirv_linkonce_odr cl_khr_fp16 cl_khr_gl_sharing cles_khr_int64 cl_khr_kernel_clock cl_khr_3d_image_writes cl_khr_depth_images cl_ext_image_unorm_int_2_101010 cl_khr_pci_bus_info cl_khr_priority_hints cl_khr_device_uuid cl_khr_subgroup_shuffle cl_khr_subgroup_shuffle_relative cl_arm_shared_virtual_memory cl_ext_buffer_device_address\n  Device Extensions with Version                  cl_khr_byte_addressable_store                                    0x400000 (1.0.0)\n                                                  cl_khr_create_command_queue                                      0x400000 (1.0.0)\n                                                  cl_khr_expect_assume                                             0x400000 (1.0.0)\n                                                  cl_khr_extended_bit_ops                                          0x400000 (1.0.0)\n                                                  cl_khr_extended_versioning                                       0x400000 (1.0.0)\n                                                  cl_khr_global_int32_base_atomics                                 0x400000 (1.0.0)\n                                                  cl_khr_global_int32_extended_atomics                             0x400000 (1.0.0)\n                                                  cl_khr_il_program                                                0x400000 (1.0.0)\n                                                  cl_khr_local_int32_base_atomics                                  0x400000 (1.0.0)\n                                                  cl_khr_local_int32_extended_atomics                              0x400000 (1.0.0)\n                                                  cl_khr_integer_dot_product                                       0x800000 (2.0.0)\n                                                  cl_khr_spirv_no_integer_wrap_decoration                          0x400000 (1.0.0)\n                                                  cl_khr_spirv_queries                                             0x400000 (1.0.0)\n                                                  cl_khr_suggested_local_work_size                                 0x400000 (1.0.0)\n                                                  cl_khr_spirv_linkonce_odr                                        0x400000 (1.0.0)\n                                                  cl_khr_fp16                                                      0x400000 (1.0.0)\n                                                  cl_khr_gl_sharing                                                0x400000 (1.0.0)\n                                                  cles_khr_int64                                                   0x400000 (1.0.0)\n                                                  cl_khr_kernel_clock                                              0x400000 (1.0.0)\n                                                  cl_khr_3d_image_writes                                           0x400000 (1.0.0)\n                                                  cl_khr_depth_images                                              0x400000 (1.0.0)\n                                                  cl_ext_image_unorm_int_2_101010                                  0x400000 (1.0.0)\n                                                  cl_khr_pci_bus_info                                              0x400000 (1.0.0)\n                                                  cl_khr_priority_hints                                            0x400000 (1.0.0)\n                                                  cl_khr_device_uuid                                               0x400000 (1.0.0)\n                                                  cl_khr_subgroup_shuffle                                          0x400000 (1.0.0)\n                                                  cl_khr_subgroup_shuffle_relative                                 0x400000 (1.0.0)\n                                                  cl_arm_shared_virtual_memory                                     0x400000 (1.0.0)\n                                                  cl_ext_buffer_device_address                                     0x400002 (1.0.2)\n\n  Platform Name                                   Portable Computing Language\nNumber of devices                                 1\n  Device Name                                     cpu-haswell-Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz\n  Device Vendor                                   GenuineIntel\n  Device Vendor ID                                0x8086\n  Device Version                                  OpenCL 3.0 PoCL HSTR: cpu-x86_64-pc-linux-gnu-haswell\n  Device Numeric Version                          0xc00000 (3.0.0)\n  Driver Version                                  5.0+debian\n  Device OpenCL C Version                         OpenCL C 1.2 PoCL\n  Device OpenCL C all versions                    OpenCL C                                                         0x400000 (1.0.0)\n                                                  OpenCL C                                                         0x401000 (1.1.0)\n                                                  OpenCL C                                                         0x402000 (1.2.0)\n                                                  OpenCL C                                                         0xc00000 (3.0.0)\n  Device OpenCL C features                        __opencl_c_3d_image_writes                                       0xc00000 (3.0.0)\n                                                  __opencl_c_images                                                0xc00000 (3.0.0)\n                                                  __opencl_c_atomic_order_acq_rel                                  0xc00000 (3.0.0)\n                                                  __opencl_c_atomic_order_seq_cst                                  0xc00000 (3.0.0)\n                                                  __opencl_c_atomic_scope_device                                   0xc00000 (3.0.0)\n                                                  __opencl_c_program_scope_global_variables                        0xc00000 (3.0.0)\n                                                  __opencl_c_generic_address_space                                 0xc00000 (3.0.0)\n                                                  __opencl_c_subgroups                                             0xc00000 (3.0.0)\n                                                  __opencl_c_atomic_scope_all_devices                              0xc00000 (3.0.0)\n                                                  __opencl_c_read_write_images                                     0xc00000 (3.0.0)\n                                                  __opencl_c_fp64                                                  0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp32_global_atomic_add                            0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp32_local_atomic_add                             0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp32_global_atomic_min_max                        0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp32_local_atomic_min_max                         0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp64_global_atomic_add                            0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp64_local_atomic_add                             0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp64_global_atomic_min_max                        0xc00000 (3.0.0)\n                                                  __opencl_c_ext_fp64_local_atomic_min_max                         0xc00000 (3.0.0)\n                                                  __opencl_c_int64                                                 0xc00000 (3.0.0)\n  Latest conformance test passed                  v2022-04-19-01\n  Device Type                                     CPU\n  Device Profile                                  FULL_PROFILE\n  Device Available                                Yes\n  Compiler Available                              Yes\n  Linker Available                                Yes\n  Max compute units                               8\n  Max clock frequency                             4500MHz\n  Device Partition                                (core)\n    Max number of sub-devices                     8\n    Supported partition types                     equally, by counts\n    Supported affinity domains                    (n/a)\n  Max work item dimensions                        3\n  Max work item sizes                             4096x4096x4096\n  Max work group size                             4096\n  Preferred work group size multiple (device)     8\n  Preferred work group size multiple (kernel)     8\n  Max sub-groups per work group                   128\n  Sub-group sizes (Intel)                         1, 2, 4, 8, 16, 32, 64, 128, 256, 512\n  Preferred / native vector sizes                 \n    char                                                16 / 16      \n    short                                               16 / 16      \n    int                                                  8 / 8       \n    long                                                 4 / 4       \n    half                                                 0 / 0        (n/a)\n    float                                                8 / 8       \n    double                                               4 / 4        (cl_khr_fp64)\n  Half-precision Floating-point support           (n/a)\n  Single-precision Floating-point support         (core)\n    Denormals                                     Yes\n    Infinity and NANs                             Yes\n    Round to nearest                              Yes\n    Round to zero                                 Yes\n    Round to infinity                             Yes\n    IEEE754-2008 fused multiply-add               Yes\n    Support is emulated in software               No\n    Correctly-rounded divide and sqrt operations  Yes\n  Double-precision Floating-point support         (cl_khr_fp64)\n    Denormals                                     Yes\n    Infinity and NANs                             Yes\n    Round to nearest                              Yes\n    Round to zero                                 Yes\n    Round to infinity                             Yes\n    IEEE754-2008 fused multiply-add               Yes\n    Support is emulated in software               No\n  Address bits                                    64, Little-Endian\n  Global memory size                              31457779712 (29.3GiB)\n  Error Correction support                        No\n  Max memory allocation                           8589934592 (8GiB)\n  Unified memory for Host and Device              Yes\n  Shared Virtual Memory (SVM) capabilities        (core)\n    Coarse-grained buffer sharing                 Yes\n    Fine-grained buffer sharing                   Yes\n    Fine-grained system sharing                   No\n    Atomics                                       Yes\n  Unified Shared Memory (USM)                     (cl_intel_unified_shared_memory)\n  Host USM capabilities (Intel)                   USM access, USM atomic access\n  Device USM capabilities (Intel)                 USM access, USM atomic access\n  Single-Device USM caps (Intel)                  USM access, USM atomic access\n  Cross-Device USM caps (Intel)                   (n/a)\n  Shared System USM caps (Intel)                  (n/a)\n  Minimum alignment for any data type             128 bytes\n  Alignment of base address                       1024 bits (128 bytes)\n  Preferred alignment for atomics                 \n    SVM                                           64 bytes\n    Global                                        64 bytes\n    Local                                         64 bytes\n  Atomic memory capabilities                      relaxed, acquire/release, sequentially-consistent, work-group scope, device scope, all-devices scope\n  Atomic fence capabilities                       relaxed, acquire/release, sequentially-consistent, work-item scope, work-group scope, device scope\n  Max size for global variable                    64000 (62.5KiB)\n  Preferred total size of global vars             262144 (256KiB)\n  Global Memory cache type                        Read/Write\n  Global Memory cache size                        8388608 (8MiB)\n  Global Memory cache line size                   64 bytes\n  Image support                                   Yes\n    Max number of samplers per kernel             16\n    Max size for 1D images from buffer            536870912 pixels\n    Max 1D or 2D image array size                 2048 images\n    Base address alignment for 2D image buffers   0 bytes\n    Pitch alignment for 2D image buffers          0 pixels\n    Max 2D image size                             16384x16384 pixels\n    Max 3D image size                             2048x2048x2048 pixels\n    Max number of read image args                 128\n    Max number of write image args                128\n    Max number of read/write image args           128\n  Pipe support                                    No\n  Max number of pipe args                         0\n  Max active pipe reservations                    0\n  Max pipe packet size                            0\n  Local memory type                               Global\n  Local memory size                               262144 (256KiB)\n  Max number of constant args                     8\n  Max constant buffer size                        262144 (256KiB)\n  Generic address space support                   Yes\n  Max size of kernel argument                     1024\n  Queue properties (on host)                      \n    Out-of-order execution                        Yes\n    Profiling                                     Yes\n  Device enqueue capabilities                     (n/a)\n  Queue properties (on device)                    \n    Out-of-order execution                        No\n    Profiling                                     No\n    Preferred size                                0\n    Max size                                      0\n  Max queues on device                            0\n  Max events on device                            0\n  Command buffer capabilities                     kernel printf, simultaneous use, out of order\n    Required queue properties for command buffer  \n    Out-of-order execution                        No\n    Profiling                                     No\n  Prefer user sync for interop                    Yes\n  Profiling timer resolution                      1ns\n  Execution capabilities                          \n    Run OpenCL kernels                            Yes\n    Run native kernels                            Yes\n    Non-uniform work-groups                       No\n    Work-group collective functions               No\n    Sub-group independent forward progress        Yes\n    IL version                                    (n/a)\n    ILs with version                              (n/a)\n    SPIR versions                                 (n/a)\n  printf() buffer size                            16777216 (16MiB)\n  Built-in kernels                                pocl.add.i8;org.khronos.openvx.scale_image.nn.u8;org.khronos.openvx.scale_image.bl.u8;org.khronos.openvx.tensor_convert_depth.wrap.u8.f32\n  Built-in kernels with version                   pocl.add.i8                                                      0x402000 (1.2.0)\n                                                  org.khronos.openvx.scale_image.nn.u8                             0x402000 (1.2.0)\n                                                  org.khronos.openvx.scale_image.bl.u8                             0x402000 (1.2.0)\n                                                  org.khronos.openvx.tensor_convert_depth.wrap.u8.f32              0x402000 (1.2.0)\n  Device Extensions                               cl_khr_byte_addressable_store cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_3d_image_writes cl_khr_command_buffer cl_pocl_pinned_buffers cl_khr_subgroups cl_intel_unified_shared_memory cl_khr_subgroup_ballot cl_khr_subgroup_shuffle cl_intel_subgroups cl_intel_required_subgroup_size cl_ext_float_atomics cl_khr_spir cl_khr_fp64 cl_khr_int64_base_atomics cl_khr_int64_extended_atomics\n  Device Extensions with Version                  cl_khr_byte_addressable_store                                    0x400000 (1.0.0)\n                                                  cl_khr_global_int32_base_atomics                                 0x400000 (1.0.0)\n                                                  cl_khr_global_int32_extended_atomics                             0x400000 (1.0.0)\n                                                  cl_khr_local_int32_base_atomics                                  0x400000 (1.0.0)\n                                                  cl_khr_local_int32_extended_atomics                              0x400000 (1.0.0)\n                                                  cl_khr_3d_image_writes                                           0x400000 (1.0.0)\n                                                  cl_khr_command_buffer                                              0x9004 (0.9.4)\n                                                  cl_pocl_pinned_buffers                                             0x1000 (0.1.0)\n                                                  cl_khr_subgroups                                                 0x400000 (1.0.0)\n                                                  cl_intel_unified_shared_memory                                   0x400000 (1.0.0)\n                                                  cl_khr_subgroup_ballot                                           0x400000 (1.0.0)\n                                                  cl_khr_subgroup_shuffle                                          0x400000 (1.0.0)\n                                                  cl_intel_subgroups                                               0x400000 (1.0.0)\n                                                  cl_intel_required_subgroup_size                                  0x400000 (1.0.0)\n                                                  cl_ext_float_atomics                                             0x400000 (1.0.0)\n                                                  cl_khr_spir                                                      0x801000 (2.1.0)\n                                                  cl_khr_fp64                                                      0x400000 (1.0.0)\n                                                  cl_khr_int64_base_atomics                                        0x400000 (1.0.0)\n                                                  cl_khr_int64_extended_atomics                                    0x400000 (1.0.0)\n\n\n  Platform Name                                   AMD Accelerated Parallel Processing\nNumber of devices                                 0\n\nNULL platform behavior\n  clGetPlatformInfo(NULL, CL_PLATFORM_NAME, ...)  rusticl\n  clGetDeviceIDs(NULL, CL_DEVICE_TYPE_ALL, ...)   Success [MESA]\n  clCreateContext(NULL, ...) [default]            Success [MESA]\n  clCreateContext(NULL, ...) [other]              Success [POCL]\n  clCreateContextFromType(NULL, CL_DEVICE_TYPE_DEFAULT)  Success (1)\n    Platform Name                                 rusticl\n    Device Name                                   AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\n  clCreateContextFromType(NULL, CL_DEVICE_TYPE_CPU)  No devices found in platform\n  clCreateContextFromType(NULL, CL_DEVICE_TYPE_GPU)  Success (1)\n    Platform Name                                 rusticl\n    Device Name                                   AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\n  clCreateContextFromType(NULL, CL_DEVICE_TYPE_ACCELERATOR)  No devices found in platform\n  clCreateContextFromType(NULL, CL_DEVICE_TYPE_CUSTOM)  No devices found in platform\n  clCreateContextFromType(NULL, CL_DEVICE_TYPE_ALL)  Success (1)\n    Platform Name                                 rusticl\n    Device Name                                   AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\n\nICD loader properties\n  ICD loader Name                                 OpenCL ICD Loader\n  ICD loader Vendor                               OCL Icd free software\n  ICD loader Version                              2.3.2\n  ICD loader Profile                              OpenCL 3.0\n",
+      "stdout_sha256": "264501e8e0e19ac14c5f7ce102debf90c8ae6f20a8cfb25122e0977f70b20e29",
+      "truncated": false
+    },
+    "clinfo_list": {
+      "available": true,
+      "command": [
+        "clinfo",
+        "-l"
+      ],
+      "elapsed_seconds": 0.10146061299019493,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Platform #0: rusticl\n `-- Device #0: AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\nPlatform #1: Portable Computing Language\n `-- Device #0: cpu-haswell-Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz\nPlatform #2: AMD Accelerated Parallel Processing\n",
+      "stdout_sha256": "f4d27b9463256d0263d18ca6867070ae2fa63a84e8c5b67b1d85f856fb6f68f4",
+      "truncated": false
+    },
+    "cmake": {
+      "available": true,
+      "command": [
+        "cmake",
+        "--version"
+      ],
+      "elapsed_seconds": 0.006439217002480291,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "cmake version 3.28.3\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).\n",
+      "stdout_sha256": "d3d5b682f3f5ef5b24a79ed8cf4b8c5868fc950dad48cab1be0e3c060a77f8ee",
+      "truncated": false
+    },
+    "df": {
+      "available": true,
+      "command": [
+        "df",
+        "-B1",
+        "--output=source,fstype,size,used,avail,pcent,target",
+        "/home/boggersthefish/ts-lm-genesis"
+      ],
+      "elapsed_seconds": 0.0022249739995459095,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Filesystem     Type    1B-blocks         Used        Avail Use% Mounted on\n/dev/sda2      ext4 470887243776 313111953408 133780254720  71% /\n",
+      "stdout_sha256": "4191999ba847f7dbcbf2b98e7cfe124afe3f52a330351f30f8cebdea1d395b2d",
+      "truncated": false
+    },
+    "findmnt": {
+      "available": true,
+      "command": [
+        "findmnt",
+        "-J",
+        "-T",
+        "/home/boggersthefish/ts-lm-genesis"
+      ],
+      "elapsed_seconds": 0.001512686998466961,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/\",\n         \"source\": \"/dev/sda2\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime,errors=remount-ro\"\n      }\n   ]\n}\n",
+      "stdout_sha256": "af28c1fbd0ce1437190be691483fc1fb01450f049bf228259608cb3ff4cebb85",
+      "truncated": false
+    },
+    "gcc": {
+      "available": true,
+      "command": [
+        "gcc",
+        "--version"
+      ],
+      "elapsed_seconds": 0.0009864679886959493,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stdout_sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048",
+      "truncated": false
+    },
+    "gxx": {
+      "available": true,
+      "command": [
+        "g++",
+        "--version"
+      ],
+      "elapsed_seconds": 0.001113859994802624,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stdout_sha256": "59d1cbef41d4ae78d5063d525b7aa13d18dc0493ea00537efc19b2ee398cb5a8",
+      "truncated": false
+    },
+    "lsblk": {
+      "available": true,
+      "command": [
+        "lsblk",
+        "--json",
+        "--bytes",
+        "-o",
+        "NAME,KNAME,PATH,TYPE,SIZE,ROTA,MODEL,SERIAL,FSTYPE,MOUNTPOINTS"
+      ],
+      "elapsed_seconds": 0.003501505998428911,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\n   \"blockdevices\": [\n      {\n         \"name\": \"sda\",\n         \"kname\": \"sda\",\n         \"path\": \"/dev/sda\",\n         \"type\": \"disk\",\n         \"size\": 480103981056,\n         \"rota\": false,\n         \"model\": \"SanDisk Ultra II 480GB\",\n         \"serial\": \"164616425046\",\n         \"fstype\": null,\n         \"mountpoints\": [\n             null\n         ],\n         \"children\": [\n            {\n               \"name\": \"sda1\",\n               \"kname\": \"sda1\",\n               \"path\": \"/dev/sda1\",\n               \"type\": \"part\",\n               \"size\": 536870912,\n               \"rota\": false,\n               \"model\": null,\n               \"serial\": null,\n               \"fstype\": \"vfat\",\n               \"mountpoints\": [\n                   \"/boot/efi\"\n               ]\n            },{\n               \"name\": \"sda2\",\n               \"kname\": \"sda2\",\n               \"path\": \"/dev/sda2\",\n               \"type\": \"part\",\n               \"size\": 479565185024,\n               \"rota\": false,\n               \"model\": null,\n               \"serial\": null,\n               \"fstype\": \"ext4\",\n               \"mountpoints\": [\n                   \"/\"\n               ]\n            }\n         ]\n      },{\n         \"name\": \"sdb\",\n         \"kname\": \"sdb\",\n         \"path\": \"/dev/sdb\",\n         \"type\": \"disk\",\n         \"size\": 1000204886016,\n         \"rota\": true,\n         \"model\": \"ST1000DM010-2EP102\",\n         \"serial\": \"Z9A79AVE\",\n         \"fstype\": null,\n         \"mountpoints\": [\n             null\n         ],\n         \"children\": [\n            {\n               \"name\": \"sdb1\",\n               \"kname\": \"sdb1\",\n               \"path\": \"/dev/sdb1\",\n               \"type\": \"part\",\n               \"size\": 1000203091968,\n               \"rota\": true,\n               \"model\": null,\n               \"serial\": null,\n               \"fstype\": \"ntfs\",\n               \"mountpoints\": [\n                   \"/mnt/ts-data\"\n               ]\n            }\n         ]\n      }\n   ]\n}\n",
+      "stdout_sha256": "1c165b3aa728c0e8b2e12f1e78ec0533010f578b204ee4b61826845bdc6c92e2",
+      "truncated": false
+    },
+    "lscpu": {
+      "available": true,
+      "command": [
+        "lscpu",
+        "--json"
+      ],
+      "elapsed_seconds": 0.003568577012629248,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\n   \"lscpu\": [\n      {\n         \"field\": \"Architecture:\",\n         \"data\": \"x86_64\"\n      },{\n         \"field\": \"CPU op-mode(s):\",\n         \"data\": \"32-bit, 64-bit\"\n      },{\n         \"field\": \"Address sizes:\",\n         \"data\": \"39 bits physical, 48 bits virtual\"\n      },{\n         \"field\": \"Byte Order:\",\n         \"data\": \"Little Endian\"\n      },{\n         \"field\": \"CPU(s):\",\n         \"data\": \"8\"\n      },{\n         \"field\": \"On-line CPU(s) list:\",\n         \"data\": \"0-7\"\n      },{\n         \"field\": \"Vendor ID:\",\n         \"data\": \"GenuineIntel\"\n      },{\n         \"field\": \"Model name:\",\n         \"data\": \"Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz\"\n      },{\n         \"field\": \"CPU family:\",\n         \"data\": \"6\"\n      },{\n         \"field\": \"Model:\",\n         \"data\": \"158\"\n      },{\n         \"field\": \"Thread(s) per core:\",\n         \"data\": \"2\"\n      },{\n         \"field\": \"Core(s) per socket:\",\n         \"data\": \"4\"\n      },{\n         \"field\": \"Socket(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Stepping:\",\n         \"data\": \"9\"\n      },{\n         \"field\": \"CPU(s) scaling MHz:\",\n         \"data\": \"78%\"\n      },{\n         \"field\": \"CPU max MHz:\",\n         \"data\": \"4500.0000\"\n      },{\n         \"field\": \"CPU min MHz:\",\n         \"data\": \"800.0000\"\n      },{\n         \"field\": \"BogoMIPS:\",\n         \"data\": \"8400.00\"\n      },{\n         \"field\": \"Flags:\",\n         \"data\": \"fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities\"\n      },{\n         \"field\": \"Virtualization:\",\n         \"data\": \"VT-x\"\n      },{\n         \"field\": \"L1d cache:\",\n         \"data\": \"128 KiB (4 instances)\"\n      },{\n         \"field\": \"L1i cache:\",\n         \"data\": \"128 KiB (4 instances)\"\n      },{\n         \"field\": \"L2 cache:\",\n         \"data\": \"1 MiB (4 instances)\"\n      },{\n         \"field\": \"L3 cache:\",\n         \"data\": \"8 MiB (1 instance)\"\n      },{\n         \"field\": \"NUMA node(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"NUMA node0 CPU(s):\",\n         \"data\": \"0-7\"\n      },{\n         \"field\": \"Vulnerability Gather data sampling:\",\n         \"data\": \"Vulnerable\"\n      },{\n         \"field\": \"Vulnerability Ghostwrite:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Indirect target selection:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Itlb multihit:\",\n         \"data\": \"KVM: Mitigation: Split huge pages\"\n      },{\n         \"field\": \"Vulnerability L1tf:\",\n         \"data\": \"Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Mds:\",\n         \"data\": \"Mitigation; Clear CPU buffers; SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Meltdown:\",\n         \"data\": \"Mitigation; PTI\"\n      },{\n         \"field\": \"Vulnerability Mmio stale data:\",\n         \"data\": \"Mitigation; Clear CPU buffers; SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Old microcode:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Reg file data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Retbleed:\",\n         \"data\": \"Mitigation; IBRS\"\n      },{\n         \"field\": \"Vulnerability Spec rstack overflow:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec store bypass:\",\n         \"data\": \"Mitigation; Speculative Store Bypass disabled via prctl\"\n      },{\n         \"field\": \"Vulnerability Spectre v1:\",\n         \"data\": \"Mitigation; usercopy/swapgs barriers and __user pointer sanitization\"\n      },{\n         \"field\": \"Vulnerability Spectre v2:\",\n         \"data\": \"Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\"\n      },{\n         \"field\": \"Vulnerability Srbds:\",\n         \"data\": \"Mitigation; Microcode\"\n      },{\n         \"field\": \"Vulnerability Tsa:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsx async abort:\",\n         \"data\": \"Mitigation; TSX disabled\"\n      },{\n         \"field\": \"Vulnerability Vmscape:\",\n         \"data\": \"Mitigation; IBPB before exit to userspace\"\n      }\n   ]\n}\n",
+      "stdout_sha256": "fcb8b586d0f4dd370b1f3b54e5bb9659934efa71351f0377c068513da7fdcee1",
+      "truncated": false
+    },
+    "lspci": {
+      "available": true,
+      "command": [
+        "lspci",
+        "-nnk"
+      ],
+      "elapsed_seconds": 0.010552221996476874,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "00:00.0 Host bridge [0600]: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:591f] (rev 05)\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [1462:7a63]\n\tKernel driver in use: skl_uncore\n00:01.0 PCI bridge [0604]: Intel Corporation 6th-10th Gen Core Processor PCIe Controller (x16) [8086:1901] (rev 05)\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 6th-10th Gen Core Processor PCIe Controller (x16) [1462:7a63]\n\tKernel driver in use: pcieport\n00:08.0 System peripheral [0880]: Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model [8086:1911]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model [1462:7a63]\n00:14.0 USB controller [0c03]: Intel Corporation 200 Series/Z370 Chipset Family USB 3.0 xHCI Controller [8086:a2af]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series/Z370 Chipset Family USB 3.0 xHCI Controller [1462:7a63]\n\tKernel driver in use: xhci_hcd\n00:14.2 Signal processing controller [1180]: Intel Corporation 200 Series PCH Thermal Subsystem [8086:a2b1]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH Thermal Subsystem [1462:7a63]\n00:16.0 Communication controller [0780]: Intel Corporation 200 Series PCH CSME HECI #1 [8086:a2ba]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH CSME HECI [1462:7a63]\n\tKernel driver in use: mei_me\n\tKernel modules: mei_me\n00:17.0 SATA controller [0106]: Intel Corporation 200 Series PCH SATA controller [AHCI mode] [8086:a282]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH SATA controller [AHCI mode] [1462:7a63]\n\tKernel driver in use: ahci\n\tKernel modules: ahci\n00:1b.0 PCI bridge [0604]: Intel Corporation 200 Series PCH PCI Express Root Port #17 [8086:a2e7] (rev f0)\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH PCI Express Root Port [1462:7a63]\n\tKernel driver in use: pcieport\n00:1b.4 PCI bridge [0604]: Intel Corporation 200 Series PCH PCI Express Root Port #21 [8086:a2eb] (rev f0)\n\tKernel driver in use: pcieport\n00:1c.0 PCI bridge [0604]: Intel Corporation 200 Series PCH PCI Express Root Port #1 [8086:a290] (rev f0)\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH PCI Express Root Port [1462:7a63]\n\tKernel driver in use: pcieport\n00:1c.4 PCI bridge [0604]: Intel Corporation 200 Series PCH PCI Express Root Port #5 [8086:a294] (rev f0)\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH PCI Express Root Port [1462:7a63]\n\tKernel driver in use: pcieport\n00:1f.0 ISA bridge [0601]: Intel Corporation 200 Series PCH LPC Controller (Z270) [8086:a2c5]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH LPC Controller (Z270) [1462:7a63]\n00:1f.2 Memory controller [0580]: Intel Corporation 200 Series/Z370 Chipset Family Power Management Controller [8086:a2a1]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series/Z370 Chipset Family Power Management Controller [1462:7a63]\n00:1f.3 Audio device [0403]: Intel Corporation 200 Series PCH HD Audio [8086:a2f0]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series PCH HD Audio [1462:da63]\n\tKernel driver in use: snd_hda_intel\n\tKernel modules: snd_soc_avs, snd_hda_intel\n00:1f.4 SMBus [0c05]: Intel Corporation 200 Series/Z370 Chipset Family SMBus Controller [8086:a2a3]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] 200 Series/Z370 Chipset Family SMBus Controller [1462:7a63]\n\tKernel driver in use: i801_smbus\n\tKernel modules: i2c_i801\n00:1f.6 Ethernet controller [0200]: Intel Corporation Ethernet Connection (2) I219-V [8086:15b8]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] Ethernet Connection (2) I219-V [1462:7a63]\n\tKernel driver in use: e1000e\n\tKernel modules: e1000e\n01:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Ellesmere [Radeon RX 470/480/570/570X/580/580X/590] [1002:67df] (rev c7)\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] Radeon RX 480 Gaming X 8GB [1462:3413]\n\tKernel driver in use: amdgpu\n\tKernel modules: amdgpu\n01:00.1 Audio device [0403]: Advanced Micro Devices, Inc. [AMD/ATI] Ellesmere HDMI Audio [Radeon RX 470/480 / 570/580/590] [1002:aaf0]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] Ellesmere HDMI Audio [Radeon RX 470/480 / 570/580/590] [1462:aaf0]\n\tKernel driver in use: snd_hda_intel\n\tKernel modules: snd_hda_intel\n03:00.0 Network controller [0280]: Broadcom Inc. and subsidiaries BCM4360 802.11ac Dual Band Wireless Network Adapter [14e4:43a0] (rev 03)\n\tSubsystem: Broadcom Inc. and subsidiaries BCM4360 802.11ac Dual Band Wireless Network Adapter [14e4:0619]\n\tKernel driver in use: wl\n\tKernel modules: bcma, wl\n05:00.0 USB controller [0c03]: ASMedia Technology Inc. ASM2142/ASM3142 USB 3.1 Host Controller [1b21:2142]\n\tSubsystem: Micro-Star International Co., Ltd. [MSI] ASM2142/ASM3142 USB 3.1 Host Controller [1462:7a63]\n\tKernel driver in use: xhci_hcd\n",
+      "stdout_sha256": "a5ab4f39e7c24170400449a879df08f84f9160e65fca1f5dc828253e716e97db",
+      "truncated": false
+    },
+    "mesa_packages": {
+      "available": true,
+      "command": [
+        "dpkg-query",
+        "-W",
+        "-f=${Package}\\t${Version}\\n",
+        "mesa-opencl-icd",
+        "mesa-vulkan-drivers",
+        "libglx-mesa0",
+        "clinfo",
+        "vulkan-tools",
+        "ocl-icd-libopencl1",
+        "libopenblas0-pthread"
+      ],
+      "elapsed_seconds": 0.020431800003279932,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "clinfo\t3.0.23.01.25-1build1\nlibglx-mesa0\t25.2.8-0ubuntu0.24.04.2\nlibopenblas0-pthread\t0.3.26+ds-1ubuntu0.1\nmesa-opencl-icd\t25.2.8-0ubuntu0.24.04.2\nmesa-vulkan-drivers\t25.2.8-0ubuntu0.24.04.2\nocl-icd-libopencl1\t2.3.2-1build1\nvulkan-tools\t1.3.275.0+dfsg1-1\n",
+      "stdout_sha256": "1eb7fed02e7b6e6719170496dd7fd90d93f2a3c2a9180fff88a0ecbc6adcc4c7",
+      "truncated": false
+    },
+    "opengl": {
+      "available": true,
+      "command": [
+        "glxinfo",
+        "-B"
+      ],
+      "elapsed_seconds": 0.06332623699563555,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "name of display: :0\ndisplay: :0  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: AMD (0x1002)\n    Device: AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic) (0x67df)\n    Version: 25.2.8\n    Accelerated: yes\n    Video memory: 8192MB\n    Unified memory: no\n    Preferred profile: core (0x1)\n    Max core profile version: 4.6\n    Max compat profile version: 4.6\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 7741 MB, largest block: 7741 MB\n    VBO free aux. memory - total: 15925 MB, largest block: 15925 MB\n    Texture free memory - total: 7741 MB, largest block: 7741 MB\n    Texture free aux. memory - total: 15925 MB, largest block: 15925 MB\n    Renderbuffer free memory - total: 7741 MB, largest block: 7741 MB\n    Renderbuffer free aux. memory - total: 15925 MB, largest block: 15925 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 8192 MB\n    Total available memory: 24216 MB\n    Currently available dedicated video memory: 7741 MB\nOpenGL vendor string: AMD\nOpenGL renderer string: AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\nOpenGL core profile version string: 4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.2\nOpenGL core profile shading language version string: 4.60\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.6 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.2\nOpenGL shading language version string: 4.60\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.2\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+      "stdout_sha256": "6ff36b8ac73c776f260fbf79b5023ea903789ce050afd455e39765dc91f5e1a8",
+      "truncated": false
+    },
+    "rocminfo": {
+      "available": false,
+      "command": [
+        "rocminfo"
+      ],
+      "returncode": null,
+      "stderr": "rocminfo not found",
+      "stderr_sha256": "d174fdcf6507951a792da41f374b284d26a339ab1fb9a574660e659705a3b9c8",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "rustc": {
+      "available": false,
+      "command": [
+        "rustc",
+        "--version"
+      ],
+      "returncode": null,
+      "stderr": "rustc not found",
+      "stderr_sha256": "4c166b5113d57e1b7117e940bbd5cbf487e73248248f540726b116e0a462af72",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "sensors": {
+      "available": true,
+      "command": [
+        "sensors",
+        "-j"
+      ],
+      "elapsed_seconds": 0.0024856579984771088,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\n   \"amdgpu-pci-0100\":{\n      \"Adapter\": \"PCI adapter\",\n      \"vddgfx\":{\n         \"in0_input\": 1.006\n      },\n      \"fan1\":{\n         \"fan1_input\": 10.000,\n         \"fan1_min\": 0.000,\n         \"fan1_max\": 2900.000\n      },\n      \"edge\":{\n         \"temp1_input\": 58.000,\n         \"temp1_crit\": 94.000,\n         \"temp1_crit_hyst\": -273.150\n      },\n      \"PPT\":{\n         \"power1_input\": 29.018,\n         \"power1_cap\": 180.000\n      }\n   },\n   \"acpitz-acpi-0\":{\n      \"Adapter\": \"ACPI interface\",\n      \"temp1\":{\n         \"temp1_input\": 27.800\n      },\n      \"temp2\":{\n         \"temp2_input\": 29.800\n      }\n   },\n   \"coretemp-isa-0000\":{\n      \"Adapter\": \"ISA adapter\",\n      \"Package id 0\":{\n         \"temp1_input\": 37.000,\n         \"temp1_max\": 80.000,\n         \"temp1_crit\": 100.000,\n         \"temp1_crit_alarm\": 0.000\n      },\n      \"Core 0\":{\n         \"temp2_input\": 47.000,\n         \"temp2_max\": 80.000,\n         \"temp2_crit\": 100.000,\n         \"temp2_crit_alarm\": 0.000\n      },\n      \"Core 1\":{\n         \"temp3_input\": 46.000,\n         \"temp3_max\": 80.000,\n         \"temp3_crit\": 100.000,\n         \"temp3_crit_alarm\": 0.000\n      },\n      \"Core 2\":{\n         \"temp4_input\": 43.000,\n         \"temp4_max\": 80.000,\n         \"temp4_crit\": 100.000,\n         \"temp4_crit_alarm\": 0.000\n      },\n      \"Core 3\":{\n         \"temp5_input\": 51.000,\n         \"temp5_max\": 80.000,\n         \"temp5_crit\": 100.000,\n         \"temp5_crit_alarm\": 0.000\n      }\n   }\n}\n",
+      "stdout_sha256": "8857a0449bc463ce0dcd4ba4ab2aa69a4cd72d6ccb1427067dc017b3b68acc63",
+      "truncated": false
+    },
+    "swapon": {
+      "available": true,
+      "command": [
+        "swapon",
+        "--show=NAME,TYPE,SIZE,USED,PRIO",
+        "--bytes",
+        "--noheadings"
+      ],
+      "elapsed_seconds": 0.0012799959949916229,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "/swapfile file 2147479552 10399744   -2\n",
+      "stdout_sha256": "06a788443f7d85ec59211a813d8b6ffcc798ca75da4f6b6fa03ecccdb6e73c2a",
+      "truncated": false
+    },
+    "system_python": {
+      "available": true,
+      "command": [
+        "/usr/bin/python3",
+        "--version"
+      ],
+      "elapsed_seconds": 0.0009930660016834736,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Python 3.12.3\n",
+      "stdout_sha256": "5b3e43dc38ca01e3f5a7854ba50d4330864b0c1e0f646650b2c78cf072acc366",
+      "truncated": false
+    },
+    "system_torch": {
+      "available": true,
+      "command": [
+        "/usr/bin/python3",
+        "-c",
+        "import torch; print(torch.__version__); print(torch.__config__.show())"
+      ],
+      "elapsed_seconds": 0.10650151601294056,
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'torch'\n",
+      "stderr_sha256": "65a56d7427ccbcd592ad8619ea8e9f129d652fd830368c863504b58e6fb6b815",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "vulkan": {
+      "available": true,
+      "command": [
+        "vulkaninfo",
+        "--summary"
+      ],
+      "elapsed_seconds": 0.07154754101065919,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "==========\nVULKANINFO\n==========\n\nVulkan Instance Version: 1.3.275\n\n\nInstance Extensions: count = 24\n-------------------------------\nVK_EXT_acquire_drm_display             : extension revision 1\nVK_EXT_acquire_xlib_display            : extension revision 1\nVK_EXT_debug_report                    : extension revision 10\nVK_EXT_debug_utils                     : extension revision 2\nVK_EXT_direct_mode_display             : extension revision 1\nVK_EXT_display_surface_counter         : extension revision 1\nVK_EXT_headless_surface                : extension revision 1\nVK_EXT_surface_maintenance1            : extension revision 1\nVK_EXT_swapchain_colorspace            : extension revision 5\nVK_KHR_device_group_creation           : extension revision 1\nVK_KHR_display                         : extension revision 23\nVK_KHR_external_fence_capabilities     : extension revision 1\nVK_KHR_external_memory_capabilities    : extension revision 1\nVK_KHR_external_semaphore_capabilities : extension revision 1\nVK_KHR_get_display_properties2         : extension revision 1\nVK_KHR_get_physical_device_properties2 : extension revision 2\nVK_KHR_get_surface_capabilities2       : extension revision 1\nVK_KHR_portability_enumeration         : extension revision 1\nVK_KHR_surface                         : extension revision 25\nVK_KHR_surface_protected_capabilities  : extension revision 1\nVK_KHR_wayland_surface                 : extension revision 6\nVK_KHR_xcb_surface                     : extension revision 6\nVK_KHR_xlib_surface                    : extension revision 6\nVK_LUNARG_direct_driver_loading        : extension revision 1\n\nInstance Layers: count = 3\n--------------------------\nVK_LAYER_INTEL_nullhw       INTEL NULL HW                1.1.73   version 1\nVK_LAYER_MESA_device_select Linux device selection layer 1.4.303  version 1\nVK_LAYER_MESA_overlay       Mesa Overlay layer           1.4.303  version 1\n\nDevices:\n========\nGPU0:\n\tapiVersion         = 1.4.318\n\tdriverVersion      = 25.2.8\n\tvendorID           = 0x1002\n\tdeviceID           = 0x67df\n\tdeviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU\n\tdeviceName         = AMD Radeon (TM) RX 480 Graphics (RADV POLARIS10)\n\tdriverID           = DRIVER_ID_MESA_RADV\n\tdriverName         = radv\n\tdriverInfo         = Mesa 25.2.8-0ubuntu0.24.04.2\n\tconformanceVersion = 1.4.0.0\n\tdeviceUUID         = 00000000-0100-0000-0000-000000000000\n\tdriverUUID         = 414d442d-4d45-5341-2d44-525600000000\nGPU1:\n\tapiVersion         = 1.4.318\n\tdriverVersion      = 25.2.8\n\tvendorID           = 0x10005\n\tdeviceID           = 0x0000\n\tdeviceType         = PHYSICAL_DEVICE_TYPE_CPU\n\tdeviceName         = llvmpipe (LLVM 20.1.2, 256 bits)\n\tdriverID           = DRIVER_ID_MESA_LLVMPIPE\n\tdriverName         = llvmpipe\n\tdriverInfo         = Mesa 25.2.8-0ubuntu0.24.04.2 (LLVM 20.1.2)\n\tconformanceVersion = 1.3.1.1\n\tdeviceUUID         = 6d657361-3235-2e32-2e38-2d3075627500\n\tdriverUUID         = 6c6c766d-7069-7065-5555-494400000000\n",
+      "stdout_sha256": "4fc862054086a172001d1085e9042fdda9baa4a8a51846de25ccc8d58a55daca",
+      "truncated": false
+    }
+  },
+  "cpu": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "architecture": "x86_64",
+    "caches": {
+      "l1d": "128 KiB (4 instances)",
+      "l1i": "128 KiB (4 instances)",
+      "l2": "1 MiB (4 instances)",
+      "l3": "8 MiB (1 instance)"
+    },
+    "cores_per_socket": 4,
+    "flags": [
+      "fpu",
+      "vme",
+      "de",
+      "pse",
+      "tsc",
+      "msr",
+      "pae",
+      "mce",
+      "cx8",
+      "apic",
+      "sep",
+      "mtrr",
+      "pge",
+      "mca",
+      "cmov",
+      "pat",
+      "pse36",
+      "clflush",
+      "dts",
+      "acpi",
+      "mmx",
+      "fxsr",
+      "sse",
+      "sse2",
+      "ss",
+      "ht",
+      "tm",
+      "pbe",
+      "syscall",
+      "nx",
+      "pdpe1gb",
+      "rdtscp",
+      "lm",
+      "constant_tsc",
+      "art",
+      "arch_perfmon",
+      "pebs",
+      "bts",
+      "rep_good",
+      "nopl",
+      "xtopology",
+      "nonstop_tsc",
+      "cpuid",
+      "aperfmperf",
+      "pni",
+      "pclmulqdq",
+      "dtes64",
+      "monitor",
+      "ds_cpl",
+      "vmx",
+      "est",
+      "tm2",
+      "ssse3",
+      "sdbg",
+      "fma",
+      "cx16",
+      "xtpr",
+      "pdcm",
+      "pcid",
+      "sse4_1",
+      "sse4_2",
+      "x2apic",
+      "movbe",
+      "popcnt",
+      "tsc_deadline_timer",
+      "aes",
+      "xsave",
+      "avx",
+      "f16c",
+      "rdrand",
+      "lahf_lm",
+      "abm",
+      "3dnowprefetch",
+      "cpuid_fault",
+      "pti",
+      "ssbd",
+      "ibrs",
+      "ibpb",
+      "stibp",
+      "tpr_shadow",
+      "flexpriority",
+      "ept",
+      "vpid",
+      "ept_ad",
+      "fsgsbase",
+      "tsc_adjust",
+      "bmi1",
+      "avx2",
+      "smep",
+      "bmi2",
+      "erms",
+      "invpcid",
+      "mpx",
+      "rdseed",
+      "adx",
+      "smap",
+      "clflushopt",
+      "intel_pt",
+      "xsaveopt",
+      "xsavec",
+      "xgetbv1",
+      "xsaves",
+      "dtherm",
+      "ida",
+      "arat",
+      "pln",
+      "pts",
+      "hwp",
+      "hwp_notify",
+      "hwp_act_window",
+      "hwp_epp",
+      "vnmi",
+      "md_clear",
+      "flush_l1d",
+      "arch_capabilities"
+    ],
+    "logical_cpus": 8,
+    "max_mhz": "4500.0000",
+    "min_mhz": "800.0000",
+    "model": "Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz",
+    "numa_nodes": 1,
+    "sockets": 1,
+    "thread_probe": {
+      "available": true,
+      "kind": "diagnostic_fp32_matmul_1024_not_backend_primary_result",
+      "rows": [
+        {
+          "checksum": 41.9355354309082,
+          "median_seconds": 0.018213286995887756,
+          "seconds": [
+            0.018334961001528427,
+            0.018213286995887756,
+            0.01842781199957244,
+            0.017147088001365773,
+            0.018166854992159642
+          ],
+          "threads": 1
+        },
+        {
+          "checksum": 41.9355354309082,
+          "median_seconds": 0.009273141986341216,
+          "seconds": [
+            0.008860204994562082,
+            0.009220305990311317,
+            0.010278586996719241,
+            0.010257183996145613,
+            0.009273141986341216
+          ],
+          "threads": 2
+        },
+        {
+          "checksum": 41.9355354309082,
+          "median_seconds": 0.005123777009430341,
+          "seconds": [
+            0.005019115007598884,
+            0.005123777009430341,
+            0.005104169002152048,
+            0.005304766993504018,
+            0.005961139002465643
+          ],
+          "threads": 4
+        },
+        {
+          "checksum": 41.9355354309082,
+          "median_seconds": 0.006025544993462972,
+          "seconds": [
+            0.006881068999064155,
+            0.0067316519998712465,
+            0.005949943006271496,
+            0.006025544993462972,
+            0.0053067789995111525
+          ],
+          "threads": 8
+        }
+      ]
+    },
+    "threads_per_core": 2
+  },
+  "gpu": {
+    "clinfo_platforms": [
+      "Platform #0: rusticl",
+      " `-- Device #0: AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)",
+      "Platform #1: Portable Computing Language",
+      " `-- Device #0: cpu-haswell-Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz",
+      "Platform #2: AMD Accelerated Parallel Processing"
+    ],
+    "pci": [
+      "01:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Ellesmere [Radeon RX 470/480/570/570X/580/580X/590] [1002:67df] (rev c7)",
+      "\tKernel driver in use: amdgpu"
+    ],
+    "rocm_assumed": false,
+    "rocminfo_available": false,
+    "rusticl_opencl": {
+      "clock_mhz": 1303,
+      "compute_units": 36,
+      "device_name": "AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)",
+      "device_version": "OpenCL 3.0",
+      "driver_version": "25.2.8-0ubuntu0.24.04.2",
+      "fp16_extension": true,
+      "fp64_extension": false,
+      "global_memory": 8589934592,
+      "local_memory": 65536,
+      "max_allocation": 2147483647,
+      "max_work_group": 1024,
+      "opencl_c_version": "OpenCL C 1.2",
+      "platform_name": "rusticl",
+      "rusticl_block_sha256": "4d6c18ef17538f35e3a905b7387dedf47eacb306cbefa40ccb0cf4914e04a990"
+    },
+    "sysfs": {
+      "busy_percent": {
+        "/sys/class/drm/card1/device/gpu_busy_percent": "23"
+      },
+      "mclk_states": {
+        "/sys/class/drm/card1/device/pp_dpm_mclk": "0: 300Mhz *\n1: 2000Mhz"
+      },
+      "performance_level": {
+        "/sys/class/drm/card1/device/power_dpm_force_performance_level": "auto"
+      },
+      "sclk_states": {
+        "/sys/class/drm/card1/device/pp_dpm_sclk": "0: 300Mhz \n1: 608Mhz \n2: 910Mhz \n3: 1077Mhz \n4: 1145Mhz \n5: 1191Mhz \n6: 1236Mhz *\n7: 1303Mhz"
+      },
+      "vram_total_bytes": {
+        "/sys/class/drm/card1/device/mem_info_vram_total": "8589934592"
+      },
+      "vram_used_bytes": {
+        "/sys/class/drm/card1/device/mem_info_vram_used": "468275200"
+      }
+    }
+  },
+  "graphics_compute_stack": {
+    "mesa_packages": [
+      "clinfo\t3.0.23.01.25-1build1",
+      "libglx-mesa0\t25.2.8-0ubuntu0.24.04.2",
+      "libopenblas0-pthread\t0.3.26+ds-1ubuntu0.1",
+      "mesa-opencl-icd\t25.2.8-0ubuntu0.24.04.2",
+      "mesa-vulkan-drivers\t25.2.8-0ubuntu0.24.04.2",
+      "ocl-icd-libopencl1\t2.3.2-1build1",
+      "vulkan-tools\t1.3.275.0+dfsg1-1"
+    ],
+    "opengl_summary": "name of display: :0\ndisplay: :0  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: AMD (0x1002)\n    Device: AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic) (0x67df)\n    Version: 25.2.8\n    Accelerated: yes\n    Video memory: 8192MB\n    Unified memory: no\n    Preferred profile: core (0x1)\n    Max core profile version: 4.6\n    Max compat profile version: 4.6\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nMemory info (GL_ATI_meminfo):\n    VBO free memory - total: 7741 MB, largest block: 7741 MB\n    VBO free aux. memory - total: 15925 MB, largest block: 15925 MB\n    Texture free memory - total: 7741 MB, largest block: 7741 MB\n    Texture free aux. memory - total: 15925 MB, largest block: 15925 MB\n    Renderbuffer free memory - total: 7741 MB, largest block: 7741 MB\n    Renderbuffer free aux. memory - total: 15925 MB, largest block: 15925 MB\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 8192 MB\n    Total available memory: 24216 MB\n    Currently available dedicated video memory: 7741 MB\nOpenGL vendor string: AMD\nOpenGL renderer string: AMD Radeon (TM) RX 480 Graphics (radeonsi, polaris10, ACO, DRM 3.64, 6.17.0-35-generic)\nOpenGL core profile version string: 4.6 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.2\nOpenGL core profile shading language version string: 4.60\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.6 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.2\nOpenGL shading language version string: 4.60\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 25.2.8-0ubuntu0.24.04.2\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+    "vulkan_summary": "==========\nVULKANINFO\n==========\n\nVulkan Instance Version: 1.3.275\n\n\nInstance Extensions: count = 24\n-------------------------------\nVK_EXT_acquire_drm_display             : extension revision 1\nVK_EXT_acquire_xlib_display            : extension revision 1\nVK_EXT_debug_report                    : extension revision 10\nVK_EXT_debug_utils                     : extension revision 2\nVK_EXT_direct_mode_display             : extension revision 1\nVK_EXT_display_surface_counter         : extension revision 1\nVK_EXT_headless_surface                : extension revision 1\nVK_EXT_surface_maintenance1            : extension revision 1\nVK_EXT_swapchain_colorspace            : extension revision 5\nVK_KHR_device_group_creation           : extension revision 1\nVK_KHR_display                         : extension revision 23\nVK_KHR_external_fence_capabilities     : extension revision 1\nVK_KHR_external_memory_capabilities    : extension revision 1\nVK_KHR_external_semaphore_capabilities : extension revision 1\nVK_KHR_get_display_properties2         : extension revision 1\nVK_KHR_get_physical_device_properties2 : extension revision 2\nVK_KHR_get_surface_capabilities2       : extension revision 1\nVK_KHR_portability_enumeration         : extension revision 1\nVK_KHR_surface                         : extension revision 25\nVK_KHR_surface_protected_capabilities  : extension revision 1\nVK_KHR_wayland_surface                 : extension revision 6\nVK_KHR_xcb_surface                     : extension revision 6\nVK_KHR_xlib_surface                    : extension revision 6\nVK_LUNARG_direct_driver_loading        : extension revision 1\n\nInstance Layers: count = 3\n--------------------------\nVK_LAYER_INTEL_nullhw       INTEL NULL HW                1.1.73   version 1\nVK_LAYER_MESA_device_select Linux device selection layer 1.4.303  version 1\nVK_LAYER_MESA_overlay       Mesa Overlay layer           1.4.303  version 1\n\nDevices:\n========\nGPU0:\n\tapiVersion         = 1.4.318\n\tdriverVersion      = 25.2.8\n\tvendorID           = 0x1002\n\tdeviceID           = 0x67df\n\tdeviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU\n\tdeviceName         = AMD Radeon (TM) RX 480 Graphics (RADV POLARIS10)\n\tdriverID           = DRIVER_ID_MESA_RADV\n\tdriverName         = radv\n\tdriverInfo         = Mesa 25.2.8-0ubuntu0.24.04.2\n\tconformanceVersion = 1.4.0.0\n\tdeviceUUID         = 00000000-0100-0000-0000-000000000000\n\tdriverUUID         = 414d442d-4d45-5341-2d44-525600000000\nGPU1:\n\tapiVersion         = 1.4.318\n\tdriverVersion      = 25.2.8\n\tvendorID           = 0x10005\n\tdeviceID           = 0x0000\n\tdeviceType         = PHYSICAL_DEVICE_TYPE_CPU\n\tdeviceName         = llvmpipe (LLVM 20.1.2, 256 bits)\n\tdriverID           = DRIVER_ID_MESA_LLVMPIPE\n\tdriverName         = llvmpipe\n\tdriverInfo         = Mesa 25.2.8-0ubuntu0.24.04.2 (LLVM 20.1.2)\n\tconformanceVersion = 1.3.1.1\n\tdeviceUUID         = 6d657361-3235-2e32-2e38-2d3075627500\n\tdriverUUID         = 6c6c766d-7069-7065-5555-494400000000\n"
+  },
+  "kernel": {
+    "machine": "x86_64",
+    "release": "6.17.0-35-generic",
+    "system": "Linux",
+    "version": "#35~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 19:30:42 UTC 2"
+  },
+  "memory": {
+    "available_bytes": 29606662144,
+    "swap_free_bytes": 2137079808,
+    "swap_total_bytes": 2147479552,
+    "swapon": {
+      "available": true,
+      "command": [
+        "swapon",
+        "--show=NAME,TYPE,SIZE,USED,PRIO",
+        "--bytes",
+        "--noheadings"
+      ],
+      "elapsed_seconds": 0.0012799959949916229,
+      "returncode": 0,
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "/swapfile file 2147479552 10399744   -2\n",
+      "stdout_sha256": "06a788443f7d85ec59211a813d8b6ffcc798ca75da4f6b6fa03ecccdb6e73c2a",
+      "truncated": false
+    },
+    "total_bytes": 33605263360
+  },
+  "observed_at_utc": "2026-07-20T20:37:06+00:00",
+  "power_thermal": {
+    "powercap": {},
+    "sensors": {
+      "acpitz-acpi-0": {
+        "Adapter": "ACPI interface",
+        "temp1": {
+          "temp1_input": 27.8
+        },
+        "temp2": {
+          "temp2_input": 29.8
+        }
+      },
+      "amdgpu-pci-0100": {
+        "Adapter": "PCI adapter",
+        "PPT": {
+          "power1_cap": 180.0,
+          "power1_input": 29.018
+        },
+        "edge": {
+          "temp1_crit": 94.0,
+          "temp1_crit_hyst": -273.15,
+          "temp1_input": 58.0
+        },
+        "fan1": {
+          "fan1_input": 10.0,
+          "fan1_max": 2900.0,
+          "fan1_min": 0.0
+        },
+        "vddgfx": {
+          "in0_input": 1.006
+        }
+      },
+      "coretemp-isa-0000": {
+        "Adapter": "ISA adapter",
+        "Core 0": {
+          "temp2_crit": 100.0,
+          "temp2_crit_alarm": 0.0,
+          "temp2_input": 47.0,
+          "temp2_max": 80.0
+        },
+        "Core 1": {
+          "temp3_crit": 100.0,
+          "temp3_crit_alarm": 0.0,
+          "temp3_input": 46.0,
+          "temp3_max": 80.0
+        },
+        "Core 2": {
+          "temp4_crit": 100.0,
+          "temp4_crit_alarm": 0.0,
+          "temp4_input": 43.0,
+          "temp4_max": 80.0
+        },
+        "Core 3": {
+          "temp5_crit": 100.0,
+          "temp5_crit_alarm": 0.0,
+          "temp5_input": 51.0,
+          "temp5_max": 80.0
+        },
+        "Package id 0": {
+          "temp1_crit": 100.0,
+          "temp1_crit_alarm": 0.0,
+          "temp1_input": 37.0,
+          "temp1_max": 80.0
+        }
+      }
+    },
+    "thermal_zones": {
+      "/sys/class/thermal/thermal_zone0/temp": "27800",
+      "/sys/class/thermal/thermal_zone1/temp": "29800",
+      "/sys/class/thermal/thermal_zone2/temp": "38000"
+    }
+  },
+  "profile_id": "34e2a7d328005f07fe27835fb52443718762aff34c70c690dd98029e6e796710",
+  "repo_root": "/home/boggersthefish/ts-lm-genesis",
+  "schema_version": "tslm.hardware-profile.v1",
+  "storage": {
+    "block_devices": {
+      "blockdevices": [
+        {
+          "children": [
+            {
+              "fstype": "vfat",
+              "kname": "sda1",
+              "model": null,
+              "mountpoints": [
+                "/boot/efi"
+              ],
+              "name": "sda1",
+              "path": "/dev/sda1",
+              "rota": false,
+              "serial": null,
+              "size": 536870912,
+              "type": "part"
+            },
+            {
+              "fstype": "ext4",
+              "kname": "sda2",
+              "model": null,
+              "mountpoints": [
+                "/"
+              ],
+              "name": "sda2",
+              "path": "/dev/sda2",
+              "rota": false,
+              "serial": null,
+              "size": 479565185024,
+              "type": "part"
+            }
+          ],
+          "fstype": null,
+          "kname": "sda",
+          "model": "SanDisk Ultra II 480GB",
+          "mountpoints": [
+            null
+          ],
+          "name": "sda",
+          "path": "/dev/sda",
+          "rota": false,
+          "serial": "164616425046",
+          "size": 480103981056,
+          "type": "disk"
+        },
+        {
+          "children": [
+            {
+              "fstype": "ntfs",
+              "kname": "sdb1",
+              "model": null,
+              "mountpoints": [
+                "/mnt/ts-data"
+              ],
+              "name": "sdb1",
+              "path": "/dev/sdb1",
+              "rota": true,
+              "serial": null,
+              "size": 1000203091968,
+              "type": "part"
+            }
+          ],
+          "fstype": null,
+          "kname": "sdb",
+          "model": "ST1000DM010-2EP102",
+          "mountpoints": [
+            null
+          ],
+          "name": "sdb",
+          "path": "/dev/sdb",
+          "rota": true,
+          "serial": "Z9A79AVE",
+          "size": 1000204886016,
+          "type": "disk"
+        }
+      ]
+    },
+    "filesystem": "Filesystem     Type    1B-blocks         Used        Avail Use% Mounted on\n/dev/sda2      ext4 470887243776 313111953408 133780254720  71% /\n",
+    "mount": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/\",\n         \"source\": \"/dev/sda2\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime,errors=remount-ro\"\n      }\n   ]\n}\n",
+    "sequential_probe": {
+      "attempted": true,
+      "bytes": 268435456,
+      "direct_io": true,
+      "read": {
+        "available": true,
+        "command": [
+          "dd",
+          "if=/home/boggersthefish/ts-lm-genesis/.hardware_profile_storage_probe.104926",
+          "of=/dev/null",
+          "bs=8M",
+          "iflag=direct",
+          "status=none"
+        ],
+        "elapsed_seconds": 0.7789343570038909,
+        "returncode": 0,
+        "stderr": "",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false
+      },
+      "read_bytes_per_second": 344618841.8655914,
+      "temporary_path": "/home/boggersthefish/ts-lm-genesis/.hardware_profile_storage_probe.104926",
+      "temporary_path_removed": true,
+      "write": {
+        "available": true,
+        "command": [
+          "dd",
+          "if=/dev/zero",
+          "of=/home/boggersthefish/ts-lm-genesis/.hardware_profile_storage_probe.104926",
+          "bs=8M",
+          "count=32",
+          "oflag=direct",
+          "conv=fdatasync",
+          "status=none"
+        ],
+        "elapsed_seconds": 0.7941312049952103,
+        "returncode": 0,
+        "stderr": "",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false
+      },
+      "write_bytes_per_second": 338024062.41122216
+    }
+  },
+  "toolchain": {
+    "blas_alternative": "libblas.so.3-x86_64-linux-gnu - auto mode\n  link best version is /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3\n  link currently points to /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3\n  link libblas.so.3-x86_64-linux-gnu is /usr/lib/x86_64-linux-gnu/libblas.so.3\n/usr/lib/x86_64-linux-gnu/blas/libblas.so.3 - priority 10\n/usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 - priority 100\n",
+    "clang": [],
+    "cmake": [
+      "cmake version 3.28.3"
+    ],
+    "gcc": [
+      "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    ],
+    "gxx": [
+      "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    ],
+    "python": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "version": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]"
+    },
+    "rustc": [],
+    "system_python": {
+      "torch_available": false,
+      "torch_probe": {
+        "available": true,
+        "command": [
+          "/usr/bin/python3",
+          "-c",
+          "import torch; print(torch.__version__); print(torch.__config__.show())"
+        ],
+        "elapsed_seconds": 0.10650151601294056,
+        "returncode": 1,
+        "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'torch'\n",
+        "stderr_sha256": "65a56d7427ccbcd592ad8619ea8e9f129d652fd830368c863504b58e6fb6b815",
+        "stdout": "",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false
+      },
+      "version": "Python 3.12.3"
+    },
+    "torch": {
+      "available": true,
+      "backends": {
+        "cuda_available": false,
+        "cuda_build": null,
+        "hip_build": null,
+        "mkl_available": true,
+        "mkldnn_available": true,
+        "openmp_available": true
+      },
+      "config": "PyTorch built with:\n  - GCC 13.3\n  - C++ Version: 201703\n  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.10.2 (Git Hash f1d471933dc852f956fd05389f9313c7148783d5)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX2\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=70d99e998b4955e0049d13a98d77ae1b14db1f45, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_FBGEMM -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.11.0, USE_CUDA=0, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+      "num_interop_threads": 4,
+      "num_threads": 4,
+      "parallel_info": "ATen/Parallel:\n\tat::get_num_threads() : 4\n\tat::get_num_interop_threads() : 4\nOpenMP 201511 (a.k.a. OpenMP 4.5)\n\tomp_get_max_threads() : 4\nIntel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n\tmkl_get_max_threads() : 4\nIntel(R) MKL-DNN v3.10.2 (Git Hash f1d471933dc852f956fd05389f9313c7148783d5)\nstd::thread::hardware_concurrency() : 8\nEnvironment variables:\n\tOMP_NUM_THREADS : [not set]\n\tMKL_NUM_THREADS : [not set]\nATen parallel backend: OpenMP\n",
+      "version": "2.11.0+cpu"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local compiler/runtime caches.
+.torch/
+torch_compile_debug/
+
+# Training state is never committed by default. Compact receipts and reports
+# under artifacts/ are intentionally versioned.
+checkpoints/
+runs/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Temporary benchmark payloads.
+.hardware_profile_storage_probe*
+artifacts/backend_benchmark/tmp/
+artifacts/smoke/tmp/
+
