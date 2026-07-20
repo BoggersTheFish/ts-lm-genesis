@@ -305,6 +305,16 @@ def main() -> int:
     objective = load_frozen_config(arguments.ts_config)
     if baseline["floor_gate"] != objective["floor_gate"]:
         raise RuntimeError("Pilot arms have different floor gates")
+    evaluation_manifest_path = Path(baseline["evaluation"]["manifest_path"])
+    if (
+        sha256_file(evaluation_manifest_path)
+        != baseline["evaluation"]["manifest_sha256"]
+        or baseline["evaluation"] != objective["evaluation"]
+    ):
+        raise RuntimeError("Pilot evaluation manifest/config binding differs")
+    evaluation_manifest = json.loads(
+        evaluation_manifest_path.read_text(encoding="utf-8")
+    )
     backend = Tokenizer.from_file(str(baseline["tokenizer"]["path"]))
     records = load_corpus_records(baseline["data"]["artifact_root"])
     tasks = read_jsonl_dicts(
@@ -340,6 +350,24 @@ def main() -> int:
             split="validation",
             per_family=experiment["evaluation"]["semantic_tasks_per_family"],
         )
+        observed_task_ids = {
+            family: list(
+                dict.fromkeys(
+                    case.semantic_task_id
+                    for case in cases
+                    if case.family == family
+                )
+            )
+            for family in experiment["evaluation"]["semantic_tasks_per_family"]
+        }
+        expected_task_ids = {
+            family: [item["semantic_task_id"] for item in values]
+            for family, values in evaluation_manifest["families"].items()
+        }
+        if observed_task_ids != expected_task_ids or len(cases) != int(
+            evaluation_manifest["case_count"]
+        ):
+            raise RuntimeError("Pilot evaluation selection differs from frozen manifest")
         generated = [
             generate_case(
                 model=model,
