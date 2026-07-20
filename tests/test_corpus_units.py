@@ -17,7 +17,7 @@ from tslm.corpus_v1 import generated_mathematics_tasks
 
 def test_formal_tokenizer_training_is_byte_deterministic(tmp_path) -> None:
     config = deepcopy(load_frozen_config("configs/genesis_corpus_v1.json"))
-    config["tokenizer"]["vocab_size"] = 256
+    config["tokenizer"]["vocab_size"] = 512
     records = [
         {
             "record_id": f"record-{index:03d}",
@@ -35,6 +35,9 @@ def test_formal_tokenizer_training_is_byte_deterministic(tmp_path) -> None:
     second = train_formal_tokenizer(reversed(records), config, right)
     assert first["sha256"] == second["sha256"]
     assert first["training_text_sha256"] == second["training_text_sha256"]
+    tokenizer = Tokenizer.from_file(str(left))
+    assert tokenizer.token_to_id("[UNK]") not in tokenizer.encode("ö ½").ids
+    assert first["settings"]["initial_alphabet"] == "ByteLevel.alphabet"
 
 
 def test_answer_prediction_position_survives_full_row_repetition() -> None:

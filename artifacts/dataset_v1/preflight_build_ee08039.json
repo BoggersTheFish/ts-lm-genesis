@@ -1,0 +1,26 @@
+{
+  "schema_version": "tslm.dataset_preflight_failure.v1",
+  "status": "rejected_before_corpus_freeze",
+  "generator_commit": "ee0803979553926f82b68bc7eb23103c8c2ca1eb",
+  "command": ".venv/bin/python scripts/build_genesis_corpus.py",
+  "construction_receipt_id": "f2df7491cf2282bdb0abc8b94a20e1b50f23d5771892cd20f80478c42673e8bf",
+  "rejected_artifacts": {
+    "audit_sha256": "8d78924a77b6e2c168c27cc736492b4ac0ce61d9db57cd35092d2d30f3ea069b",
+    "construction_receipt_sha256": "e198debfd331a448cfe0b17034925619a546291e7c014cec742ef706e011b771",
+    "tokenizer_sha256": "2d7ba03bff49f5ac0e67d6f8ba91365f4bc15489ff5624d967ccdeb29f29c986",
+    "tokenized_units_sha256": "5400ab6713c4bd2a052f94dc2e07d52b014340f815377623bf7b8d7fb94f1d60",
+    "manifest_candidate_sha256": "c2381878f046b2cd231360b551d41925e10a59439cbf60cbc42a15490a91337e"
+  },
+  "failure": {
+    "gate": "formal_tokenizer_zero_unknown_bytes",
+    "observed_unknown_tokens": 2,
+    "affected_records": [
+      "standardebooks-christmas-carol:chapter-5:0001",
+      "standardebooks-sherlock-holmes:a-case-of-identity:0012"
+    ],
+    "affected_text": ["ö", "½"],
+    "cause": "The implementation omitted the complete ByteLevel initial alphabet used by the sprint tokenizer study, despite the frozen design requiring matched settings."
+  },
+  "resolution": "Add pre_tokenizers.ByteLevel.alphabet() as the trainer initial alphabet, commit the correction, and rebuild every derived artifact from scratch.",
+  "claim_boundary": "No pilot or formal training used this rejected preflight build."
+}

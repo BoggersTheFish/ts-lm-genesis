@@ -169,6 +169,7 @@ def build_audit(
             "semantic_tasks_replayed": len(tasks),
             **dict(contamination),
             "formal_tokenizer_retrained_byte_exact": True,
+            "formal_tokenizer_zero_unknown_tokens": True,
             "tokenized_units_rebuilt_byte_exact": True,
         },
         "counts": {
@@ -430,6 +431,13 @@ def main() -> int:
             raise RuntimeError("Formal tokenizer build is not byte deterministic")
     backend = Tokenizer.from_file(str(tokenizer_path))
     formal_fragmentation = fragmentation_by_domain(records, backend)
+    unknown_tokens = sum(
+        domain["unknown_tokens"] for domain in formal_fragmentation.values()
+    )
+    if unknown_tokens:
+        raise RuntimeError(
+            f"Formal ByteLevel tokenizer emitted {unknown_tokens} unknown tokens"
+        )
     sprint_tokenizer_path = Path("artifacts/tokenizer_study/tokenizers/bpe_4096.json")
     sprint_tokenizer_hash = sha256_file(sprint_tokenizer_path)
     sprint_fragmentation = fragmentation_by_domain(

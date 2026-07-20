@@ -57,6 +57,7 @@ def train_formal_tokenizer(
         vocab_size=int(tokenizer_config["vocab_size"]),
         min_frequency=int(tokenizer_config["min_frequency"]),
         special_tokens=list(tokenizer_config["special_tokens"]),
+        initial_alphabet=pre_tokenizers.ByteLevel.alphabet(),
         show_progress=False,
     )
     backend.train_from_iterator(train_text, trainer=trainer, length=len(train_text))
@@ -83,7 +84,10 @@ def train_formal_tokenizer(
         "training_text_sha256": __import__("hashlib").sha256(
             b"".join(text.encode("utf-8") + b"\0" for text in train_text)
         ).hexdigest(),
-        "settings": dict(tokenizer_config),
+        "settings": {
+            **dict(tokenizer_config),
+            "initial_alphabet": "ByteLevel.alphabet",
+        },
     }
 
 
