@@ -1,0 +1,78 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Single sampling correction after preserved v1 failure; no optimization or threshold change.",
+      "Capability floor only; no primary objective claim."
+    ],
+    "command": "/home/boggersthefish/ts-lm-genesis/scripts/evaluate_floor_pilot_corrective_v2.py",
+    "configs": [
+      {
+        "lock_sha256": "05ede18073667d1efb95851923a85830dd00e33545a81d48546b43c3b4287382",
+        "path": "configs/genesis_v0_floor_pilot_corrective_v2.json",
+        "sha256": "47cb2b23b07d6a9fc83da05eb8e41ba050cd4d8627a30966b5b263c391f0b597"
+      }
+    ],
+    "inputs": [
+      {
+        "auxiliary_units_sha256": "dc9874ffe85e5116a921823b21b50124a5c8518787aa7b03b3e4dee097764d2b",
+        "original_gate_sha256": "2abcc1f7fd166c02974ca57fdd19d72df3fd13ba0a0bb519f363178588802fe3",
+        "ts_final_checkpoint_sha256": "a598248314756cfbe196d4c2bfbdf98c1b04227c2fedd803785af2028b74c070"
+      }
+    ],
+    "metrics": {
+      "failed_checks": [],
+      "gate_passed": true,
+      "retraining": false
+    },
+    "outputs": [
+      {
+        "bytes": 4567,
+        "path": "docs/GENESIS_V0_FLOOR_PILOT_CORRECTIVE_V2_REPORT.md",
+        "sha256": "c8158ac36ba39718cd533644991633ae05f2f69bab7e36292cbc759e198aaa7e"
+      },
+      {
+        "bytes": 1116,
+        "path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/auxiliary_metrics.json",
+        "sha256": "3aa5cbe1b9360aa93ca68404efd16dd9730f4fe520cb40e25184d462b793d8d1"
+      },
+      {
+        "bytes": 5178,
+        "path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/floor_gate.json",
+        "sha256": "7b7593010c95dc233cb5ac3b681f44d984134fb2d403456370d0c2b805a7f9ba"
+      }
+    ],
+    "receipt_type": "genesis_v0_floor_pilot_v2_corrective_auxiliary_audit",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 101
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "dc5a58bc2c27aa014ccdfb458a1b52693c487e07",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? docs/GENESIS_V0_FLOOR_PILOT_CORRECTIVE_V2_REPORT.md"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T23:26:30+00:00"
+  },
+  "receipt_id": "84e3d2b7f95323c5a6b78764cc5eea90808070e068cdd593eb755af2d869924e",
+  "schema_version": "tslm.receipt.v1"
+}

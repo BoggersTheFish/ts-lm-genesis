@@ -1,0 +1,38 @@
+{
+  "schema_version": "tslm.execution_ledger.v1",
+  "pilot_id": "genesis-v0-floor-pilot-v2-auxiliary-audit",
+  "events": [
+    {
+      "sequence": 1,
+      "command": ".venv/bin/python scripts/evaluate_floor_pilot_corrective_v2.py",
+      "exit_code": 1,
+      "outcome": "ModuleNotFoundError for scripts package at import time",
+      "checkpoint_loaded": false,
+      "model_outputs_computed": false,
+      "artifacts_written": false
+    },
+    {
+      "sequence": 2,
+      "command": ".venv/bin/python -m scripts.evaluate_floor_pilot_corrective_v2",
+      "exit_code": 0,
+      "outcome": "corrective gate passed with no failed checks",
+      "receipt_timestamp_utc": "2026-07-20T23:26:30+00:00",
+      "optimization_steps": 0
+    },
+    {
+      "sequence": 3,
+      "command": ".venv/bin/python -m scripts.evaluate_floor_pilot_corrective_v2 --run-root <temporary>/run --report <temporary>/report.md --artifact-manifest <temporary>/manifest.json",
+      "exit_code": 0,
+      "outcome": "independent deterministic reproduction",
+      "byte_identical": [
+        "auxiliary_metrics.json",
+        "floor_gate.json",
+        "GENESIS_V0_FLOOR_PILOT_CORRECTIVE_V2_REPORT.md"
+      ],
+      "auxiliary_metrics_sha256": "3aa5cbe1b9360aa93ca68404efd16dd9730f4fe520cb40e25184d462b793d8d1",
+      "floor_gate_sha256": "7b7593010c95dc233cb5ac3b681f44d984134fb2d403456370d0c2b805a7f9ba",
+      "report_sha256": "c8158ac36ba39718cd533644991633ae05f2f69bab7e36292cbc759e198aaa7e"
+    }
+  ],
+  "claim_boundary": "Execution provenance for the single corrective floor audit; no primary result."
+}

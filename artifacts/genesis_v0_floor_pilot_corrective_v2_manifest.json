@@ -1,0 +1,37 @@
+{
+  "checkpoint": {
+    "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-floor-pilot-v1/B_verifier_grounded_semantic_orbit/step_004096.pt",
+    "sha256": "a598248314756cfbe196d4c2bfbdf98c1b04227c2fedd803785af2028b74c070",
+    "state_sha256": "702729774e64a29b64c49db55a8ba5ecf4060ccf6cab88697f91d6c476c65b9c",
+    "step": 4096
+  },
+  "claim_boundary": "Corrective capability-floor gate only.",
+  "corrective_gate_passed": true,
+  "files": [
+    {
+      "bytes": 4567,
+      "path": "docs/GENESIS_V0_FLOOR_PILOT_CORRECTIVE_V2_REPORT.md",
+      "sha256": "c8158ac36ba39718cd533644991633ae05f2f69bab7e36292cbc759e198aaa7e"
+    },
+    {
+      "bytes": 1116,
+      "path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/auxiliary_metrics.json",
+      "sha256": "3aa5cbe1b9360aa93ca68404efd16dd9730f4fe520cb40e25184d462b793d8d1"
+    },
+    {
+      "bytes": 2852,
+      "path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/evaluation_receipt.json",
+      "sha256": "0704f093f9b6de79ef8f7f77d58ee2232760c67e2932269f2184b91e7a90c284"
+    },
+    {
+      "bytes": 5178,
+      "path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/floor_gate.json",
+      "sha256": "7b7593010c95dc233cb5ac3b681f44d984134fb2d403456370d0c2b805a7f9ba"
+    }
+  ],
+  "formal_training_authorized": true,
+  "parent_pilot_gate_passed": false,
+  "pilot_id": "genesis-v0-floor-pilot-v2-auxiliary-audit",
+  "retraining": false,
+  "schema_version": "tslm.floor_pilot_corrective_manifest.v2"
+}
