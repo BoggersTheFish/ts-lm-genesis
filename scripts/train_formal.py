@@ -234,14 +234,18 @@ def load_metric_rows(path: Path) -> list[dict[str, Any]]:
 def aggregate_training(rows: list[Mapping[str, Any]]) -> dict[str, Any]:
     if not rows:
         raise ValueError("Cannot aggregate empty formal training metrics")
-    metric_names = sorted(
-        {
-            name
-            for row in rows
-            for name, value in row.items()
-            if name.startswith("loss_") and isinstance(value, (int, float))
-        }
-    )
+    metric_names = [
+        name
+        for name in (
+            "total",
+            "next_token",
+            "orbit",
+            "verifier",
+            "tension",
+            "decomposition",
+        )
+        if any(name in row for row in rows)
+    ]
     gradient_names = (
         "gradient_norm_before_clip",
         "gradient_norm_verifier_head",
@@ -614,7 +618,7 @@ def main() -> int:
                         "run_id": run_record["run_id"],
                         "step": completed,
                         "tokens": completed * dataset.tokens_per_step,
-                        "latest_loss": metrics["loss_total"],
+                        "latest_loss": metrics["total"],
                         "checkpoint": str(destination),
                     },
                     sort_keys=True,

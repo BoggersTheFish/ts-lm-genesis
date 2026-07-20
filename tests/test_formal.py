@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import pytest
 
+from scripts.train_formal import aggregate_training
 from tslm.formal import formal_generation_summary, paired_primary_analysis
 
 
@@ -86,3 +87,30 @@ def test_paired_analysis_applies_all_preregistered_success_checks() -> None:
     )
     assert analysis["primary_success"] is True
     assert analysis["absolute_flip_reduction_a_minus_b"] == pytest.approx(0.2)
+
+
+def test_formal_training_aggregate_preserves_objective_losses() -> None:
+    rows = [
+        {
+            "total": 2.0,
+            "next_token": 1.5,
+            "orbit": 0.5,
+            "gradient_norm_before_clip": 3.0,
+            "step_seconds": 0.2,
+            "instant_tokens_per_second": 2560.0,
+        },
+        {
+            "total": 1.0,
+            "next_token": 0.9,
+            "orbit": 0.1,
+            "gradient_norm_before_clip": 1.0,
+            "step_seconds": 0.1,
+            "instant_tokens_per_second": 5120.0,
+        },
+    ]
+    aggregate = aggregate_training(rows)
+    assert aggregate["mean_losses"] == {
+        "total": 1.5,
+        "next_token": 1.2,
+        "orbit": 0.3,
+    }
