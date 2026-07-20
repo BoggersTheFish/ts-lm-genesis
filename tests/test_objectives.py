@@ -39,3 +39,34 @@ def test_all_objective_components_backpropagate() -> None:
         "tension": 2,
         "decomposition": 1,
     }
+
+
+def test_auxiliary_targets_can_be_partially_or_fully_masked() -> None:
+    logits = torch.randn(2, 3, 7, requires_grad=True)
+    verifier = torch.randn(2, 3, 3, requires_grad=True)
+    tension = torch.randn(2, 3, requires_grad=True)
+    output = DecoderOutput(logits, torch.empty(2, 3, 4), verifier, tension)
+    partial = ObjectiveBatch(
+        labels=torch.tensor([[1, 2, 3], [2, 3, 4]]),
+        answer_positions=torch.tensor([1, -1]),
+        verifier_targets=torch.tensor([2, -100]),
+        tension_targets=torch.tensor([1.0, float("nan")]),
+    )
+    config = ObjectiveConfig(1.0, 0.1, 0.2, 0.1, 0.1)
+    result = compute_objective(output, partial, config)
+    assert torch.isfinite(result.total)
+    assert result.eligible["verifier"] == 1
+    assert result.eligible["tension"] == 1
+
+    fully_masked = ObjectiveBatch(
+        labels=partial.labels,
+        answer_positions=torch.tensor([-1, -1]),
+        verifier_targets=torch.tensor([-100, -100]),
+        tension_targets=torch.tensor([float("nan"), float("nan")]),
+    )
+    masked_result = compute_objective(output, fully_masked, config)
+    assert torch.isfinite(masked_result.total)
+    assert masked_result.eligible["verifier"] == 0
+    assert masked_result.eligible["tension"] == 0
+    assert float(masked_result.components["verifier"].detach()) == 0.0
+    assert float(masked_result.components["tension"].detach()) == 0.0

@@ -86,6 +86,24 @@ def _selected(sequence: Tensor, positions: Tensor) -> Tensor:
     return sequence[rows, positions]
 
 
+def _selected_eligible(
+    sequence: Tensor, positions: Tensor, eligible: Tensor
+) -> Tensor:
+    if eligible.ndim != 1 or eligible.shape[0] != sequence.shape[0]:
+        raise ValueError("eligible mask must contain one value per batch row")
+    if eligible.dtype != torch.bool:
+        raise ValueError("eligible mask must be Boolean")
+    if not torch.any(eligible):
+        return sequence[:0, 0]
+    selected_positions = positions[eligible]
+    if torch.any(selected_positions < 0) or torch.any(
+        selected_positions >= sequence.shape[1]
+    ):
+        raise ValueError("eligible answer position is outside the model sequence")
+    rows = torch.arange(sequence.shape[0], device=sequence.device)[eligible]
+    return sequence[rows, selected_positions]
+
+
 def symmetric_js_from_pairs(logits: Tensor, pairs: Tensor | None) -> tuple[Tensor, int]:
     if pairs is None or pairs.numel() == 0:
         return _zero(logits), 0
@@ -131,20 +149,30 @@ def compute_objective(
     if config.verifier_weight:
         if output.verifier_logits is None or batch.verifier_targets is None:
             raise ValueError("verifier objective requires head and exact targets")
-        selected = _selected(output.verifier_logits, batch.answer_positions)
-        verifier = F.cross_entropy(selected, batch.verifier_targets.long())
-        verifier_count = int(batch.verifier_targets.numel())
+        eligible = batch.verifier_targets != -100
+        selected = _selected_eligible(
+            output.verifier_logits, batch.answer_positions, eligible
+        )
+        if torch.any(eligible):
+            verifier = F.cross_entropy(
+                selected, batch.verifier_targets[eligible].long()
+            )
+            verifier_count = int(eligible.sum())
 
     tension = _zero(logits)
     tension_count = 0
     if config.tension_weight:
         if output.tension_logits is None or batch.tension_targets is None:
             raise ValueError("tension objective requires head and exact targets")
-        selected = _selected(output.tension_logits, batch.answer_positions)
-        tension = F.binary_cross_entropy_with_logits(
-            selected.float(), batch.tension_targets.float()
+        eligible = torch.isfinite(batch.tension_targets)
+        selected = _selected_eligible(
+            output.tension_logits, batch.answer_positions, eligible
         )
-        tension_count = int(batch.tension_targets.numel())
+        if torch.any(eligible):
+            tension = F.binary_cross_entropy_with_logits(
+                selected.float(), batch.tension_targets[eligible].float()
+            )
+            tension_count = int(eligible.sum())
 
     components = {
         "next_token": next_token,
