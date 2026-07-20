@@ -1,0 +1,145 @@
+{
+  "schema_version": "tslm.genesis_experiment.v1",
+  "config_name": "genesis_v0_ts_objective",
+  "frozen": true,
+  "executable": false,
+  "arm": "B_verifier_grounded_semantic_orbit",
+  "blocking_requirements": [
+    "Create and freeze data/manifests/genesis_v0_train_v1.json with exact source licences and hashes",
+    "Run a matched batch-size-2 throughput confirmation on the final tokenized manifest",
+    "Confirm every run remains below two hours or issue a new written estimate"
+  ],
+  "backend": {
+    "name": "pytorch_cpu_eager",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 4,
+    "torch_interop_threads": 1,
+    "selection_report": "docs/BACKEND_BENCHMARK_REPORT.md"
+  },
+  "tokenizer": {
+    "kind": "ByteLevel_BPE",
+    "vocab_size": 4096,
+    "path": "artifacts/tokenizer_study/tokenizers/bpe_4096.json",
+    "sha256": "baf2443361c1904e6b9f5212385d6fec1f5f46a9ef7175b17b52b58f2aa7b1f7"
+  },
+  "model": {
+    "vocab_size": 4096,
+    "context_length": 256,
+    "d_model": 256,
+    "n_layers": 6,
+    "n_heads": 8,
+    "d_ff": 768,
+    "dropout": 0.1,
+    "bias": false,
+    "auxiliary_heads": true,
+    "verifier_classes": 3
+  },
+  "parameter_accounting": {
+    "shared_trunk": 5052928,
+    "auxiliary_heads": 1028,
+    "total": 5053956,
+    "auxiliary_fraction_of_total": 0.00020340501579356845,
+    "weight_tying": "token_embedding_equals_lm_head"
+  },
+  "data": {
+    "manifest_path": "data/manifests/genesis_v0_train_v1.json",
+    "manifest_sha256": null,
+    "status": "blocked_until_hash_frozen",
+    "same_serialized_tokens_for_both_arms": true,
+    "mixture_by_token_fraction": {
+      "general_english_natural": 0.4,
+      "code": 0.15,
+      "mathematics": 0.15,
+      "tslc": 0.1,
+      "exodus_orbit_worlds": 0.2
+    },
+    "leakage_unit": "semantic_task_id_or_manifest_leakage_group",
+    "generated_and_natural_reported_separately": true
+  },
+  "training": {
+    "seeds": [11, 23, 37],
+    "tokens_per_seed": 25165824,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 1,
+    "tokens_per_step": 512,
+    "optimizer_steps": 49152,
+    "optimizer": "AdamW",
+    "learning_rate_peak": 0.0003,
+    "learning_rate_minimum": 0.00003,
+    "warmup_steps": 1024,
+    "schedule": "linear_warmup_cosine_decay",
+    "betas": [0.9, 0.95],
+    "epsilon": 1e-8,
+    "weight_decay": 0.1,
+    "gradient_clip_norm": 1.0,
+    "evaluation_every_steps": 1024,
+    "checkpoint_every_steps": 4096,
+    "primary_checkpoint": "final_optimizer_step_49152",
+    "resume_must_preserve_sampler_state": true,
+    "deterministic_algorithms": true
+  },
+  "objectives": {
+    "next_token_weight": 1.0,
+    "orbit_weight": 0.1,
+    "verifier_weight": 0.2,
+    "tension_weight": 0.1,
+    "decomposition_weight": 0.1,
+    "orbit_definition": "symmetric_JS_divergence_between_answer-position_token_distributions_for_verified_equivalent_surfaces",
+    "verifier_classes": ["supported_correct", "unsupported_or_incorrect", "schema_invalid"],
+    "tension_target": "binary_any_correctness_flip_within_available_training_orbit",
+    "decomposition_definition": "symmetric_JS_divergence_between_full_and_verified_decomposition_answer_distributions",
+    "labels_from_exact_verifier_only": true,
+    "normalization": "each_component_mean_over_eligible_examples_then_weighted_sum",
+    "ineligible_component_contributes_zero_not_missing_example_resampling": true
+  },
+  "evaluation": {
+    "split_hash_modulus": 10,
+    "semantic_task_id_residues": {
+      "test": [0, 1],
+      "validation": [2],
+      "train": [3, 4, 5, 6, 7, 8, 9]
+    },
+    "training_orbit_slots": ["canonical", "lexical_contrast"],
+    "held_out_transformations": ["structural_contrast", "adjudicator"],
+    "training_symbol_families": ["identity", "palette_a"],
+    "held_out_symbol_families": ["palette_b", "generated_palette_holdout_v1"],
+    "held_out_semantic_task_ids": "test residues above",
+    "held_out_task_families": ["finite_constraint"],
+    "primary_metric": "held_out_orbit_correctness_flip_rate",
+    "metrics": [
+      "exact_answer_accuracy",
+      "schema_validity",
+      "held_out_orbit_correctness_flip_rate",
+      "false_accept_rate",
+      "verifier_outcome_accuracy",
+      "verifier_macro_f1",
+      "brier_score",
+      "expected_calibration_error_10_equal_width_bins",
+      "decomposition_repair_rate",
+      "decomposition_regression_rate",
+      "training_tokens_per_second",
+      "inference_tokens_per_second",
+      "peak_host_ram_bytes",
+      "checkpoint_bytes"
+    ],
+    "acceptance_source": "serialized support label predicted by both arms",
+    "external_correctness_source": "exact verifier",
+    "bootstrap": {
+      "unit": "semantic_task_id",
+      "paired_by_seed_and_task": true,
+      "replicates": 10000,
+      "confidence": 0.95
+    }
+  },
+  "success_and_kill": {
+    "primary_success": "upper_95pct_CI_of_B_minus_A_flip_rate_below_zero_and_absolute_reduction_at_least_0.02",
+    "verifier_accuracy_noninferiority_margin": 0.01,
+    "false_accept_rate_noninferiority_margin": 0.01,
+    "kill_if_primary_success_fails": true,
+    "kill_if_verifier_accuracy_damage_exceeds_margin": true,
+    "kill_if_false_accept_damage_exceeds_margin": true,
+    "no_claim_from_loss_or_perplexity_alone": true,
+    "no_natural_language_claim_from_synthetic_only_subset": true
+  }
+}
