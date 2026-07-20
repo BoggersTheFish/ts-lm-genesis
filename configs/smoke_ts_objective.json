@@ -1,0 +1,82 @@
+{
+  "schema_version": "tslm.smoke_experiment.v1",
+  "config_name": "smoke_ts_objective",
+  "frozen": true,
+  "arm": "ts_objective",
+  "scientific_claim_allowed": false,
+  "backend": {
+    "name": "pytorch_cpu_eager",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 4,
+    "torch_interop_threads": 1
+  },
+  "tokenizer": {
+    "path": "artifacts/tokenizer_study/tokenizers/bpe_4096.json",
+    "sha256": "baf2443361c1904e6b9f5212385d6fec1f5f46a9ef7175b17b52b58f2aa7b1f7",
+    "vocab_size": 4096
+  },
+  "exodus": {
+    "tag": "exodus-phase3-orbit-observer-v1",
+    "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+    "task_sha256": "c4da89c5e0c79d7ebad3e398f3cea1257d409a89a3c4d73dadf55497d29f7c89"
+  },
+  "model": {
+    "vocab_size": 4096,
+    "context_length": 64,
+    "d_model": 64,
+    "n_layers": 2,
+    "n_heads": 4,
+    "d_ff": 192,
+    "dropout": 0.0,
+    "bias": false,
+    "auxiliary_heads": true,
+    "verifier_classes": 3
+  },
+  "parameter_accounting": {
+    "shared": 348800,
+    "auxiliary": 260,
+    "total": 349060
+  },
+  "data": {
+    "exodus_semantic_tasks": 2,
+    "examples_per_task": 5,
+    "batch_size": 10,
+    "roles": [
+      "canonical_correct",
+      "lexical_correct",
+      "structural_wrong",
+      "schema_invalid",
+      "cheap_decomposition_correct"
+    ],
+    "same_tensor_for_both_arms": true
+  },
+  "training": {
+    "seed": 424242,
+    "steps": 40,
+    "resume_split_step": 20,
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.003,
+      "betas": [0.9, 0.95],
+      "epsilon": 1e-8,
+      "weight_decay": 0.0
+    },
+    "gradient_clip_norm": 1.0,
+    "overfit_next_token_loss_ratio_maximum": 0.8,
+    "exact_resume_required": true
+  },
+  "objectives": {
+    "next_token_weight": 1.0,
+    "orbit_weight": 0.1,
+    "verifier_weight": 0.2,
+    "tension_weight": 0.1,
+    "decomposition_weight": 0.1
+  },
+  "evaluation": {
+    "tasks_per_family": 1,
+    "task_offset": 16,
+    "maximum_new_tokens": 16,
+    "no_accuracy_gate": true
+  }
+}
