@@ -1,0 +1,75 @@
+{
+  "schema_version": "tslm.floor_pilot_failure_diagnosis.v1",
+  "pilot_id": "genesis-v0-floor-pilot-v1",
+  "original_gate_passed": false,
+  "original_gate_sha256": "2abcc1f7fd166c02974ca57fdd19d72df3fd13ba0a0bb519f363178588802fe3",
+  "failed_checks": [
+    "B_verifier_grounded_semantic_orbit:verifier_predictions_nonconstant",
+    "B_verifier_grounded_semantic_orbit:verifier_targets_nonconstant"
+  ],
+  "classification": {
+    "primary_cause": "auxiliary_validation_sampling",
+    "contributing_cause": "verifier_target_imbalance",
+    "not_supported_as_cause": [
+      "model_capacity_floor",
+      "output_contract_failure",
+      "tokenizer_failure",
+      "NaN_or_divergence",
+      "checkpoint_resume_failure",
+      "inactive_auxiliary_gradients"
+    ]
+  },
+  "original_40_step_slice": {
+    "verifier_eligible_rows": 36,
+    "verifier_target_counts": {"0": 36},
+    "verifier_prediction_counts": {"0": 36},
+    "verifier_accuracy": 1.0,
+    "correct_class_probability_std": 0.00005096674476166155,
+    "tension_target_counts": {"0.0": 32, "1.0": 4},
+    "tension_probability_std": 0.08563569466415483
+  },
+  "posthoc_full_validation_diagnostic": {
+    "status": "diagnostic_observed_after_original_gate_failure",
+    "unit_count": 692,
+    "verifier_eligible_rows": 982,
+    "verifier_target_counts": {"0": 827, "1": 93, "2": 62},
+    "verifier_prediction_counts": {"0": 827, "1": 93, "2": 62},
+    "verifier_accuracy": 1.0,
+    "verifier_recall_by_class": {"0": 1.0, "1": 1.0, "2": 1.0},
+    "correct_class_probability_std": 0.0003092612982679499,
+    "tension_target_counts": {"0.0": 672, "1.0": 310},
+    "tension_probability_mean": 0.2313609527814716,
+    "tension_probability_std": 0.33592634754343337
+  },
+  "other_floor_evidence": {
+    "baseline_validation_loss_ratio": 0.30995511508461526,
+    "ts_validation_loss_ratio": 0.31099257141259695,
+    "baseline_strict_response_validity": 0.99,
+    "ts_strict_response_validity": 0.99,
+    "baseline_full_exact_verifier_accuracy": 0.255,
+    "ts_full_exact_verifier_accuracy": 0.24,
+    "ts_positive_verifier_gradient_steps": 1843,
+    "ts_positive_tension_gradient_steps": 1843,
+    "both_exact_resume_probes_passed": true,
+    "formal_tokenizer_unknown_tokens": 0
+  },
+  "single_corrective_action": {
+    "version": "genesis-v0-floor-pilot-v2-auxiliary-audit",
+    "retraining": false,
+    "reuse_exact_v1_final_checkpoints": true,
+    "change": "Evaluate auxiliary heads on every frozen validation unit instead of coupling their audit to the 40-step next-token-loss slice.",
+    "unchanged": [
+      "corpus",
+      "tokenizer",
+      "model_parameters",
+      "training_tokens",
+      "training_order",
+      "checkpoints",
+      "generation_cases",
+      "exact_parser",
+      "diagnostic_parser",
+      "all_floor_thresholds"
+    ]
+  },
+  "claim_boundary": "The full-validation numbers are post-hoc failure diagnosis. They do not retroactively pass pilot v1 or establish an objective advantage."
+}

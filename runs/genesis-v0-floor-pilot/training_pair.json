@@ -1,0 +1,83 @@
+{
+  "arms": [
+    {
+      "arm": "A_next_token_only",
+      "config_sha256": "06ef368247157a061621f307a506b1c7831ad690898b36d3411be60b27eb12fe",
+      "final_checkpoint": {
+        "bytes": 60714550,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-floor-pilot-v1/A_next_token_only/step_004096.pt",
+        "reason": "primary_final",
+        "save_seconds": 0.5761534590128576,
+        "sha256": "e5abf61bed7f8d88e69f32ffca3eb99e59b772c9696f28309954695e452b3745",
+        "state_sha256": "7ed1e73d6e7c94d0dcb94bc8e6f3bf73377821a35d433d2b4a01be2bd71c22ee",
+        "step": 4096,
+        "tokens": 2097152
+      },
+      "summary_path": "runs/genesis-v0-floor-pilot/A_next_token_only/training_summary.json",
+      "summary_sha256": "084c88f40e4474cb063a0e2620b3eb39f0504659ed9040fc0dbf1960945011c8",
+      "tokens_per_second": 2930.561497621624,
+      "validation_loss_ratio": 0.30995511508461526
+    },
+    {
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "config_sha256": "9b45e1468a6f885b671c5d82ece9799fd128c661d4e2666e6e319e128800860b",
+      "final_checkpoint": {
+        "bytes": 60731526,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-floor-pilot-v1/B_verifier_grounded_semantic_orbit/step_004096.pt",
+        "reason": "primary_final",
+        "save_seconds": 0.5720150510023814,
+        "sha256": "a598248314756cfbe196d4c2bfbdf98c1b04227c2fedd803785af2028b74c070",
+        "state_sha256": "702729774e64a29b64c49db55a8ba5ecf4060ccf6cab88697f91d6c476c65b9c",
+        "step": 4096,
+        "tokens": 2097152
+      },
+      "summary_path": "runs/genesis-v0-floor-pilot/B_verifier_grounded_semantic_orbit/training_summary.json",
+      "summary_sha256": "2d165a7854c2dde5f556b30829bcaa31408046c507b191fff48eec9ffb8c4bcd",
+      "tokens_per_second": 2885.8394074874195,
+      "validation_loss_ratio": 0.31099257141259695
+    }
+  ],
+  "claim_boundary": "Floor pilot proves capability and plumbing only.",
+  "data_order": {
+    "domain_cycle": [
+      "general_english_natural",
+      "code",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "tslc",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "code",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "tslc",
+      "general_english_natural",
+      "code",
+      "mathematics",
+      "exodus_orbit_worlds"
+    ],
+    "domain_steps": {
+      "code": 614,
+      "exodus_orbit_worlds": 819,
+      "general_english_natural": 1639,
+      "mathematics": 614,
+      "tslc": 410
+    },
+    "sampler": "stateless_sha256_seeded_domain_epoch_permutation_v1",
+    "schema_version": "tslm.data_order.v1",
+    "seed": 101,
+    "steps": 4096,
+    "tokens": 2097152,
+    "tokens_per_step": 512,
+    "unit_index_sequence_sha256": "73651a3653e7738e5c954bc7c64c6d742527cbe4c256907295e164b5804fc6c1"
+  },
+  "paired_controls_passed": true,
+  "pilot_id": "genesis-v0-floor-pilot-v1",
+  "schema_version": "tslm.floor_pilot_training_pair.v1",
+  "shared_initialization_sha256": "ebaaedd5598393e4c7441283efab447ca9cd3da8d630b34cc276240414cbb5e5"
+}

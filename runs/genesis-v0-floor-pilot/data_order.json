@@ -1,0 +1,38 @@
+{
+  "domain_cycle": [
+    "general_english_natural",
+    "code",
+    "general_english_natural",
+    "exodus_orbit_worlds",
+    "general_english_natural",
+    "mathematics",
+    "general_english_natural",
+    "tslc",
+    "general_english_natural",
+    "exodus_orbit_worlds",
+    "code",
+    "general_english_natural",
+    "mathematics",
+    "general_english_natural",
+    "exodus_orbit_worlds",
+    "tslc",
+    "general_english_natural",
+    "code",
+    "mathematics",
+    "exodus_orbit_worlds"
+  ],
+  "domain_steps": {
+    "code": 614,
+    "exodus_orbit_worlds": 819,
+    "general_english_natural": 1639,
+    "mathematics": 614,
+    "tslc": 410
+  },
+  "sampler": "stateless_sha256_seeded_domain_epoch_permutation_v1",
+  "schema_version": "tslm.data_order.v1",
+  "seed": 101,
+  "steps": 4096,
+  "tokens": 2097152,
+  "tokens_per_step": 512,
+  "unit_index_sequence_sha256": "73651a3653e7738e5c954bc7c64c6d742527cbe4c256907295e164b5804fc6c1"
+}

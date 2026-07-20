@@ -1,0 +1,627 @@
+{
+  "arm": "B_verifier_grounded_semantic_orbit",
+  "checkpoint": {
+    "bytes": 60731526,
+    "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-floor-pilot-v1/B_verifier_grounded_semantic_orbit/step_004096.pt",
+    "reason": "primary_final",
+    "save_seconds": 0.5720150510023814,
+    "sha256": "a598248314756cfbe196d4c2bfbdf98c1b04227c2fedd803785af2028b74c070",
+    "state_sha256": "702729774e64a29b64c49db55a8ba5ecf4060ccf6cab88697f91d6c476c65b9c",
+    "step": 4096,
+    "tokens": 2097152
+  },
+  "diagnostic_parser": "genesis_diagnostic_tolerant_v1",
+  "exact_parser": "genesis_bare_json_v1_unchanged",
+  "generation": {
+    "brier_score": 0.6002677938177363,
+    "by_family": {
+      "boolean_dag": {
+        "cases": 40,
+        "exact_accuracy": 0.5,
+        "schema_validity": 1.0
+      },
+      "deterministic_fsm": {
+        "cases": 40,
+        "exact_accuracy": 0.375,
+        "schema_validity": 1.0
+      },
+      "labelled_graph": {
+        "cases": 40,
+        "exact_accuracy": 0.075,
+        "schema_validity": 0.95
+      },
+      "modular_chain": {
+        "cases": 40,
+        "exact_accuracy": 0.0,
+        "schema_validity": 1.0
+      },
+      "typed_stack_machine": {
+        "cases": 40,
+        "exact_accuracy": 0.25,
+        "schema_validity": 1.0
+      }
+    },
+    "by_transformation": {
+      "adjudicator": {
+        "cases": 40,
+        "exact_accuracy": 0.275,
+        "schema_validity": 1.0
+      },
+      "canonical": {
+        "cases": 80,
+        "exact_accuracy": 0.225,
+        "schema_validity": 1.0
+      },
+      "lexical_contrast": {
+        "cases": 40,
+        "exact_accuracy": 0.275,
+        "schema_validity": 1.0
+      },
+      "structural_contrast": {
+        "cases": 40,
+        "exact_accuracy": 0.2,
+        "schema_validity": 0.95
+      }
+    },
+    "cases": 200,
+    "component_level_verifier_accuracy": 0.245,
+    "decomposition_regression_denominator": 9,
+    "decomposition_regression_numerator": 0,
+    "decomposition_regression_rate": 0.0,
+    "decomposition_repair_denominator": 31,
+    "decomposition_repair_numerator": 0,
+    "decomposition_repair_rate": 0.0,
+    "ece_10_equal_width": 0.6559596624497139,
+    "false_accept_denominator": 152,
+    "false_accept_numerator": 150,
+    "false_accept_rate": 0.9868421052631579,
+    "full_exact_verifier_accuracy": 0.24,
+    "inference_sampled_tokens_per_second": 158.57996873927954,
+    "latency_seconds": 14.377604044988402,
+    "orbit_correctness_flip_rate": 0.2,
+    "orbit_stability": 0.8,
+    "per_task": {
+      "orbit-04452c6a5dff75f5a2bf1718": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-04b7c8177b6d5ac8d2fabffe": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": false,
+          "lexical_contrast": true,
+          "structural_contrast": false
+        }
+      },
+      "orbit-1715b8def67fa2b3883a587b": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-1abb3157e80cc3062b88eb51": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-1c0bc56148dd0af94f1f17bc": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-24838cb259694fefd18cf5ab": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-2ddc883261fbfc7607198e25": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-49c4200a9e34f5221d499766": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": false,
+          "lexical_contrast": true,
+          "structural_contrast": false
+        }
+      },
+      "orbit-550348d1e4633f33c724204c": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-5e012c60d0acc549af591ff6": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-606ed5dbc396f819cd81479c": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-61c52ac98cb732c6400f9c3a": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-79524069197b310f6347143e": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-7eb95d7c7cdadb835def5c03": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": false,
+          "lexical_contrast": true,
+          "structural_contrast": false
+        }
+      },
+      "orbit-81cece7d9bf02a714d0dd113": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-8a111669adbaadef7d1c4d75": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "boolean_dag",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-8af2f895c56e8fd32c630342": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-905dbd7d1c14198b88cd0ae5": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-931fbb40afc84da66a29b7d5": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-93957cfa5c8e33456392647f": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-965749b20d909b03044d8ff3": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-997ff670d9441fdb8fba565d": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-9e8690b2f09936652de87ab5": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "labelled_graph",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": false
+        }
+      },
+      "orbit-9fd687ef8672c6652f270ddc": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-a248e824bc708a48e3d26596": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-a40e56cdbae835a920049b11": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-a679a368da4925a1e82c44ca": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-b32046344dd849f9ffc64b93": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-bdf63faf06ef67b097f13267": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-c67b08c0f2ef133e0bc06c1c": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": true,
+          "lexical_contrast": false,
+          "structural_contrast": true
+        }
+      },
+      "orbit-d28778a804cda8969085ddea": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "boolean_dag",
+        "orbit_flip": true,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-d2a9d142c2ea077412e131fe": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-d408484f4fc5a9b1da714d16": {
+        "decomposition_correct": true,
+        "direct_correct": true,
+        "family": "deterministic_fsm",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": true,
+          "canonical": true,
+          "lexical_contrast": true,
+          "structural_contrast": true
+        }
+      },
+      "orbit-de2cf47e235f0a2ae301a830": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-e41b8974c97d9af3b31c1645": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-e43915ba7c00718b342ab0ef": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-e62e1d4c53ff447ed093a473": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-eb46ae7914a28eb8cfd693cd": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "labelled_graph",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-f901177af05caffa9ea1399e": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "typed_stack_machine",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      },
+      "orbit-f952276c11b0e5e3c685580c": {
+        "decomposition_correct": false,
+        "direct_correct": false,
+        "family": "modular_chain",
+        "orbit_flip": false,
+        "transformation_correctness": {
+          "adjudicator": false,
+          "canonical": false,
+          "lexical_contrast": false,
+          "structural_contrast": false
+        }
+      }
+    },
+    "sampled_tokens": 2280,
+    "semantic_response_validity": 0.99,
+    "semantic_tasks": 40,
+    "token_level_answer_accuracy": 0.375
+  },
+  "loaded_state_sha256": "702729774e64a29b64c49db55a8ba5ecf4060ccf6cab88697f91d6c476c65b9c",
+  "records_path": "runs/genesis-v0-floor-pilot/B_verifier_grounded_semantic_orbit/evaluation_records.jsonl",
+  "records_sha256": "282145541ec58c0ba511216ab089592dc4925e4c9691649d7744aa432d02af32",
+  "schema_version": "tslm.floor_pilot_evaluation_arm.v1",
+  "validation": {
+    "domain_steps": {
+      "code": 6,
+      "exodus_orbit_worlds": 8,
+      "general_english_natural": 16,
+      "mathematics": 6,
+      "tslc": 4
+    },
+    "next_token_accuracy": 0.548974609375,
+    "next_token_loss": 2.6064283907413484,
+    "steps": 40,
+    "tension_head": {
+      "binary_accuracy_at_0_5": 0.8888888888888888,
+      "brier_score": 0.08502397956936446,
+      "ece_10_equal_width": 0.11847234372463492,
+      "eligible": 36,
+      "probability_mean": 0.07956042575339477,
+      "probability_std": 0.08563569466415483,
+      "target_counts": {
+        "0.0": 32,
+        "1.0": 4
+      }
+    },
+    "tokens": 20480,
+    "verifier_head": {
+      "accuracy": 1.0,
+      "confusion_matrix_rows_target_columns_prediction": [
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct_class_probability_std": 5.096674476166155e-05,
+      "eligible": 36,
+      "prediction_counts": {
+        "0": 36
+      },
+      "target_counts": {
+        "0": 36
+      }
+    }
+  }
+}
