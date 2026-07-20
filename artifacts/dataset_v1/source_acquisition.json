@@ -1,0 +1,680 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Acquisition is metadata/text only; no model or large corpus was downloaded.",
+      "External source checkouts are read-only evidence inputs after this receipt."
+    ],
+    "command": "scripts/acquire_genesis_corpus_sources.py",
+    "configs": [
+      {
+        "lock_path": "configs/genesis_corpus_v1.sha256",
+        "lock_sha256": "cc19b886b5e67ef8fe1d5fcf4dd8e3442b6daf4168fc964d05eb2ec95007e0a0",
+        "path": "configs/genesis_corpus_v1.json",
+        "sha256": "f394fd15a27f8448c565959e94340fe40e63479a04f93187614c2a321c8d5b93"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "data/manifests/genesis_corpus_v1.json",
+        "release_state": "planned_preconstruction",
+        "sha256": "fe67104177a5803901a484d404cb140b753d79a48ff8e7d1ba37adcdff2648b7"
+      }
+    ],
+    "metrics": {
+      "all_checkouts_clean": true,
+      "all_commits_exact": true,
+      "all_licence_hashes_exact": true,
+      "selected_file_count": 112,
+      "source_count": 4
+    },
+    "outputs": [
+      {
+        "clean": true,
+        "licence": "CC0-1.0 AND Public-Domain",
+        "licence_path": "LICENSE.md",
+        "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "path": "/mnt/ts-data/tslm-genesis/dataset-v1/sources/standardebooks-pride-and-prejudice",
+        "repository": "https://github.com/standardebooks/jane-austen_pride-and-prejudice.git",
+        "revision": "59e21f2da09be16b2bdf0bb9a94ce7911452ee55",
+        "selected_file_count": 65,
+        "selected_files": [
+          {
+            "bytes": 6072,
+            "path": "src/epub/text/chapter-1.xhtml",
+            "raw_sha256": "78e777101e7a3d6dc723dbf6df5d851ae1ba6fd1ebaad29264b14607c9e23214"
+          },
+          {
+            "bytes": 14973,
+            "path": "src/epub/text/chapter-10.xhtml",
+            "raw_sha256": "6a766c8df48203478b58c01fa771ffab722524c16236f249254073b1b0630e04"
+          },
+          {
+            "bytes": 10772,
+            "path": "src/epub/text/chapter-11.xhtml",
+            "raw_sha256": "265256c8e542912cafeca1d769dfd72effbfff193c9e34310b1e0d8a38bb17c1"
+          },
+          {
+            "bytes": 4895,
+            "path": "src/epub/text/chapter-12.xhtml",
+            "raw_sha256": "50369fe46c7064cdf2f5ce861ad6d55704fa058b5f0ee7ce22ba16b631693415"
+          },
+          {
+            "bytes": 11445,
+            "path": "src/epub/text/chapter-13.xhtml",
+            "raw_sha256": "1ace0b6df210e94c71ca81c3066705618c5e12cf8500a28b99240e0d7ced2cd4"
+          },
+          {
+            "bytes": 8024,
+            "path": "src/epub/text/chapter-14.xhtml",
+            "raw_sha256": "36976697c7ec97fd145cf89559a013955bb9e6c3e900995957e6756173dc73c5"
+          },
+          {
+            "bytes": 12120,
+            "path": "src/epub/text/chapter-15.xhtml",
+            "raw_sha256": "2f2906aca7542cc7becde9853cec79f74e30d8ca3592508edb229ac3999c26e2"
+          },
+          {
+            "bytes": 23145,
+            "path": "src/epub/text/chapter-16.xhtml",
+            "raw_sha256": "82fc6002f077872a2c6e62637acbfa5e775f02c371fc2a551798d9574a6f5649"
+          },
+          {
+            "bytes": 9141,
+            "path": "src/epub/text/chapter-17.xhtml",
+            "raw_sha256": "6b5e27e722c8bcd90e52a2a8a5a34352a97b72b8b0f70d37e2d40df589af5161"
+          },
+          {
+            "bytes": 34236,
+            "path": "src/epub/text/chapter-18.xhtml",
+            "raw_sha256": "a86d9dcca9e12b50d72c1449790340f401caaeae1af03004d6b980c98b336dd2"
+          },
+          {
+            "bytes": 12259,
+            "path": "src/epub/text/chapter-19.xhtml",
+            "raw_sha256": "06f8a76695094e5e6f12a79926148b2efee8ad7e605564511920b958e7545223"
+          },
+          {
+            "bytes": 6200,
+            "path": "src/epub/text/chapter-2.xhtml",
+            "raw_sha256": "c5676c9d0b4ff82acea89cf03adbcec402dfa0f1be4fac1bf33c02fab3370db1"
+          },
+          {
+            "bytes": 11603,
+            "path": "src/epub/text/chapter-20.xhtml",
+            "raw_sha256": "393ccd920966790f7687ee6a9698da0d7d7cbdc47039090a5e080a210699e757"
+          },
+          {
+            "bytes": 12918,
+            "path": "src/epub/text/chapter-21.xhtml",
+            "raw_sha256": "748005c8aa49e0735d5e95c709b79b5655a053243b869e55b4aeccd87104598d"
+          },
+          {
+            "bytes": 11731,
+            "path": "src/epub/text/chapter-22.xhtml",
+            "raw_sha256": "b00dd64d8ebfd753a6d8fcd1552c1558edc75b48bf50f6abe2733304fdaa9bf6"
+          },
+          {
+            "bytes": 11291,
+            "path": "src/epub/text/chapter-23.xhtml",
+            "raw_sha256": "8671d70ec9c21479ca3f47af476cc5ac1af9ddd3556da9a3cba3764e6709e4e4"
+          },
+          {
+            "bytes": 12595,
+            "path": "src/epub/text/chapter-24.xhtml",
+            "raw_sha256": "5e91952a29d99a491bbe8f355e42e21307b8b405196b234ca0f295e68fbbf9ed"
+          },
+          {
+            "bytes": 10608,
+            "path": "src/epub/text/chapter-25.xhtml",
+            "raw_sha256": "67f9fee0058be3203b08aed3c69664ad2399a6d41aee57160e08d4c0f4d5ba95"
+          },
+          {
+            "bytes": 14627,
+            "path": "src/epub/text/chapter-26.xhtml",
+            "raw_sha256": "434122c097ed8bea37798aebe843928f38305b9c0800dbb26d274b4203fb5abe"
+          },
+          {
+            "bytes": 8483,
+            "path": "src/epub/text/chapter-27.xhtml",
+            "raw_sha256": "828b2c183fbc4f5f944684c149b7f787cc836fa2ee4da5b3d5c63229934b07f0"
+          },
+          {
+            "bytes": 9573,
+            "path": "src/epub/text/chapter-28.xhtml",
+            "raw_sha256": "bd24356c3201e51333884c136b80cf4f58587bd6ef057d5466e78aa1427b1125"
+          },
+          {
+            "bytes": 16025,
+            "path": "src/epub/text/chapter-29.xhtml",
+            "raw_sha256": "6b5c3794e2a106367fa9585aaf88b6895797823ed66a4499e671f0d5ff677830"
+          },
+          {
+            "bytes": 11911,
+            "path": "src/epub/text/chapter-3.xhtml",
+            "raw_sha256": "1b3f3ea948d2051b31b653e91a2d81c07689ebce5ff7cac554b322b9f1c4ab44"
+          },
+          {
+            "bytes": 8401,
+            "path": "src/epub/text/chapter-30.xhtml",
+            "raw_sha256": "05274643bae7ef84e90049a75b8d563570b5e44abe97c05ff82484f9b78509ac"
+          },
+          {
+            "bytes": 10275,
+            "path": "src/epub/text/chapter-31.xhtml",
+            "raw_sha256": "275aab2c9397a7f88c7c20dab369308b1fbd4eb7097fcc4b5e3e7174ff398cc2"
+          },
+          {
+            "bytes": 10382,
+            "path": "src/epub/text/chapter-32.xhtml",
+            "raw_sha256": "760bdef49d88b39f4a02891bd39a2c3894cf6bbc50fddc053c836738a0f3dfe8"
+          },
+          {
+            "bytes": 12443,
+            "path": "src/epub/text/chapter-33.xhtml",
+            "raw_sha256": "265f8fb0fb603fbdd1c77b810f45d550a0aa6f725168e56451d7617a248e6063"
+          },
+          {
+            "bytes": 13483,
+            "path": "src/epub/text/chapter-34.xhtml",
+            "raw_sha256": "e69f7e761a1143e22f3640e0ef46908f831ea4b48b0c25e74d6fa198330722df"
+          },
+          {
+            "bytes": 18732,
+            "path": "src/epub/text/chapter-35.xhtml",
+            "raw_sha256": "54f4af760339b35940809e1dec9955fa92a199871e6ed2b70508afc307bfb8e2"
+          },
+          {
+            "bytes": 13393,
+            "path": "src/epub/text/chapter-36.xhtml",
+            "raw_sha256": "11f726d7e066f0a1a2db933571957eac9e3c4fc982134f8cbcc5dfbb58d75505"
+          },
+          {
+            "bytes": 9129,
+            "path": "src/epub/text/chapter-37.xhtml",
+            "raw_sha256": "af18be0bd2a1ac21035dad44e2b80d9beeacbc6543656a63ac4d3796bc32b317"
+          },
+          {
+            "bytes": 7189,
+            "path": "src/epub/text/chapter-38.xhtml",
+            "raw_sha256": "1a98a6fa04f567e49edd9cd48ac5ed62d9f9bb5102003f718e2b0c70687903a1"
+          },
+          {
+            "bytes": 10249,
+            "path": "src/epub/text/chapter-39.xhtml",
+            "raw_sha256": "e73aebfb96d127672877b323e49ad65f26a7b7816efe9fe9285dbb156591ccfd"
+          },
+          {
+            "bytes": 7022,
+            "path": "src/epub/text/chapter-4.xhtml",
+            "raw_sha256": "80455e033b965ce8f13db270bf839728d17ac31604b16e4251d443472304899e"
+          },
+          {
+            "bytes": 10768,
+            "path": "src/epub/text/chapter-40.xhtml",
+            "raw_sha256": "1776fcebb142b4e4ccf8d684c060eb1300c0e8b852fbac1f38aa75790cad26cf"
+          },
+          {
+            "bytes": 14860,
+            "path": "src/epub/text/chapter-41.xhtml",
+            "raw_sha256": "2719d05dc65a90c19511c36846a86135ae5496269a0d8615a2aeafab54ddf9bf"
+          },
+          {
+            "bytes": 12062,
+            "path": "src/epub/text/chapter-42.xhtml",
+            "raw_sha256": "dd41a1b0220d625be354f5af415f823b3dece349a0e217d96aac23244e159d9e"
+          },
+          {
+            "bytes": 31168,
+            "path": "src/epub/text/chapter-43.xhtml",
+            "raw_sha256": "16945f18da2200ecc4aaefa67d360e5706e3980141ee2cc08945650ac63afc6a"
+          },
+          {
+            "bytes": 14932,
+            "path": "src/epub/text/chapter-44.xhtml",
+            "raw_sha256": "3dc66d911a5aa921e8d4a84de07b0a84b0c87e787d13520049503cf546c56190"
+          },
+          {
+            "bytes": 11641,
+            "path": "src/epub/text/chapter-45.xhtml",
+            "raw_sha256": "f95c3861b243ed4bb26557b83934969c605a2108e0e66c5f02585f7d1ddb0dad"
+          },
+          {
+            "bytes": 19202,
+            "path": "src/epub/text/chapter-46.xhtml",
+            "raw_sha256": "5fc03ad75b62f15067441afaeda11fb158cc4075842a47fc5f3f64ae0b42da02"
+          },
+          {
+            "bytes": 24923,
+            "path": "src/epub/text/chapter-47.xhtml",
+            "raw_sha256": "92f71491579009f24108cf323eceafdfa31a9a91068dede607b0cd4e2afad00b"
+          },
+          {
+            "bytes": 14945,
+            "path": "src/epub/text/chapter-48.xhtml",
+            "raw_sha256": "ae7e0c14f8e3112953bea72593029951e5d1d7659909a5a180844c43a5346c44"
+          },
+          {
+            "bytes": 14746,
+            "path": "src/epub/text/chapter-49.xhtml",
+            "raw_sha256": "1cd39638d6f513d4da1805e8921f173c94326ebec72458bf5a6d81eab7cd63f9"
+          },
+          {
+            "bytes": 6984,
+            "path": "src/epub/text/chapter-5.xhtml",
+            "raw_sha256": "3de78d2f926fa02ffd599c721847884ae5e9c278647c81ecf8a5156000e5b464"
+          },
+          {
+            "bytes": 14650,
+            "path": "src/epub/text/chapter-50.xhtml",
+            "raw_sha256": "d4a62aace286b619dbc8988d9242fe040c436b9d0e9e3f5b6fc7f17f041ff9a5"
+          },
+          {
+            "bytes": 12825,
+            "path": "src/epub/text/chapter-51.xhtml",
+            "raw_sha256": "00af9d4b092794d58e83d3cdc5724e028e1163579d5a963461c3fdba8c7abf59"
+          },
+          {
+            "bytes": 18859,
+            "path": "src/epub/text/chapter-52.xhtml",
+            "raw_sha256": "62601442c2da284c446148d8562f2b998163e81599824b82f3b047315b7b4ad0"
+          },
+          {
+            "bytes": 19245,
+            "path": "src/epub/text/chapter-53.xhtml",
+            "raw_sha256": "7ac0e84338885ec2a10622aadc22b46f43d7fd0249dda931c56073f3dd3bed27"
+          },
+          {
+            "bytes": 10422,
+            "path": "src/epub/text/chapter-54.xhtml",
+            "raw_sha256": "0cae8d826b98a3df8c42b1036f3c209c1b9bca83f66e39b8005bd8c1bd2fd811"
+          },
+          {
+            "bytes": 15153,
+            "path": "src/epub/text/chapter-55.xhtml",
+            "raw_sha256": "fa531b146e8a1b13f6e68a92bf630c3bc6947d25240a7044db86d687e71ae5f1"
+          },
+          {
+            "bytes": 17727,
+            "path": "src/epub/text/chapter-56.xhtml",
+            "raw_sha256": "8f3608413c70c4d62291997eaf5eeba4f7f1173bc0f61216021d4f7b1e76b445"
+          },
+          {
+            "bytes": 10961,
+            "path": "src/epub/text/chapter-57.xhtml",
+            "raw_sha256": "7a4bb2dce8e7025032f7bd30f1d68861a82488b8812888afb488e4dc64234184"
+          },
+          {
+            "bytes": 15345,
+            "path": "src/epub/text/chapter-58.xhtml",
+            "raw_sha256": "95be56d24df391a5414e009df47ed9b54c390751e6b00c6775c5bf77a8202f7b"
+          },
+          {
+            "bytes": 15926,
+            "path": "src/epub/text/chapter-59.xhtml",
+            "raw_sha256": "ecd5795d9a772f48ade3a0e6f40f9869a955d8a310885f22d50b4155bfadb55b"
+          },
+          {
+            "bytes": 15156,
+            "path": "src/epub/text/chapter-6.xhtml",
+            "raw_sha256": "abb38f83382c5a8ffcf7e26653cff869549d75b0cc1cec9b5815ccb344b96e2c"
+          },
+          {
+            "bytes": 10681,
+            "path": "src/epub/text/chapter-60.xhtml",
+            "raw_sha256": "be7c90259a03f54295cbdffc51a31e31690f6a7958b8afa848455d971804a9ad"
+          },
+          {
+            "bytes": 8461,
+            "path": "src/epub/text/chapter-61.xhtml",
+            "raw_sha256": "da154fb6cbc0fdec240a3edcd9a72ce4c5664989246d07ab67be6f65b59a8f96"
+          },
+          {
+            "bytes": 13684,
+            "path": "src/epub/text/chapter-7.xhtml",
+            "raw_sha256": "c23dfd04c31bb28d0a203b6582605c965d597f9e845774a5a2aa910daeb00531"
+          },
+          {
+            "bytes": 13111,
+            "path": "src/epub/text/chapter-8.xhtml",
+            "raw_sha256": "67dee293952ab2498f25505eccd129b2f07d3b16a3ab7c45935117fac6154a31"
+          },
+          {
+            "bytes": 11977,
+            "path": "src/epub/text/chapter-9.xhtml",
+            "raw_sha256": "b34c75be3b5d9daec2befa1e5210076b6b9cec2a40f67a46bf24007e7b2cc5ad"
+          },
+          {
+            "bytes": 2963,
+            "path": "src/epub/text/colophon.xhtml",
+            "raw_sha256": "e2e468f0aca9f57c181f3c2996f1e8a6fc575dcb309595f68ffef445ea6be7ff"
+          },
+          {
+            "bytes": 2270,
+            "path": "src/epub/text/imprint.xhtml",
+            "raw_sha256": "98cc99b8b0b0967268eaed8f38b56f1d15e4652904192c22bc04e2756b7a8686"
+          },
+          {
+            "bytes": 768,
+            "path": "src/epub/text/titlepage.xhtml",
+            "raw_sha256": "38336d7784aaa6e9608a8c10587d87fe7d53d86be4619cbd472521ce8768beda"
+          },
+          {
+            "bytes": 2913,
+            "path": "src/epub/text/uncopyright.xhtml",
+            "raw_sha256": "ac42c6c238a057e35db7f2fd4c14423440a1c5ea438f856b44d88ec662b09b9a"
+          }
+        ],
+        "source_id": "standardebooks-pride-and-prejudice",
+        "tree_sha256": "6007046dbfda4cfa695f9a9c9c99442b5c8f0bdd"
+      },
+      {
+        "clean": true,
+        "licence": "CC0-1.0 AND Public-Domain",
+        "licence_path": "LICENSE.md",
+        "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "path": "/mnt/ts-data/tslm-genesis/dataset-v1/sources/standardebooks-alice",
+        "repository": "https://github.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland.git",
+        "revision": "dfe3e6099b7633b729bec1ce65a66997c515c845",
+        "selected_file_count": 20,
+        "selected_files": [
+          {
+            "bytes": 13347,
+            "path": "src/epub/text/chapter-1.xhtml",
+            "raw_sha256": "a006f6595337f1a3b35e46676352200514f1a50511125edda6bf898f83027486"
+          },
+          {
+            "bytes": 16042,
+            "path": "src/epub/text/chapter-10.xhtml",
+            "raw_sha256": "b7e15f3a02c8e99a911027a21e4f2501f62787d22194a09f52819315ee3c59ce"
+          },
+          {
+            "bytes": 13565,
+            "path": "src/epub/text/chapter-11.xhtml",
+            "raw_sha256": "15c5479366bfe103062ea382a50237d7933b9762d6327c59c4f4a6da3201d9b3"
+          },
+          {
+            "bytes": 15467,
+            "path": "src/epub/text/chapter-12.xhtml",
+            "raw_sha256": "d977322adcaf0e0cc2bfbe6dd1335df6699656fb456a4307c3fe48e37f9d0dbe"
+          },
+          {
+            "bytes": 14029,
+            "path": "src/epub/text/chapter-2.xhtml",
+            "raw_sha256": "8da2811b383d846ef601d2a8a1b48d151f88dbb707dcbc18991ce5af7222f4ac"
+          },
+          {
+            "bytes": 13470,
+            "path": "src/epub/text/chapter-3.xhtml",
+            "raw_sha256": "2cc3e7f446b97a674961319697552d7ada2d48f23865c516c3e8038fb91ab42b"
+          },
+          {
+            "bytes": 16813,
+            "path": "src/epub/text/chapter-4.xhtml",
+            "raw_sha256": "87174c0007490c8bde0991e97d77fb3334b8cfcb7b93a7b5912ad8e6d000a301"
+          },
+          {
+            "bytes": 16740,
+            "path": "src/epub/text/chapter-5.xhtml",
+            "raw_sha256": "d2a6c805bf8cad6f5631f552b7390f4cd3ab5ef6a93551c49b04753231099471"
+          },
+          {
+            "bytes": 17975,
+            "path": "src/epub/text/chapter-6.xhtml",
+            "raw_sha256": "e8d9376e33e57085b90a830f7aecacc6fae8eb1a439186d8c6cb9a1033c59934"
+          },
+          {
+            "bytes": 16431,
+            "path": "src/epub/text/chapter-7.xhtml",
+            "raw_sha256": "0c88a01606bb2fa8447e7f01c3f311aea91853339ae14b9c5aa2b8c2b50ce1a7"
+          },
+          {
+            "bytes": 16869,
+            "path": "src/epub/text/chapter-8.xhtml",
+            "raw_sha256": "6bd55fbfb1c392427d63693a0b2f9121a8edccd1cc1dbecc61843182e2919379"
+          },
+          {
+            "bytes": 16055,
+            "path": "src/epub/text/chapter-9.xhtml",
+            "raw_sha256": "00ec54aa8e0a3ef1db3c84d05bf95b8d5030924552f78cbce65956ad89b021be"
+          },
+          {
+            "bytes": 2842,
+            "path": "src/epub/text/colophon.xhtml",
+            "raw_sha256": "9703bd36798a26954294b211584693f96fe3b9785e29a4593f928d00d402e652"
+          },
+          {
+            "bytes": 3466,
+            "path": "src/epub/text/epigraph.xhtml",
+            "raw_sha256": "c4922bf6fabb4cb71bc90b14fe7684e2b195ee106a67c9c29f4679ae64bd1e87"
+          },
+          {
+            "bytes": 950,
+            "path": "src/epub/text/frontispiece.xhtml",
+            "raw_sha256": "d8b751e5883f4430bc63fc79aa03ead0564f40cde36e5a81056e81f1ab8d74bd"
+          },
+          {
+            "bytes": 644,
+            "path": "src/epub/text/halftitlepage.xhtml",
+            "raw_sha256": "4ae0ec651b6060f9140fc5e130eee7f2ed9a13a6fc1e1b52649b546e2ae89083"
+          },
+          {
+            "bytes": 2264,
+            "path": "src/epub/text/imprint.xhtml",
+            "raw_sha256": "d174254655909161bcf1b710df602f6882a87b503e11cdf820ef7a21c6558bad"
+          },
+          {
+            "bytes": 8000,
+            "path": "src/epub/text/loi.xhtml",
+            "raw_sha256": "612aba583abbbc6d93559b9aaff60d6fb4532f365f510805b9bf6d79a9e73474"
+          },
+          {
+            "bytes": 863,
+            "path": "src/epub/text/titlepage.xhtml",
+            "raw_sha256": "7fec519758f9ee9bda3f4189749197aeaca889edb94a6a31918fcc78922e1d41"
+          },
+          {
+            "bytes": 2913,
+            "path": "src/epub/text/uncopyright.xhtml",
+            "raw_sha256": "ac42c6c238a057e35db7f2fd4c14423440a1c5ea438f856b44d88ec662b09b9a"
+          }
+        ],
+        "source_id": "standardebooks-alice",
+        "tree_sha256": "53515aa50a04df50fb2ff9e836320a3d3f35f328"
+      },
+      {
+        "clean": true,
+        "licence": "CC0-1.0 AND Public-Domain",
+        "licence_path": "LICENSE.md",
+        "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "path": "/mnt/ts-data/tslm-genesis/dataset-v1/sources/standardebooks-christmas-carol",
+        "repository": "https://github.com/standardebooks/charles-dickens_a-christmas-carol.git",
+        "revision": "272fb8e4d872d0be6a1fb500568cfd3a57da7892",
+        "selected_file_count": 11,
+        "selected_files": [
+          {
+            "bytes": 39781,
+            "path": "src/epub/text/chapter-1.xhtml",
+            "raw_sha256": "2390fc9d0ced003cf444cf419b0fc5bdf11bdd0d456bb4d57c01b80a9055fb81"
+          },
+          {
+            "bytes": 37232,
+            "path": "src/epub/text/chapter-2.xhtml",
+            "raw_sha256": "78163d92e97d2ec1f5b311425ea104ae33f95489d6cde05de33b40d05eb958cb"
+          },
+          {
+            "bytes": 49995,
+            "path": "src/epub/text/chapter-3.xhtml",
+            "raw_sha256": "e77400171dc0f234e246d7e27d60619cdc7682ed571ac4a9bcf06030cc8d624a"
+          },
+          {
+            "bytes": 32671,
+            "path": "src/epub/text/chapter-4.xhtml",
+            "raw_sha256": "395493ffde632f37ca1b73cefb2553e4713206a2e131e6b672436f9b86f05f17"
+          },
+          {
+            "bytes": 14480,
+            "path": "src/epub/text/chapter-5.xhtml",
+            "raw_sha256": "e7a9388f6ffabda99614babff8fab11c6726069ccb3cad11bf1fbcc772ba6ec8"
+          },
+          {
+            "bytes": 2868,
+            "path": "src/epub/text/colophon.xhtml",
+            "raw_sha256": "8d4c1665cf9d81d799e890a83ed218f1605b39ec535f92da680b7c712e47c526"
+          },
+          {
+            "bytes": 610,
+            "path": "src/epub/text/halftitlepage.xhtml",
+            "raw_sha256": "f9892e148ad989fd71bb87945667147ac8e07913c214a19b37ed783ce11d673e"
+          },
+          {
+            "bytes": 2262,
+            "path": "src/epub/text/imprint.xhtml",
+            "raw_sha256": "849f882ea7330fd4a5583645c588bc91607e6ef465e7f1936406d008276339eb"
+          },
+          {
+            "bytes": 1046,
+            "path": "src/epub/text/preface.xhtml",
+            "raw_sha256": "cba570c3fe95b146c0ee7b9108119605c894b1988a6caa434b6856769a82b33d"
+          },
+          {
+            "bytes": 770,
+            "path": "src/epub/text/titlepage.xhtml",
+            "raw_sha256": "e4530e597c31299321eaf2992dce53773cbba19fee30f30a65a15a4d7b38d4e7"
+          },
+          {
+            "bytes": 2913,
+            "path": "src/epub/text/uncopyright.xhtml",
+            "raw_sha256": "ac42c6c238a057e35db7f2fd4c14423440a1c5ea438f856b44d88ec662b09b9a"
+          }
+        ],
+        "source_id": "standardebooks-christmas-carol",
+        "tree_sha256": "8ef988cec992a93cdff641910763738ac14ebaa7"
+      },
+      {
+        "clean": true,
+        "licence": "CC0-1.0 AND Public-Domain",
+        "licence_path": "LICENSE.md",
+        "licence_sha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "path": "/mnt/ts-data/tslm-genesis/dataset-v1/sources/standardebooks-sherlock-holmes",
+        "repository": "https://github.com/standardebooks/arthur-conan-doyle_the-adventures-of-sherlock-holmes.git",
+        "revision": "2b42e83045d122bc5489f60cc4e6ccf3256640db",
+        "selected_file_count": 16,
+        "selected_files": [
+          {
+            "bytes": 43188,
+            "path": "src/epub/text/a-case-of-identity.xhtml",
+            "raw_sha256": "3da1ec6203aca159c3a8594a73af4c595b5c799bfc675b5d112b8d79aace5cce"
+          },
+          {
+            "bytes": 52578,
+            "path": "src/epub/text/a-scandal-in-bohemia.xhtml",
+            "raw_sha256": "f43eb48c0e360f113ea47b9b9154f0a47d5946c38e5b3b82f0fa0bc665c182a1"
+          },
+          {
+            "bytes": 2820,
+            "path": "src/epub/text/colophon.xhtml",
+            "raw_sha256": "bc7880d7ccaecc859b5fb1811f476aa529f8327e355321be413e9e1d8f0cf290"
+          },
+          {
+            "bytes": 2266,
+            "path": "src/epub/text/imprint.xhtml",
+            "raw_sha256": "ac8a603c51e8c0743430458358371629da6221e1a2bd2cf8025cee0cf0e9c716"
+          },
+          {
+            "bytes": 55997,
+            "path": "src/epub/text/the-adventure-of-the-beryl-coronet.xhtml",
+            "raw_sha256": "1ccab043f7af01e3070c0552e4fc8dc72152051108ae8dd2ae2597f33c890a7e"
+          },
+          {
+            "bytes": 47670,
+            "path": "src/epub/text/the-adventure-of-the-blue-carbuncle.xhtml",
+            "raw_sha256": "a8550337d012c09ad3f67237aa82165f2a6e9e4646d6cba4c0eeebed33259201"
+          },
+          {
+            "bytes": 60510,
+            "path": "src/epub/text/the-adventure-of-the-copper-beeches.xhtml",
+            "raw_sha256": "3db6e094afc893a64c40d8ef408eb6212ffd72982b42c1a3664980382479d4d5"
+          },
+          {
+            "bytes": 48803,
+            "path": "src/epub/text/the-adventure-of-the-engineers-thumb.xhtml",
+            "raw_sha256": "4d2a68e779f6983d33bdfa67ddaf75fa459928a813f3506129042bf8c69e2355"
+          },
+          {
+            "bytes": 50318,
+            "path": "src/epub/text/the-adventure-of-the-noble-bachelor.xhtml",
+            "raw_sha256": "39de0eff5e030045a492f55db5fac7307d5a0c4d08983b2ef6ab6cba98d56d47"
+          },
+          {
+            "bytes": 58348,
+            "path": "src/epub/text/the-adventure-of-the-speckled-band.xhtml",
+            "raw_sha256": "b59209c14d19744934312bdb7851a6dc977f31989081b54c790fa9cbaf6596f8"
+          },
+          {
+            "bytes": 56249,
+            "path": "src/epub/text/the-boscombe-valley-mystery.xhtml",
+            "raw_sha256": "2d1800b7e363ddff8ad0cd13ea13b0b147169df50c250f5a8331bc2ac21915e3"
+          },
+          {
+            "bytes": 44286,
+            "path": "src/epub/text/the-five-orange-pips.xhtml",
+            "raw_sha256": "ce329574bf5ccca4f3c9d2122a6f6e29fd1954465fccb07758fa6342d27f2f78"
+          },
+          {
+            "bytes": 54946,
+            "path": "src/epub/text/the-man-with-the-twisted-lip.xhtml",
+            "raw_sha256": "822e618bf68c97f9412c19aac981a45129e819212d7afc73eacb0622ce673c7a"
+          },
+          {
+            "bytes": 56142,
+            "path": "src/epub/text/the-redheaded-league.xhtml",
+            "raw_sha256": "151fd4a83cedcc63a314313b6fe80e508c0c2545c4cba15b8df0f5557d8ec314"
+          },
+          {
+            "bytes": 789,
+            "path": "src/epub/text/titlepage.xhtml",
+            "raw_sha256": "1184de47a9ed244f32b6c31441910452e66b5fcfba4e8a1db309e3280799495b"
+          },
+          {
+            "bytes": 2913,
+            "path": "src/epub/text/uncopyright.xhtml",
+            "raw_sha256": "ac42c6c238a057e35db7f2fd4c14423440a1c5ea438f856b44d88ec662b09b9a"
+          }
+        ],
+        "source_id": "standardebooks-sherlock-holmes",
+        "tree_sha256": "e8e192a52db46873eb51575b27c10e995fbf0fc1"
+      }
+    ],
+    "receipt_type": "genesis_corpus_v1_source_acquisition",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 20260721
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "4ee91b448b3ab7e60ab0a9d790ca8e50ad113448",
+      "dirty": false,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T22:03:26+00:00"
+  },
+  "receipt_id": "9ddf66bde609cb48d5facc0d902552e59ea25ce1cbf045b7affb2f243102662d",
+  "schema_version": "tslm.receipt.v1"
+}
