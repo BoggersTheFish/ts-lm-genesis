@@ -1,0 +1,61 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Selection is output-independent and precedes formal training."
+    ],
+    "command": "scripts/build_formal_eval_manifest.py",
+    "configs": [],
+    "inputs": [
+      {
+        "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+        "semantic_tasks_sha256": "064cafdcf3a274fc3aea73f3c2c765fa8b5d78ab1e7a43705bc20a56209fbb94",
+        "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e"
+      }
+    ],
+    "metrics": {
+      "cases": 1600,
+      "primary_pair_observations_per_seed": 1600,
+      "semantic_tasks": 320
+    },
+    "outputs": [
+      {
+        "bytes": 1083564,
+        "path": "data/manifests/genesis_v0_formal_eval_v1.json",
+        "sha256": "52429e83c4aa101836fc616d1737f1d638ba0efb0e552bee1b9db8e27c96dcb0"
+      }
+    ],
+    "receipt_type": "genesis_v0_formal_evaluation_manifest_build",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 20260720
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "02b5418f644963ef2a4634071eb3342788259610",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? data/manifests/genesis_v0_formal_eval_v1.json"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T23:44:51+00:00"
+  },
+  "receipt_id": "ecf334da11e4ac778117bf896864ef59119319478643a133239f71a1fd5119a0",
+  "schema_version": "tslm.receipt.v1"
+}
