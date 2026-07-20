@@ -17,7 +17,14 @@ from tslm.receipts import build_receipt, command_string, write_json_atomic
 
 def git(repository: Path, *arguments: str, timeout: int = 120) -> str:
     result = subprocess.run(
-        ["git", "-C", str(repository), *arguments],
+        [
+            "git",
+            "-c",
+            f"safe.directory={repository.resolve()}",
+            "-C",
+            str(repository),
+            *arguments,
+        ],
         check=False,
         capture_output=True,
         text=True,
