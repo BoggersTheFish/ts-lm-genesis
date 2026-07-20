@@ -8,7 +8,10 @@ import json
 from pathlib import Path
 from typing import Any, Mapping
 
-from scripts.evaluate_floor_pilot import apply_gate
+try:
+    from scripts.evaluate_floor_pilot import apply_gate
+except ModuleNotFoundError:
+    from evaluate_floor_pilot import apply_gate
 from tslm.config import ModelConfig, load_frozen_config, sha256_file
 from tslm.corpus_units import load_units
 from tslm.genesis_eval import auxiliary_metrics_all_units
