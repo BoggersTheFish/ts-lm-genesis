@@ -1,0 +1,94 @@
+{
+  "arms": [
+    {
+      "arm": "A_next_token_only",
+      "checkpoint": {
+        "bytes": 60713800,
+        "load_seconds": 0.2559039070038125,
+        "save_seconds": 0.49712740498944186
+      },
+      "config_path": "configs/genesis_v0_floor_pilot_baseline.json",
+      "config_sha256": "06ef368247157a061621f307a506b1c7831ad690898b36d3411be60b27eb12fe",
+      "full_step_includes": [
+        "final_corpus_unit_selection",
+        "host_tensor_conversion",
+        "forward",
+        "all_registered_losses",
+        "backward",
+        "gradient_clip",
+        "AdamW_update"
+      ],
+      "latency_seconds": {
+        "maximum": 0.21171600099478383,
+        "mean": 0.17473940899872104,
+        "median": 0.17093062549975002,
+        "minimum": 0.16624410600343253,
+        "population_std": 0.009737795473409175
+      },
+      "measured_steps": 40,
+      "measured_tokens": 20480,
+      "peak_host_rss_bytes": 598106112,
+      "tokens_per_second": 2930.077438935068,
+      "warmup_steps": 10
+    },
+    {
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "checkpoint": {
+        "bytes": 60730744,
+        "load_seconds": 0.2679793199931737,
+        "save_seconds": 0.4048535659967456
+      },
+      "config_path": "configs/genesis_v0_floor_pilot_ts_objective.json",
+      "config_sha256": "9b45e1468a6f885b671c5d82ece9799fd128c661d4e2666e6e319e128800860b",
+      "full_step_includes": [
+        "final_corpus_unit_selection",
+        "host_tensor_conversion",
+        "forward",
+        "all_registered_losses",
+        "backward",
+        "gradient_clip",
+        "AdamW_update"
+      ],
+      "latency_seconds": {
+        "maximum": 0.21242572501068935,
+        "mean": 0.17212453012689366,
+        "median": 0.16888061299687251,
+        "minimum": 0.16299134999280795,
+        "population_std": 0.008791695272141147
+      },
+      "measured_steps": 40,
+      "measured_tokens": 20480,
+      "peak_host_rss_bytes": 629964800,
+      "tokens_per_second": 2974.590545708641,
+      "warmup_steps": 10
+    }
+  ],
+  "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+  "estimate": {
+    "arms": [
+      {
+        "arm": "A_next_token_only",
+        "five_checkpoint_save_seconds": 2.4856370249472093,
+        "raw_training_seconds": 715.7326192587614,
+        "training_plus_checkpoint_seconds": 718.2182562837086
+      },
+      {
+        "arm": "B_verifier_grounded_semantic_orbit",
+        "five_checkpoint_save_seconds": 2.024267829983728,
+        "raw_training_seconds": 705.0220753997564,
+        "training_plus_checkpoint_seconds": 707.0463432297402
+      }
+    ],
+    "estimate_basis": "mean measured complete-step latency plus five measured checkpoint saves per arm and a conservative 15-minute paired validation/generation allowance",
+    "paired_pilot_wall_clock_estimate_minutes": 38.75440999189082,
+    "paired_pilot_wall_clock_estimate_seconds": 2325.264599513449,
+    "paired_training_plus_checkpoint_seconds": 1425.2645995134487,
+    "under_requested_thirty_minutes": false,
+    "under_two_hours": true,
+    "validation_and_generation_allowance_seconds": 900
+  },
+  "purpose": "pretraining_full_step_runtime_estimate_no_capability_claim",
+  "schema_version": "tslm.floor_pilot_benchmark.v1",
+  "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+  "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+}

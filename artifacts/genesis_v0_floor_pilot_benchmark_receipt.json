@@ -1,0 +1,95 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Runtime benchmark only; no pilot data is interpreted as capability."
+    ],
+    "command": "scripts/benchmark_floor_pilot.py",
+    "configs": [
+      {
+        "lock_sha256": "4507e727a57de10fb55fa0e6fb0b0257db4a50a5682aeba66b88cb0b1e2a99eb",
+        "path": "configs/genesis_v0_floor_pilot_baseline.json",
+        "sha256": "06ef368247157a061621f307a506b1c7831ad690898b36d3411be60b27eb12fe"
+      },
+      {
+        "lock_sha256": "4f813970946054d562f82a9a27e3dd637c09299340ffeefbb66289d17dfeafc3",
+        "path": "configs/genesis_v0_floor_pilot_ts_objective.json",
+        "sha256": "9b45e1468a6f885b671c5d82ece9799fd128c661d4e2666e6e319e128800860b"
+      }
+    ],
+    "inputs": [
+      {
+        "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+        "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+      }
+    ],
+    "metrics": {
+      "arms": [
+        {
+          "arm": "A_next_token_only",
+          "five_checkpoint_save_seconds": 2.4856370249472093,
+          "raw_training_seconds": 715.7326192587614,
+          "training_plus_checkpoint_seconds": 718.2182562837086
+        },
+        {
+          "arm": "B_verifier_grounded_semantic_orbit",
+          "five_checkpoint_save_seconds": 2.024267829983728,
+          "raw_training_seconds": 705.0220753997564,
+          "training_plus_checkpoint_seconds": 707.0463432297402
+        }
+      ],
+      "estimate_basis": "mean measured complete-step latency plus five measured checkpoint saves per arm and a conservative 15-minute paired validation/generation allowance",
+      "paired_pilot_wall_clock_estimate_minutes": 38.75440999189082,
+      "paired_pilot_wall_clock_estimate_seconds": 2325.264599513449,
+      "paired_training_plus_checkpoint_seconds": 1425.2645995134487,
+      "under_requested_thirty_minutes": false,
+      "under_two_hours": true,
+      "validation_and_generation_allowance_seconds": 900
+    },
+    "outputs": [
+      {
+        "bytes": 3441,
+        "path": "artifacts/genesis_v0_floor_pilot_benchmark.json",
+        "sha256": "83a0bbf3d9696f8c3f65e3a9fbff16ded05b0de29be03e3273047839a7e37011"
+      },
+      {
+        "bytes": 897,
+        "path": "docs/GENESIS_V0_FLOOR_PILOT_ESTIMATE.md",
+        "sha256": "9679b436e21fee97554ec419c4c8d9c6f9dc6b95bc22a20c20f0f4addff3977a"
+      }
+    ],
+    "receipt_type": "genesis_v0_floor_pilot_pretraining_benchmark",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 101
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "83ce2897e2473f4e2270b5e4f334022f5a014c5d",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/genesis_v0_floor_pilot_benchmark.json",
+        "?? docs/GENESIS_V0_FLOOR_PILOT_ESTIMATE.md"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T22:47:49+00:00"
+  },
+  "receipt_id": "b414113f6a037359375313c8df450825f9cc4474cbdd8102dea93abfaf488ff8",
+  "schema_version": "tslm.receipt.v1"
+}
