@@ -242,6 +242,129 @@ def validation_metrics(
     return result
 
 
+def auxiliary_metrics_all_units(
+    *, model: GenesisDecoder, arrays: Mapping[str, np.ndarray]
+) -> dict[str, Any]:
+    """Audit auxiliary heads on every supplied unit without resampling."""
+
+    if model.verifier_head is None or model.tension_head is None:
+        raise ValueError("All-unit auxiliary audit requires both frozen heads")
+    verifier_targets: list[int] = []
+    verifier_predictions: list[int] = []
+    verifier_correct_probabilities: list[float] = []
+    verifier_probabilities: list[list[float]] = []
+    tension_targets: list[float] = []
+    tension_probabilities: list[float] = []
+    model.eval()
+    with torch.no_grad():
+        for unit in range(len(arrays["input_ids"])):
+            inputs = torch.from_numpy(arrays["input_ids"][unit].astype(np.int64))
+            output = model(inputs)
+            positions = torch.from_numpy(
+                arrays["answer_positions"][unit].astype(np.int64)
+            )
+            verifier = arrays["verifier_targets"][unit]
+            verifier_mask = verifier != -100
+            if np.any(verifier_mask):
+                rows = torch.from_numpy(np.flatnonzero(verifier_mask).astype(np.int64))
+                selected = output.verifier_logits[rows, positions[rows]].softmax(dim=-1)
+                targets = torch.from_numpy(verifier[verifier_mask].astype(np.int64))
+                verifier_targets.extend(int(value) for value in targets)
+                verifier_predictions.extend(int(value) for value in selected.argmax(dim=-1))
+                verifier_probabilities.extend(
+                    [float(value) for value in row] for row in selected
+                )
+                verifier_correct_probabilities.extend(
+                    float(selected[index, target])
+                    for index, target in enumerate(targets)
+                )
+            tension = arrays["tension_targets"][unit]
+            tension_mask = np.isfinite(tension)
+            if np.any(tension_mask):
+                rows = torch.from_numpy(np.flatnonzero(tension_mask).astype(np.int64))
+                selected = output.tension_logits[rows, positions[rows]].sigmoid()
+                tension_targets.extend(float(value) for value in tension[tension_mask])
+                tension_probabilities.extend(float(value) for value in selected)
+    if not verifier_targets or not tension_targets:
+        raise ValueError("All-unit auxiliary audit has no eligible labels")
+    verifier_array = np.asarray(verifier_probabilities)
+    verifier_accuracy = sum(
+        target == prediction
+        for target, prediction in zip(
+            verifier_targets, verifier_predictions, strict=True
+        )
+    ) / len(verifier_targets)
+    recalls = {}
+    for target_class in range(3):
+        selected = [
+            index
+            for index, target in enumerate(verifier_targets)
+            if target == target_class
+        ]
+        recalls[str(target_class)] = (
+            sum(verifier_predictions[index] == target_class for index in selected)
+            / len(selected)
+            if selected
+            else None
+        )
+    tension_outcomes = [bool(value) for value in tension_targets]
+    return {
+        "schema_version": "tslm.auxiliary_all_unit_metrics.v1",
+        "units": int(len(arrays["input_ids"])),
+        "verifier_head": {
+            "eligible": len(verifier_targets),
+            "accuracy": verifier_accuracy,
+            "recall_by_class": recalls,
+            "target_counts": {
+                str(key): value
+                for key, value in sorted(Counter(verifier_targets).items())
+            },
+            "prediction_counts": {
+                str(key): value
+                for key, value in sorted(Counter(verifier_predictions).items())
+            },
+            "confusion_matrix_rows_target_columns_prediction": confusion_matrix(
+                verifier_targets, verifier_predictions, 3
+            ),
+            "correct_class_probability_std": float(
+                np.std(verifier_correct_probabilities)
+            ),
+            "probability_std_by_predicted_class": [
+                float(value) for value in verifier_array.std(axis=0)
+            ],
+        },
+        "tension_head": {
+            "eligible": len(tension_targets),
+            "target_counts": {
+                str(key): value
+                for key, value in sorted(Counter(tension_targets).items())
+            },
+            "probability_mean": float(np.mean(tension_probabilities)),
+            "probability_std": float(np.std(tension_probabilities)),
+            "brier_score": float(
+                np.mean(
+                    [
+                        (probability - target) ** 2
+                        for probability, target in zip(
+                            tension_probabilities, tension_targets, strict=True
+                        )
+                    ]
+                )
+            ),
+            "ece_10_equal_width": equal_width_ece(
+                tension_probabilities, tension_outcomes, bins=10
+            ),
+            "binary_accuracy_at_0_5": sum(
+                (probability >= 0.5) == outcome
+                for probability, outcome in zip(
+                    tension_probabilities, tension_outcomes, strict=True
+                )
+            )
+            / len(tension_outcomes),
+        },
+    }
+
+
 @dataclass(frozen=True)
 class GenesisCase:
     semantic_task_id: str
