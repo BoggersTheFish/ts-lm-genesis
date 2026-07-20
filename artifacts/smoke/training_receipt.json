@@ -1,0 +1,167 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Plumbing smoke only; no capability inference is permitted."
+    ],
+    "command": "scripts/train_smoke.py --baseline-config configs/smoke_baseline.json --ts-config configs/smoke_ts_objective.json --exodus-root /tmp/tslm-genesis-audit.oZxSiC/ts-exodus --checkpoint-dir checkpoints/smoke --output artifacts/smoke/training_results.json --receipt artifacts/smoke/training_receipt.json",
+    "configs": [
+      {
+        "lock_path": "configs/smoke_baseline.sha256",
+        "lock_sha256": "7f6ccaf8f0fcc734589930bdcf810caa1a9308eec8487a5adcf9e191005448d5",
+        "path": "configs/smoke_baseline.json",
+        "sha256": "1f56b0c934adfc0e885f534911876e718f3ed0101fa9549f9e5768ed418d4353"
+      },
+      {
+        "lock_path": "configs/smoke_ts_objective.sha256",
+        "lock_sha256": "d6389a428aea9e8a6bb4b74ac3ea98bfcc59995ace79dfe8ee72c0047f0f527a",
+        "path": "configs/smoke_ts_objective.json",
+        "sha256": "ff8a9064a3e3491b536a8cb2ff343f0c808690e65a722db36e94e04ae46ab2cb"
+      }
+    ],
+    "inputs": [
+      {
+        "answer_positions": [
+          56,
+          56,
+          56,
+          58,
+          56,
+          56,
+          56,
+          56,
+          58,
+          56
+        ],
+        "decomposition_pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "input_ids_sha256": "655604d86c21fb4241a9493e1cb99a93c0f32848694425e469098d6413e29847",
+        "labels_sha256": "6010b299cc5b1cb2bf5262c1aeae6e7c077e2a5e4bf5832b85b90bd159456c6f",
+        "orbit_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "roles": [
+          "canonical_correct",
+          "lexical_correct",
+          "structural_wrong",
+          "schema_invalid",
+          "cheap_decomposition_correct",
+          "canonical_correct",
+          "lexical_correct",
+          "structural_wrong",
+          "schema_invalid",
+          "cheap_decomposition_correct"
+        ],
+        "semantic_task_ids": [
+          "orbit-boolean_dag-v1-6a20a1587e3eef325d123c8f",
+          "orbit-boolean_dag-v1-6a20a1587e3eef325d123c8f",
+          "orbit-boolean_dag-v1-6a20a1587e3eef325d123c8f",
+          "orbit-boolean_dag-v1-6a20a1587e3eef325d123c8f",
+          "orbit-boolean_dag-v1-6a20a1587e3eef325d123c8f",
+          "orbit-boolean_dag-v1-d5121d4fcb0ac3f832a3e106",
+          "orbit-boolean_dag-v1-d5121d4fcb0ac3f832a3e106",
+          "orbit-boolean_dag-v1-d5121d4fcb0ac3f832a3e106",
+          "orbit-boolean_dag-v1-d5121d4fcb0ac3f832a3e106",
+          "orbit-boolean_dag-v1-d5121d4fcb0ac3f832a3e106"
+        ]
+      },
+      {
+        "clean": true,
+        "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+        "path": "/tmp/tslm-genesis-audit.oZxSiC/ts-exodus",
+        "repository": "BoggersTheFish/ts-exodus",
+        "tag": "exodus-phase3-orbit-observer-v1",
+        "task_path": "runs/phase3-orbit-campaign-v1/tasks.jsonl",
+        "task_sha256": "c4da89c5e0c79d7ebad3e398f3cea1257d409a89a3c4d73dadf55497d29f7c89"
+      }
+    ],
+    "metrics": {
+      "arms": [
+        {
+          "arm": "baseline",
+          "next_token_loss_ratio": 0.135109445363312,
+          "resume_exact": true
+        },
+        {
+          "arm": "ts_objective",
+          "next_token_loss_ratio": 0.13962444064081342,
+          "resume_exact": true
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "bytes": 104295,
+        "path": "artifacts/smoke/training_results.json",
+        "sha256": "05ed9ee16f2ab3b635ab1f84727296867c6437685a222f1fdfedef0ae1d6e3b7"
+      },
+      {
+        "bytes": 4225102,
+        "path": "checkpoints/smoke/baseline_final.pt",
+        "sha256": "c9e38b26519541402c5ded9f8bcf4cfa16987c622b74e3c694ba41d132260073"
+      },
+      {
+        "bytes": 4225798,
+        "path": "checkpoints/smoke/baseline_resume_step20.pt",
+        "sha256": "2871b090c0eff879523cb4952b7ec5bd8ac9e52b5ba936a6e80f214c40545f66"
+      },
+      {
+        "bytes": 4233306,
+        "path": "checkpoints/smoke/ts_objective_final.pt",
+        "sha256": "6df1601c3b686b7604fee7080a262e9d2e3f58f9c32efda00621b4b8bea01c17"
+      },
+      {
+        "bytes": 4234130,
+        "path": "checkpoints/smoke/ts_objective_resume_step20.pt",
+        "sha256": "331ad1f3bdfe4db975a310201f39984f51bbb78a3c1bab2d44a16b96eca6b2bf"
+      }
+    ],
+    "receipt_type": "paired_training_smoke",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 424242
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "main",
+      "commit": "cd6e9d092fcd472b12436e6eb39c8e87d3dac68b",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/smoke/training_results.json"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T21:25:45+00:00"
+  },
+  "receipt_id": "02a79c3f52c318ade39f4e571aa1a0a2cbb404ffec3ad4a1a543cc09caa5bf23",
+  "schema_version": "tslm.receipt.v1"
+}
