@@ -1,0 +1,80 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Runtime estimate only; no formal optimizer step was run."
+    ],
+    "command": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_formal.py",
+    "configs": [
+      {
+        "lock_sha256": "4507e727a57de10fb55fa0e6fb0b0257db4a50a5682aeba66b88cb0b1e2a99eb",
+        "path": "configs/genesis_v0_floor_pilot_baseline.json",
+        "sha256": "06ef368247157a061621f307a506b1c7831ad690898b36d3411be60b27eb12fe"
+      },
+      {
+        "lock_sha256": "4f813970946054d562f82a9a27e3dd637c09299340ffeefbb66289d17dfeafc3",
+        "path": "configs/genesis_v0_floor_pilot_ts_objective.json",
+        "sha256": "9b45e1468a6f885b671c5d82ece9799fd128c661d4e2666e6e319e128800860b"
+      }
+    ],
+    "inputs": [
+      {
+        "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+        "formal_eval_manifest_sha256": "52429e83c4aa101836fc616d1737f1d638ba0efb0e552bee1b9db8e27c96dcb0",
+        "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+      }
+    ],
+    "metrics": {
+      "checkpoint_bytes_measured": 60730744,
+      "checkpoint_storage_bytes": 2550691248,
+      "checkpoints_retained_per_run": 7,
+      "six_run_conservative_hours": 17.464604700628975,
+      "six_run_conservative_seconds": 62872.576922264314
+    },
+    "outputs": [
+      {
+        "bytes": 5007,
+        "path": "artifacts/formal_preflight/backend_benchmark.json",
+        "sha256": "9e0af2de06f47b72e43d96bf8f49b0f6552bc01063522e8d74c237a0e1fc5988"
+      },
+      {
+        "bytes": 1254,
+        "path": "docs/GENESIS_V0_FORMAL_RUNTIME_ESTIMATE.md",
+        "sha256": "01e275694d39cd82fefb60f273827d3137c32ef2676dbf2788432a1581a4725f"
+      }
+    ],
+    "receipt_type": "genesis_v0_formal_pretraining_benchmark",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 101
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "3b7b8dd94a3b24f78c35df6b9c42aa0a9ab4730f",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/formal_preflight/backend_benchmark.json",
+        "?? docs/GENESIS_V0_FORMAL_RUNTIME_ESTIMATE.md"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T23:47:17+00:00"
+  },
+  "receipt_id": "e3417cc1fe79bc058635853d5e2eca059e9d6fdfa6b73d51f7e50046b95be3b0",
+  "schema_version": "tslm.receipt.v1"
+}

@@ -1,0 +1,127 @@
+{
+  "aggregate": {
+    "checkpoint_bytes_measured": 60730744,
+    "checkpoint_storage_bytes": 2550691248,
+    "checkpoints_retained_per_run": 7,
+    "six_run_conservative_hours": 17.464604700628975,
+    "six_run_conservative_seconds": 62872.576922264314
+  },
+  "arms": [
+    {
+      "arm": "A_next_token_only",
+      "checkpoint": {
+        "bytes": 60713800,
+        "load_seconds": 0.3407634929899359,
+        "save_seconds": 0.44863630599866156
+      },
+      "config_path": "configs/genesis_v0_floor_pilot_baseline.json",
+      "config_sha256": "06ef368247157a061621f307a506b1c7831ad690898b36d3411be60b27eb12fe",
+      "formal_estimate": {
+        "all_unit_validation_seconds_per_checkpoint": 15.950334466993809,
+        "checkpoint_save_count": 49,
+        "checkpoint_seconds": 21.983178993934416,
+        "conservative_total_seconds": 10518.141437754784,
+        "contingency_fraction": 0.1,
+        "evaluation_case_count_per_checkpoint": 1600,
+        "exceeds_two_hours": true,
+        "generation_seconds_per_checkpoint": 115.13122557627503,
+        "monitor_count": 49,
+        "monitoring_seconds": 57.11249247902015,
+        "optimizer_steps": 49152,
+        "raw_training_seconds": 8696.36172986269,
+        "tokens": 25165824,
+        "training_with_monitoring_and_checkpoint_seconds": 8775.457401335645,
+        "trajectory_checkpoint_count": 6,
+        "trajectory_evaluation_seconds": 786.489360259613
+      },
+      "full_step_includes": [
+        "final_corpus_unit_selection",
+        "host_tensor_conversion",
+        "forward",
+        "all_registered_losses",
+        "backward",
+        "gradient_clip",
+        "AdamW_update"
+      ],
+      "latency_seconds": {
+        "maximum": 0.27981623300001957,
+        "mean": 0.1769279323295632,
+        "median": 0.1743914999970002,
+        "minimum": 0.1640933379967464,
+        "population_std": 0.012741426848324876
+      },
+      "measured_steps": 100,
+      "measured_tokens": 51200,
+      "peak_host_rss_bytes": 675229696,
+      "tokens_per_second": 2893.833626260318,
+      "validation_benchmark": {
+        "all_692_unit_formal_seconds": 15.950334466993809,
+        "forty_unit_monitor_seconds": 1.1655610710004112
+      },
+      "warmup_steps": 20
+    },
+    {
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "checkpoint": {
+        "bytes": 60730744,
+        "load_seconds": 0.26451642099709716,
+        "save_seconds": 0.37606622801104095
+      },
+      "config_path": "configs/genesis_v0_floor_pilot_ts_objective.json",
+      "config_sha256": "9b45e1468a6f885b671c5d82ece9799fd128c661d4e2666e6e319e128800860b",
+      "formal_estimate": {
+        "all_unit_validation_seconds_per_checkpoint": 31.181689801989705,
+        "checkpoint_save_count": 49,
+        "checkpoint_seconds": 18.427245172541006,
+        "conservative_total_seconds": 10439.384202999985,
+        "contingency_fraction": 0.1,
+        "evaluation_case_count_per_checkpoint": 1600,
+        "exceeds_two_hours": true,
+        "generation_seconds_per_checkpoint": 115.02083235990723,
+        "monitor_count": 49,
+        "monitoring_seconds": 58.63102354943112,
+        "optimizer_steps": 49152,
+        "raw_training_seconds": 8536.075873761178,
+        "tokens": 25165824,
+        "training_with_monitoring_and_checkpoint_seconds": 8613.13414248315,
+        "trajectory_checkpoint_count": 6,
+        "trajectory_evaluation_seconds": 877.2151329713815
+      },
+      "full_step_includes": [
+        "final_corpus_unit_selection",
+        "host_tensor_conversion",
+        "forward",
+        "all_registered_losses",
+        "backward",
+        "gradient_clip",
+        "AdamW_update"
+      ],
+      "latency_seconds": {
+        "maximum": 0.2065575099986745,
+        "mean": 0.17366690823895625,
+        "median": 0.1717896095069591,
+        "minimum": 0.1642139539908385,
+        "population_std": 0.007568232386072023
+      },
+      "measured_steps": 100,
+      "measured_tokens": 51200,
+      "peak_host_rss_bytes": 708927488,
+      "tokens_per_second": 2948.1724825521496,
+      "validation_benchmark": {
+        "all_692_unit_formal_seconds": 31.181689801989705,
+        "forty_unit_monitor_seconds": 1.1965515010087984
+      },
+      "warmup_steps": 20
+    }
+  ],
+  "authorization_note": "All runs exceed two hours; benchmark and estimate completed before any formal training step.",
+  "claim_boundary": "Performance planning only; no model capability claim.",
+  "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+  "formal_eval_manifest_sha256": "52429e83c4aa101836fc616d1737f1d638ba0efb0e552bee1b9db8e27c96dcb0",
+  "formal_optimizer_steps": 49152,
+  "purpose": "mandatory_pretraining_full_step_runtime_and_storage_estimate",
+  "schema_version": "tslm.genesis_v0_formal_backend_benchmark.v1",
+  "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+  "tokens_per_run": 25165824,
+  "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+}
