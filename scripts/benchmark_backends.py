@@ -436,6 +436,22 @@ def validate_results(results: Mapping[str, Any], config: Mapping[str, Any]) -> l
     return errors
 
 
+def materialize_receipts(results: Mapping[str, Any], directory: Path) -> list[Path]:
+    """Write embedded case receipts as individually addressable evidence."""
+
+    cases = list(results.get("cases", []))
+    receipts = list(results.get("receipts", []))
+    if len(cases) != len(receipts):
+        raise ValueError("Cannot pair cases and receipts")
+    written: list[Path] = []
+    for case, receipt in zip(cases, receipts, strict=True):
+        name = str(case["case_id"]).replace(":", "_") + ".json"
+        path = directory / name
+        write_json_atomic(path, receipt)
+        written.append(path)
+    return written
+
+
 def parent_run(arguments: argparse.Namespace) -> int:
     config = load_frozen_config(arguments.config)
     root = Path(__file__).resolve().parents[1]
@@ -555,6 +571,7 @@ def parent_run(arguments: argparse.Namespace) -> int:
     errors = validate_results(results, config)
     results["validation"] = {"passed": not errors, "errors": errors}
     write_json_atomic(output, results)
+    materialize_receipts(results, output.parent / "receipts")
     return 0 if not errors else 2
 
 
@@ -562,7 +579,21 @@ def verify_existing(arguments: argparse.Namespace) -> int:
     config = load_frozen_config(arguments.config)
     results = json.loads(arguments.output.read_text(encoding="utf-8"))
     errors = validate_results(results, config)
-    print(json.dumps({"passed": not errors, "errors": errors}, indent=2))
+    written = (
+        materialize_receipts(results, arguments.output.parent / "receipts")
+        if arguments.export_receipts
+        else []
+    )
+    print(
+        json.dumps(
+            {
+                "passed": not errors,
+                "errors": errors,
+                "receipts_written": [str(path) for path in written],
+            },
+            indent=2,
+        )
+    )
     return 0 if not errors else 2
 
 
@@ -577,6 +608,7 @@ def parser() -> argparse.ArgumentParser:
         default=Path("artifacts/backend_benchmark/results.json"),
     )
     result.add_argument("--verify-only", action="store_true")
+    result.add_argument("--export-receipts", action="store_true")
     result.add_argument("--case-timeout-seconds", type=int, default=1200)
     result.add_argument("--child", action="store_true", help=argparse.SUPPRESS)
     result.add_argument("--backend", help=argparse.SUPPRESS)

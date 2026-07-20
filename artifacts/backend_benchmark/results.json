@@ -1,0 +1,3503 @@
+{
+  "cases": [
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_1m:s128",
+      "checkpoint": {
+        "bytes": 14620385,
+        "load_seconds": 0.0074079069891013205,
+        "save_seconds": 0.010757174997706898,
+        "sha256": "3af045ff5beb3a831134e603860a901b5345fea7d24340f9e1c7d40aee3c2651",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.034525690993177705,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 396197888,
+          "rss_bytes": 363225088
+        },
+        "before": {
+          "high_water_bytes": 302612480,
+          "rss_bytes": 301285376
+        },
+        "peak_host_rss_bytes": 396197888,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.33253002166748,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.33253002166748,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 1214720,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 384,
+        "d_model": 128,
+        "expected_parameters": 1214720,
+        "n_heads": 4,
+        "n_layers": 4,
+        "name": "approx_1m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.02415921600186266,
+          0.023387009001453407,
+          0.019496410008287057,
+          0.019353406998561695,
+          0.01953977999801282
+        ],
+        "latency_mean_seconds": 0.02118716440163553,
+        "latency_median_seconds": 0.01953977999801282,
+        "latency_p10_seconds": 0.01941060820245184,
+        "latency_p90_seconds": 0.023850333201698957,
+        "losses": [
+          7.904301643371582,
+          7.729075908660889,
+          7.5777082443237305,
+          7.44590950012207,
+          7.324098110198975
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 13101.478114187315
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.034525690993177705,
+          0.024827266999636777
+        ],
+        "losses": [
+          8.329172134399414,
+          8.090585708618164
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_1m:s256",
+      "checkpoint": {
+        "bytes": 14620385,
+        "load_seconds": 0.007651313004316762,
+        "save_seconds": 0.011218383995583281,
+        "sha256": "4fda6ff62fcb03bb7a56a2a2b57fc0956808f1a3877a79d54185f484e623e590",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.036177057001623325,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 396869632,
+          "rss_bytes": 371691520
+        },
+        "before": {
+          "high_water_bytes": 302518272,
+          "rss_bytes": 301383680
+        },
+        "peak_host_rss_bytes": 396869632,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.35419750213623,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.35419750213623,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 1214720,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 384,
+        "d_model": 128,
+        "expected_parameters": 1214720,
+        "n_heads": 4,
+        "n_layers": 4,
+        "name": "approx_1m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.028923013000166975,
+          0.032900031001190655,
+          0.032764193005277775,
+          0.032032089002314024,
+          0.03067542599455919
+        ],
+        "latency_mean_seconds": 0.03145895040070172,
+        "latency_median_seconds": 0.032032089002314024,
+        "latency_p10_seconds": 0.02962397819792386,
+        "latency_p90_seconds": 0.0328456958028255,
+        "losses": [
+          7.996428489685059,
+          7.851927757263184,
+          7.721019268035889,
+          7.606626033782959,
+          7.502824783325195
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 15983.971571851362
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.036177057001623325,
+          0.031260142000974156
+        ],
+        "losses": [
+          8.336800575256348,
+          8.147290229797363
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_5m:s128",
+      "checkpoint": {
+        "bytes": 60698337,
+        "load_seconds": 0.025526650992105715,
+        "save_seconds": 0.03220679498917889,
+        "sha256": "772b746de2fa3e42719cb3139224c73ca1f22afd24d26d94c5db6c65f9c134e4",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.06450428700190969,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 608296960,
+          "rss_bytes": 527589376
+        },
+        "before": {
+          "high_water_bytes": 320159744,
+          "rss_bytes": 316784640
+        },
+        "peak_host_rss_bytes": 608296960,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.382185935974121,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.382185935974121,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 5052928,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 768,
+        "d_model": 256,
+        "expected_parameters": 5052928,
+        "n_heads": 8,
+        "n_layers": 6,
+        "name": "approx_5m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.04974373600271065,
+          0.04778350600099657,
+          0.05101877100241836,
+          0.06556277100753505,
+          0.05281367000134196
+        ],
+        "latency_mean_seconds": 0.05338449080300052,
+        "latency_median_seconds": 0.05101877100241836,
+        "latency_p10_seconds": 0.0485675980016822,
+        "latency_p90_seconds": 0.06046313060505781,
+        "losses": [
+          7.59548282623291,
+          7.289680004119873,
+          7.058767318725586,
+          6.764728546142578,
+          6.456589698791504
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 5017.761011684606
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.06450428700190969,
+          0.048656476006726734
+        ],
+        "losses": [
+          8.353340148925781,
+          7.887807369232178
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_5m:s256",
+      "checkpoint": {
+        "bytes": 60698337,
+        "load_seconds": 0.018554544003563933,
+        "save_seconds": 0.030471272009890527,
+        "sha256": "796fee05bd714d118763cda6e9745820789ffaba92bd7a14ce43774247df018a",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.09689303398772608,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 620023808,
+          "rss_bytes": 520339456
+        },
+        "before": {
+          "high_water_bytes": 319983616,
+          "rss_bytes": 316768256
+        },
+        "peak_host_rss_bytes": 620023808,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.374191284179688,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.374191284179688,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 5052928,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 768,
+        "d_model": 256,
+        "expected_parameters": 5052928,
+        "n_heads": 8,
+        "n_layers": 6,
+        "name": "approx_5m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.0864910050004255,
+          0.08257649998995475,
+          0.09158038900932297,
+          0.09873371200228576,
+          0.08579504999215715
+        ],
+        "latency_mean_seconds": 0.08903533119882923,
+        "latency_median_seconds": 0.0864910050004255,
+        "latency_p10_seconds": 0.08386391999083571,
+        "latency_p90_seconds": 0.09587238280510064,
+        "losses": [
+          7.677234172821045,
+          7.4196906089782715,
+          7.164595603942871,
+          7.058367729187012,
+          6.740007400512695
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 5919.690723879104
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.09689303398772608,
+          0.08303901000181213
+        ],
+        "losses": [
+          8.351276397705078,
+          8.010013580322266
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_10m:s128",
+      "checkpoint": {
+        "bytes": 115228641,
+        "load_seconds": 0.039565073006087914,
+        "save_seconds": 0.05537107400596142,
+        "sha256": "ae315136ca83e86e5f3689c198a66045e25b63f6621b3e7eef3cc4ffb38d22f6",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.11212722999334801,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 835076096,
+          "rss_bytes": 693538816
+        },
+        "before": {
+          "high_water_bytes": 339738624,
+          "rss_bytes": 335294464
+        },
+        "peak_host_rss_bytes": 835076096,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.35179328918457,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.35179328918457,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 9595520,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 960,
+        "d_model": 320,
+        "expected_parameters": 9595520,
+        "n_heads": 8,
+        "n_layers": 8,
+        "name": "approx_10m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.10231898100755643,
+          0.11617073300294578,
+          0.08829425799194723,
+          0.08717699701082893,
+          0.08727791899582371
+        ],
+        "latency_mean_seconds": 0.09624777760182042,
+        "latency_median_seconds": 0.08829425799194723,
+        "latency_p10_seconds": 0.08721736580482684,
+        "latency_p90_seconds": 0.11063003220479004,
+        "losses": [
+          7.469732761383057,
+          7.179152488708496,
+          6.9368391036987305,
+          6.632511615753174,
+          6.273083209991455
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 2899.3957910983086
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.11212722999334801,
+          0.0894282990047941
+        ],
+        "losses": [
+          8.359200477600098,
+          7.871459484100342
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_10m:s256",
+      "checkpoint": {
+        "bytes": 115228641,
+        "load_seconds": 0.03964390399050899,
+        "save_seconds": 0.05540223800926469,
+        "sha256": "4a35ec0280843fcd1384a7692d8da6a2ab9f53d899ab6e70066fd3d1059cef96",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.1847730150038842,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 847802368,
+          "rss_bytes": 706400256
+        },
+        "before": {
+          "high_water_bytes": 339795968,
+          "rss_bytes": 335290368
+        },
+        "peak_host_rss_bytes": 847802368,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.377964973449707,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.377964973449707,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 9595520,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 960,
+        "d_model": 320,
+        "expected_parameters": 9595520,
+        "n_heads": 8,
+        "n_layers": 8,
+        "name": "approx_10m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.14980179999838583,
+          0.15371829699142836,
+          0.16254314300022088,
+          0.14968452000175603,
+          0.15148911099822726
+        ],
+        "latency_mean_seconds": 0.15344737419800367,
+        "latency_median_seconds": 0.15148911099822726,
+        "latency_p10_seconds": 0.14973143200040795,
+        "latency_p90_seconds": 0.15901320459670387,
+        "losses": [
+          7.676803112030029,
+          7.427086353302002,
+          7.047364234924316,
+          6.768579483032227,
+          6.574697971343994
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 3379.7808741909607
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.1847730150038842,
+          0.15344246099994052
+        ],
+        "losses": [
+          8.40908145904541,
+          8.012624740600586
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_20m:s128",
+      "checkpoint": {
+        "bytes": 240452929,
+        "load_seconds": 0.07800068700453267,
+        "save_seconds": 0.11001281399512663,
+        "sha256": "2ed63a07546cebed53f50246cc3a991a9a143bdf9c31ff98b514862bb81127d1",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.20808345099794678,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 1364979712,
+          "rss_bytes": 1038381056
+        },
+        "before": {
+          "high_water_bytes": 383483904,
+          "rss_bytes": 376950784
+        },
+        "peak_host_rss_bytes": 1364979712,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.366231918334961,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.366231918334961,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 20030080,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 1344,
+        "d_model": 448,
+        "expected_parameters": 20030080,
+        "n_heads": 8,
+        "n_layers": 9,
+        "name": "approx_20m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.16847671300638467,
+          0.18030173500301316,
+          0.17091430799337104,
+          0.16736378701170906,
+          0.16623171999526676
+        ],
+        "latency_mean_seconds": 0.17065765260194893,
+        "latency_median_seconds": 0.16847671300638467,
+        "latency_p10_seconds": 0.1666845468018437,
+        "latency_p90_seconds": 0.17654676419915633,
+        "losses": [
+          7.208782196044922,
+          6.906364440917969,
+          6.426932334899902,
+          6.1817169189453125,
+          5.584254264831543
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 1519.4978310759095
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.20808345099794678,
+          0.16741309099597856
+        ],
+        "losses": [
+          8.43647289276123,
+          7.693533897399902
+        ]
+      }
+    },
+    {
+      "backend": {
+        "kind": "eager",
+        "name": "pytorch_cpu_eager"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_eager:approx_20m:s256",
+      "checkpoint": {
+        "bytes": 240452929,
+        "load_seconds": 0.08212759300658945,
+        "save_seconds": 0.11131623698747717,
+        "sha256": "42ca8bf70126ea2e7e070cda2eab73ac590809fd7114339b980deec549bb346e",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 0.30575755999598186,
+      "compile_setup_seconds": 0.0,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 1388048384,
+          "rss_bytes": 1079631872
+        },
+        "before": {
+          "high_water_bytes": 383844352,
+          "rss_bytes": 377176064
+        },
+        "peak_host_rss_bytes": 1388048384,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.372804641723633,
+        "gradient_cosine_similarity": 1.0,
+        "gradient_max_absolute_error": 0.0,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 0.0,
+        "passed": true,
+        "reference_loss": 8.372804641723633,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 20030080,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 1344,
+        "d_model": 448,
+        "expected_parameters": 20030080,
+        "n_heads": 8,
+        "n_layers": 9,
+        "name": "approx_20m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.2867768959986279,
+          0.2730850389925763,
+          0.27208550900104456,
+          0.2767944549996173,
+          0.2892911199887749
+        ],
+        "latency_mean_seconds": 0.2796066037961282,
+        "latency_median_seconds": 0.2767944549996173,
+        "latency_p10_seconds": 0.27248532099765727,
+        "latency_p90_seconds": 0.2882854303927161,
+        "losses": [
+          7.43063497543335,
+          7.006064414978027,
+          7.016833782196045,
+          6.895517826080322,
+          6.445274829864502
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 1849.748037765814
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          0.30575755999598186,
+          0.26722808899648953
+        ],
+        "losses": [
+          8.415802001953125,
+          7.865838050842285
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_1m:s128",
+      "checkpoint": {
+        "bytes": 14620385,
+        "load_seconds": 0.007610799002577551,
+        "save_seconds": 0.010695928009226918,
+        "sha256": "eed35dc8731edbbf1f992f3e88af1cdbd50791e245ee3d6cfaa1f465a9f1b9e1",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 14.70423117800965,
+      "compile_setup_seconds": 0.6720972079929197,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 508428288,
+          "rss_bytes": 481275904
+        },
+        "before": {
+          "high_water_bytes": 302755840,
+          "rss_bytes": 301404160
+        },
+        "peak_host_rss_bytes": 508428288,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.33253002166748,
+        "gradient_cosine_similarity": 0.9999999999998559,
+        "gradient_max_absolute_error": 3.259629011154175e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 5.7443976402282715e-06,
+        "passed": true,
+        "reference_loss": 8.33253002166748,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 1214720,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 384,
+        "d_model": 128,
+        "expected_parameters": 1214720,
+        "n_heads": 4,
+        "n_layers": 4,
+        "name": "approx_1m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.018283197990967892,
+          0.018244783001136966,
+          0.01723391500127036,
+          0.01770031900377944,
+          0.017407395993359387
+        ],
+        "latency_mean_seconds": 0.01777392219810281,
+        "latency_median_seconds": 0.01770031900377944,
+        "latency_p10_seconds": 0.017303307398105972,
+        "latency_p90_seconds": 0.01826783199503552,
+        "losses": [
+          7.904301643371582,
+          7.729075908660889,
+          7.5777082443237305,
+          7.44590950012207,
+          7.324098587036133
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 14463.016171931018
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          14.70423117800965,
+          0.02427023500786163
+        ],
+        "losses": [
+          8.329172134399414,
+          8.09058666229248
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_1m:s256",
+      "checkpoint": {
+        "bytes": 14620385,
+        "load_seconds": 0.007072609005263075,
+        "save_seconds": 0.010815931993420236,
+        "sha256": "b66686b7c9633bbc093838e053af1484cae15e0fb35c9d2e26e8000fe1da0a36",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 11.220295330000226,
+      "compile_setup_seconds": 0.6875424620084232,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 510095360,
+          "rss_bytes": 494342144
+        },
+        "before": {
+          "high_water_bytes": 302616576,
+          "rss_bytes": 301346816
+        },
+        "peak_host_rss_bytes": 510095360,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.35419750213623,
+        "gradient_cosine_similarity": 0.9999999999998549,
+        "gradient_max_absolute_error": 1.862645149230957e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 1.8802471458911896e-05,
+        "passed": true,
+        "reference_loss": 8.35419750213623,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 1214720,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 384,
+        "d_model": 128,
+        "expected_parameters": 1214720,
+        "n_heads": 4,
+        "n_layers": 4,
+        "name": "approx_1m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.03106780699454248,
+          0.03335636400151998,
+          0.03258089401060715,
+          0.03282022000348661,
+          0.03138304699677974
+        ],
+        "latency_mean_seconds": 0.03224166640138719,
+        "latency_median_seconds": 0.03258089401060715,
+        "latency_p10_seconds": 0.031193902995437384,
+        "latency_p90_seconds": 0.03314190640230663,
+        "losses": [
+          7.996428489685059,
+          7.851928234100342,
+          7.721019268035889,
+          7.606626033782959,
+          7.502824783325195
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 15714.731456825937
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          11.220295330000226,
+          0.03349714899377432
+        ],
+        "losses": [
+          8.336800575256348,
+          8.147290229797363
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_5m:s128",
+      "checkpoint": {
+        "bytes": 60698337,
+        "load_seconds": 0.023679256002651528,
+        "save_seconds": 0.030888193999999203,
+        "sha256": "37913bc0c10cde5d0b11e60480d9ba57d91aa1c4eb2a8ae7f8a1099f03e92b68",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 12.974462999991374,
+      "compile_setup_seconds": 0.6751646750053624,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 724742144,
+          "rss_bytes": 640626688
+        },
+        "before": {
+          "high_water_bytes": 320446464,
+          "rss_bytes": 316932096
+        },
+        "peak_host_rss_bytes": 724742144,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.382185935974121,
+        "gradient_cosine_similarity": 0.9999999999997536,
+        "gradient_max_absolute_error": 5.029141902923584e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 3.967713564634323e-05,
+        "passed": true,
+        "reference_loss": 8.382185935974121,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 5052928,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 768,
+        "d_model": 256,
+        "expected_parameters": 5052928,
+        "n_heads": 8,
+        "n_layers": 6,
+        "name": "approx_5m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.04926307599816937,
+          0.048483557999134064,
+          0.058928333994117565,
+          0.06524977101071272,
+          0.048733664996689186
+        ],
+        "latency_mean_seconds": 0.05413168079976458,
+        "latency_median_seconds": 0.04926307599816937,
+        "latency_p10_seconds": 0.048583600798156115,
+        "latency_p90_seconds": 0.06272119620407465,
+        "losses": [
+          7.595482349395752,
+          7.289680004119873,
+          7.058767795562744,
+          6.76472806930542,
+          6.456589698791504
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 5196.589835549714
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          12.974462999991374,
+          0.047744670999236405
+        ],
+        "losses": [
+          8.353340148925781,
+          7.8878068923950195
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_5m:s256",
+      "checkpoint": {
+        "bytes": 60698337,
+        "load_seconds": 0.015297596997697838,
+        "save_seconds": 0.030677987000672147,
+        "sha256": "3b95350fde9ef868ec698482f9ac66201df7ed51c8d98e755bc3f4007bd6cd44",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 13.167274502004148,
+      "compile_setup_seconds": 0.6947521819965914,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 736935936,
+          "rss_bytes": 679538688
+        },
+        "before": {
+          "high_water_bytes": 320139264,
+          "rss_bytes": 316817408
+        },
+        "peak_host_rss_bytes": 736935936,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.374192237854004,
+        "gradient_cosine_similarity": 0.9999999999997427,
+        "gradient_max_absolute_error": 2.8870999813079834e-08,
+        "loss_absolute_error": 9.5367431640625e-07,
+        "parameter_max_absolute_error": 4.258565604686737e-05,
+        "passed": true,
+        "reference_loss": 8.374191284179688,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 5052928,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 768,
+        "d_model": 256,
+        "expected_parameters": 5052928,
+        "n_heads": 8,
+        "n_layers": 6,
+        "name": "approx_5m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.11093999000149779,
+          0.0869887139997445,
+          0.08895885499077849,
+          0.08969758200692013,
+          0.09220783899945673
+        ],
+        "latency_mean_seconds": 0.09375859599967953,
+        "latency_median_seconds": 0.08969758200692013,
+        "latency_p10_seconds": 0.0877767703961581,
+        "latency_p90_seconds": 0.10344712960068136,
+        "losses": [
+          7.677234649658203,
+          7.4196906089782715,
+          7.164597511291504,
+          7.058367729187012,
+          6.740008354187012
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 5708.069142382226
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          13.167274502004148,
+          0.08324317299411632
+        ],
+        "losses": [
+          8.351276397705078,
+          8.01001262664795
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_10m:s128",
+      "checkpoint": {
+        "bytes": 115228641,
+        "load_seconds": 0.0399763480090769,
+        "save_seconds": 0.056367402998148464,
+        "sha256": "9bdff25de92fa70749fa665a01604277c69088635a4fe2d7070659e93ff0b2c6",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 14.837468912010081,
+      "compile_setup_seconds": 0.6943423229968175,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 963469312,
+          "rss_bytes": 837275648
+        },
+        "before": {
+          "high_water_bytes": 340037632,
+          "rss_bytes": 335413248
+        },
+        "peak_host_rss_bytes": 963469312,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.35179328918457,
+        "gradient_cosine_similarity": 0.9999999999997736,
+        "gradient_max_absolute_error": 5.21540641784668e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 4.710257053375244e-05,
+        "passed": true,
+        "reference_loss": 8.35179328918457,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 9595520,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 960,
+        "d_model": 320,
+        "expected_parameters": 9595520,
+        "n_heads": 8,
+        "n_layers": 8,
+        "name": "approx_10m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.09127189101127442,
+          0.10700859600910917,
+          0.09075373799714725,
+          0.08973387800506316,
+          0.09016216499730945
+        ],
+        "latency_mean_seconds": 0.09378605360398069,
+        "latency_median_seconds": 0.09075373799714725,
+        "latency_p10_seconds": 0.08990519280196167,
+        "latency_p90_seconds": 0.10071391400997527,
+        "losses": [
+          7.469732761383057,
+          7.179152965545654,
+          6.936838626861572,
+          6.632511615753174,
+          6.273087501525879
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 2820.8204493796948
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          14.837468912010081,
+          0.08627474900276866
+        ],
+        "losses": [
+          8.359200477600098,
+          7.871459484100342
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_10m:s256",
+      "checkpoint": {
+        "bytes": 115228641,
+        "load_seconds": 0.03170061900164001,
+        "save_seconds": 0.06259953998960555,
+        "sha256": "d4c70bd7fe89f996dff9ff93ea16371d9ec4e10361867ced3274e8641a9fa9e9",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 15.01155310300237,
+      "compile_setup_seconds": 0.6777657249913318,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 975933440,
+          "rss_bytes": 858333184
+        },
+        "before": {
+          "high_water_bytes": 339873792,
+          "rss_bytes": 335269888
+        },
+        "peak_host_rss_bytes": 975933440,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.377964973449707,
+        "gradient_cosine_similarity": 0.9999999999997502,
+        "gradient_max_absolute_error": 4.190951585769653e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 7.865577936172485e-05,
+        "passed": true,
+        "reference_loss": 8.377964973449707,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 9595520,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 960,
+        "d_model": 320,
+        "expected_parameters": 9595520,
+        "n_heads": 8,
+        "n_layers": 8,
+        "name": "approx_10m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.1535178389895009,
+          0.15408578400092665,
+          0.15731947099266108,
+          0.1558066009893082,
+          0.17419945501023903
+        ],
+        "latency_mean_seconds": 0.15898582999652716,
+        "latency_median_seconds": 0.1558066009893082,
+        "latency_p10_seconds": 0.1537450169940712,
+        "latency_p90_seconds": 0.16744746140320785,
+        "losses": [
+          7.676803112030029,
+          7.427087306976318,
+          7.047364234924316,
+          6.768579006195068,
+          6.574700832366943
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 3286.1252138806017
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          15.01155310300237,
+          0.14809624099871144
+        ],
+        "losses": [
+          8.409080505371094,
+          8.012624740600586
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_20m:s128",
+      "checkpoint": {
+        "bytes": 240452929,
+        "load_seconds": 0.08763812399411108,
+        "save_seconds": 0.11043787900416646,
+        "sha256": "e11d44bb4ce6387c0906d69aa253755c61198c99e07b688d1c622f22dbe39ac2",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 15.994489605989656,
+      "compile_setup_seconds": 0.6722508090024348,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 1517334528,
+          "rss_bytes": 1309720576
+        },
+        "before": {
+          "high_water_bytes": 383569920,
+          "rss_bytes": 377073664
+        },
+        "peak_host_rss_bytes": 1517334528,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.366231918334961,
+        "gradient_cosine_similarity": 0.9999999999997407,
+        "gradient_max_absolute_error": 7.078051567077637e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 8.863024413585663e-05,
+        "passed": true,
+        "reference_loss": 8.366231918334961,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 20030080,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 128,
+      "shape": {
+        "d_ff": 1344,
+        "d_model": 448,
+        "expected_parameters": 20030080,
+        "n_heads": 8,
+        "n_layers": 9,
+        "name": "approx_20m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.1694238240015693,
+          0.16501277500356082,
+          0.1692929569981061,
+          0.16639258000941481,
+          0.17381361000298057
+        ],
+        "latency_mean_seconds": 0.16878714920312632,
+        "latency_median_seconds": 0.1692929569981061,
+        "latency_p10_seconds": 0.16556469700590243,
+        "latency_p90_seconds": 0.17205769560241607,
+        "losses": [
+          7.208781719207764,
+          6.906364440917969,
+          6.426929473876953,
+          6.18171501159668,
+          5.584251403808594
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 1512.1715902384758
+      },
+      "tokens_per_step": 256,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          15.994489605989656,
+          0.2150215930014383
+        ],
+        "losses": [
+          8.43647289276123,
+          7.693533897399902
+        ]
+      }
+    },
+    {
+      "backend": {
+        "compiler": "inductor",
+        "dynamic": false,
+        "fullgraph": false,
+        "kind": "compiled",
+        "mode": "default",
+        "name": "pytorch_cpu_compiled"
+      },
+      "batch_size": 2,
+      "case_id": "pytorch_cpu_compiled:approx_20m:s256",
+      "checkpoint": {
+        "bytes": 240452929,
+        "load_seconds": 0.0747749760048464,
+        "save_seconds": 0.10997201399004553,
+        "sha256": "39d15fa5c4aa673f25762e30e2d5f8bf21c3fd603185751e0978b542bff8daad",
+        "tensor_equality_passed": true,
+        "tensor_equality_verified": true
+      },
+      "cold_step_seconds": 16.13840569400054,
+      "compile_setup_seconds": 0.6852324579958804,
+      "device": "cpu",
+      "dtype": "float32",
+      "memory": {
+        "after": {
+          "high_water_bytes": 1509695488,
+          "rss_bytes": 1258049536
+        },
+        "before": {
+          "high_water_bytes": 383623168,
+          "rss_bytes": 377147392
+        },
+        "peak_host_rss_bytes": 1509695488,
+        "peak_vram_bytes": null,
+        "vram_measurement": "not applicable: CPU-only backend"
+      },
+      "numerical_parity": {
+        "candidate_loss": 8.372804641723633,
+        "gradient_cosine_similarity": 0.9999999999997419,
+        "gradient_max_absolute_error": 3.2247044146060944e-08,
+        "loss_absolute_error": 0.0,
+        "parameter_max_absolute_error": 2.3875385522842407e-05,
+        "passed": true,
+        "reference_loss": 8.372804641723633,
+        "tolerances": {
+          "gradient_cosine_minimum": 0.9999,
+          "gradient_max_absolute_tolerance": 0.0001,
+          "loss_absolute_tolerance": 5e-05,
+          "parameter_max_absolute_tolerance": 0.0001
+        }
+      },
+      "parameter_count": 20030080,
+      "schema_version": "tslm.backend_case.v1",
+      "sequence_length": 256,
+      "shape": {
+        "d_ff": 1344,
+        "d_model": 448,
+        "expected_parameters": 20030080,
+        "n_heads": 8,
+        "n_layers": 9,
+        "name": "approx_20m"
+      },
+      "steady_state": {
+        "latencies_seconds": [
+          0.2901292280002963,
+          0.2897213279939024,
+          0.2813155929907225,
+          0.29776748300355393,
+          0.2917435160052264
+        ],
+        "latency_mean_seconds": 0.2901354295987403,
+        "latency_median_seconds": 0.2901292280002963,
+        "latency_p10_seconds": 0.2846778869919945,
+        "latency_p90_seconds": 0.2953578962042229,
+        "losses": [
+          7.43063497543335,
+          7.0060648918151855,
+          7.0168375968933105,
+          6.895519256591797,
+          6.445275783538818
+        ],
+        "repetitions": 5,
+        "tokens_per_second_median": 1764.7308529683096
+      },
+      "tokens_per_step": 512,
+      "torch_runtime": {
+        "deterministic_algorithms": true,
+        "interop_threads": 1,
+        "mkldnn_available": true,
+        "threads": 4,
+        "version": "2.11.0+cpu"
+      },
+      "warmup": {
+        "latencies_seconds": [
+          16.13840569400054,
+          0.27104342900565825
+        ],
+        "losses": [
+          8.415802001953125,
+          7.865838050842285
+        ]
+      }
+    }
+  ],
+  "command_log": [
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_1m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_1m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "fa3a9292c3570d5685d8250e6d98c66e13f3abe351033f1d937e020fc82f6a97",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_1m:s128\", \"passed\": true}\n",
+      "wall_seconds": 2.2991122450039256
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_1m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_1m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "f4c735879efb927291efe5b548022e48f80f69568ffc3bc24208a5135f35750d",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_1m:s256\", \"passed\": true}\n",
+      "wall_seconds": 2.3733130159962457
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_5m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_5m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "6abb22b15b59a7de526c5de765b19a94757480dc4518f358f8b65c069d474650",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_5m:s128\", \"passed\": true}\n",
+      "wall_seconds": 2.8386703610012773
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_5m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_5m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "8ac15ac909bf92785c30e80967ca9ee17e486a0b326efc91ab100b16909bbdd8",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_5m:s256\", \"passed\": true}\n",
+      "wall_seconds": 3.126025424004183
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_10m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_10m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "d4fbc7b3284131836e3a3cc35877efdc61b0958e69323dde79aec04ce8a9b1c0",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_10m:s128\", \"passed\": true}\n",
+      "wall_seconds": 3.5426003629982006
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_10m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_10m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "97a8f167f56f7f1533c8f1b9723cb86dd01ee4a32b0f1965357faa60547c822d",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_10m:s256\", \"passed\": true}\n",
+      "wall_seconds": 4.010286533011822
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_20m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_20m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "419d7f7cf8d05b8126f9d72b9a2bebfad0cac82094560d70b43f400657afc61a",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_20m:s128\", \"passed\": true}\n",
+      "wall_seconds": 4.967042813004809
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_eager",
+        "--shape",
+        "approx_20m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_eager_approx_20m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "d62b909d627d33c558660329d2038aed70dce0c2e069d6066e24c0a4bb541839",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_eager:approx_20m:s256\", \"passed\": true}\n",
+      "wall_seconds": 5.822155939997174
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_1m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_1m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "0207523e31948acf2b449a675c9b3b0b0978a27c1339f3e7b3206318bf14aeb2",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_1m:s128\", \"passed\": true}\n",
+      "wall_seconds": 25.3339784550044
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_1m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_1m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "bd33818cbfbc12bcec3b7eae77751ba137a76f7febfdbf19514c39b804304569",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_1m:s256\", \"passed\": true}\n",
+      "wall_seconds": 21.88412291801069
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_5m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_5m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "91ac6020b8a5f2774e55efcd693311c5c0d9886623fcd7a38d5134a9cc4218ba",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_5m:s128\", \"passed\": true}\n",
+      "wall_seconds": 25.929120001004776
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_5m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_5m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "f460c4649e43546099151e8fa99cb4327af9a4c3c3b1762a71c092b017960436",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_5m:s256\", \"passed\": true}\n",
+      "wall_seconds": 26.18658721698739
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_10m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_10m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "edd41e97c66b162f86b0f2e77cfe9b8986178ae9fda8aa78b87928940561c8db",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_10m:s128\", \"passed\": true}\n",
+      "wall_seconds": 30.291419089000556
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_10m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_10m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "80851639cad37efd6d375820eb8d015991041f26a8eff939eb32bc27f36be9f1",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_10m:s256\", \"passed\": true}\n",
+      "wall_seconds": 30.785630783997476
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_20m",
+        "--sequence-length",
+        "128",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_20m_s128.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "e9c69dc813dad636e854268a4d285b7a837e6f365d7d4bb08e83d9a4d24fd6e2",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_20m:s128\", \"passed\": true}\n",
+      "wall_seconds": 33.37906853298773
+    },
+    {
+      "command": [
+        "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+        "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py",
+        "--config",
+        "/home/boggersthefish/ts-lm-genesis/benchmarks/backend_shootout_v1.json",
+        "--child",
+        "--backend",
+        "pytorch_cpu_compiled",
+        "--shape",
+        "approx_20m",
+        "--sequence-length",
+        "256",
+        "--child-output",
+        "/tmp/tslm-backend-shootout-k85ugffm/pytorch_cpu_compiled_approx_20m_s256.json"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "fe6a886e0ed4ea6cb05bf22f4241cc55059254cd8f1ee394334252f96421c5df",
+      "stderr_tail": "/home/boggersthefish/ts-lm-genesis/scripts/benchmark_backends.py:183: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n  float((reference_parameter - candidate_parameter).abs().max()),\n",
+      "stdout_sha256": "43e1c65c76f295d77200555f09ae9537df53bdfdc77e22be4dd0f5fb07a6777d",
+      "stdout_tail": "{\"case_id\": \"pytorch_cpu_compiled:approx_20m:s256\", \"passed\": true}\n",
+      "wall_seconds": 34.397587322993786
+    }
+  ],
+  "config": {
+    "lock_path": "benchmarks/backend_shootout_v1.sha256",
+    "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+    "path": "benchmarks/backend_shootout_v1.json",
+    "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+  },
+  "environment": {
+    "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+    "numpy": "2.5.1",
+    "python": "3.12.3",
+    "tokenizers": "0.22.2",
+    "torch": "2.11.0+cpu"
+  },
+  "observed_at_utc": "2026-07-20T20:56:38+00:00",
+  "optional_candidates": [
+    {
+      "dependency_available": false,
+      "included": false,
+      "name": "tinygrad_cpu",
+      "reason": "No frozen, validated Genesis full-decoder adapter is installed; optional dependency installation was not required for the shootout."
+    },
+    {
+      "dependency_available": false,
+      "included": false,
+      "name": "tinygrad_rx480",
+      "reason": "No validated RX 480 complete forward/backward/AdamW/data-movement path."
+    },
+    {
+      "historical_source_available": true,
+      "included": false,
+      "name": "tensionforge_rx480",
+      "reason": "The pinned historical runtime has Ten-SON and kernel paths, not a complete Genesis softmax decoder training adapter; isolated matmul is inadmissible."
+    }
+  ],
+  "receipts": [
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_1m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 384,
+              "d_model": 128,
+              "expected_parameters": 1214720,
+              "n_heads": 4,
+              "n_layers": 4,
+              "name": "approx_1m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.0074079069891013205,
+          "checkpoint_save_seconds": 0.010757174997706898,
+          "cold_step_seconds": 0.034525690993177705,
+          "latency_median_seconds": 0.01953977999801282,
+          "numerical_parity": {
+            "candidate_loss": 8.33253002166748,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.33253002166748,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 396197888,
+          "tokens_per_second_median": 13101.478114187315
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "cf34c27713dcaaf039cbca95b0e191f1de086716314a1f91a62132f21b915c14",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_1m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 384,
+              "d_model": 128,
+              "expected_parameters": 1214720,
+              "n_heads": 4,
+              "n_layers": 4,
+              "name": "approx_1m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.007651313004316762,
+          "checkpoint_save_seconds": 0.011218383995583281,
+          "cold_step_seconds": 0.036177057001623325,
+          "latency_median_seconds": 0.032032089002314024,
+          "numerical_parity": {
+            "candidate_loss": 8.35419750213623,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.35419750213623,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 396869632,
+          "tokens_per_second_median": 15983.971571851362
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "325c233ea356d63acfbd36ab7bb1f269839e6901058e03caac3310123c99034d",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_5m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 768,
+              "d_model": 256,
+              "expected_parameters": 5052928,
+              "n_heads": 8,
+              "n_layers": 6,
+              "name": "approx_5m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.025526650992105715,
+          "checkpoint_save_seconds": 0.03220679498917889,
+          "cold_step_seconds": 0.06450428700190969,
+          "latency_median_seconds": 0.05101877100241836,
+          "numerical_parity": {
+            "candidate_loss": 8.382185935974121,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.382185935974121,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 608296960,
+          "tokens_per_second_median": 5017.761011684606
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "48394692787232992de88e6f94b5277772bf851e8d7c9055bf0bf83970b5ced4",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_5m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 768,
+              "d_model": 256,
+              "expected_parameters": 5052928,
+              "n_heads": 8,
+              "n_layers": 6,
+              "name": "approx_5m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.018554544003563933,
+          "checkpoint_save_seconds": 0.030471272009890527,
+          "cold_step_seconds": 0.09689303398772608,
+          "latency_median_seconds": 0.0864910050004255,
+          "numerical_parity": {
+            "candidate_loss": 8.374191284179688,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.374191284179688,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 620023808,
+          "tokens_per_second_median": 5919.690723879104
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "891c50c803f57bfb45dc2e1f3ab324dcccb957b3eff26099702a012606ca3fc6",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_10m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 960,
+              "d_model": 320,
+              "expected_parameters": 9595520,
+              "n_heads": 8,
+              "n_layers": 8,
+              "name": "approx_10m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.039565073006087914,
+          "checkpoint_save_seconds": 0.05537107400596142,
+          "cold_step_seconds": 0.11212722999334801,
+          "latency_median_seconds": 0.08829425799194723,
+          "numerical_parity": {
+            "candidate_loss": 8.35179328918457,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.35179328918457,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 835076096,
+          "tokens_per_second_median": 2899.3957910983086
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "a03389765133f3177d45ae6240d7037b9ee3f0bf96ca928f05b82794850995fc",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_10m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 960,
+              "d_model": 320,
+              "expected_parameters": 9595520,
+              "n_heads": 8,
+              "n_layers": 8,
+              "name": "approx_10m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.03964390399050899,
+          "checkpoint_save_seconds": 0.05540223800926469,
+          "cold_step_seconds": 0.1847730150038842,
+          "latency_median_seconds": 0.15148911099822726,
+          "numerical_parity": {
+            "candidate_loss": 8.377964973449707,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.377964973449707,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 847802368,
+          "tokens_per_second_median": 3379.7808741909607
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "47be36d9b52f8d868c96a4fb3a7332030e0601b756e9223ea923ccf2073cf62e",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_20m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 1344,
+              "d_model": 448,
+              "expected_parameters": 20030080,
+              "n_heads": 8,
+              "n_layers": 9,
+              "name": "approx_20m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.07800068700453267,
+          "checkpoint_save_seconds": 0.11001281399512663,
+          "cold_step_seconds": 0.20808345099794678,
+          "latency_median_seconds": 0.16847671300638467,
+          "numerical_parity": {
+            "candidate_loss": 8.366231918334961,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.366231918334961,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 1364979712,
+          "tokens_per_second_median": 1519.4978310759095
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "d5675cb98f3fab6945558b0e6327d53f5c67de0e0d174b7c0fac9f3334c1c36d",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_eager:approx_20m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 1344,
+              "d_model": 448,
+              "expected_parameters": 20030080,
+              "n_heads": 8,
+              "n_layers": 9,
+              "name": "approx_20m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.08212759300658945,
+          "checkpoint_save_seconds": 0.11131623698747717,
+          "cold_step_seconds": 0.30575755999598186,
+          "latency_median_seconds": 0.2767944549996173,
+          "numerical_parity": {
+            "candidate_loss": 8.372804641723633,
+            "gradient_cosine_similarity": 1.0,
+            "gradient_max_absolute_error": 0.0,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 0.0,
+            "passed": true,
+            "reference_loss": 8.372804641723633,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 1388048384,
+          "tokens_per_second_median": 1849.748037765814
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "ddaf70c58f87f4d5c5c1c0b1ebbe433b3e9f8f2dd1e582954f8dfd8862ca4b74",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_1m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 384,
+              "d_model": 128,
+              "expected_parameters": 1214720,
+              "n_heads": 4,
+              "n_layers": 4,
+              "name": "approx_1m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.007610799002577551,
+          "checkpoint_save_seconds": 0.010695928009226918,
+          "cold_step_seconds": 14.70423117800965,
+          "latency_median_seconds": 0.01770031900377944,
+          "numerical_parity": {
+            "candidate_loss": 8.33253002166748,
+            "gradient_cosine_similarity": 0.9999999999998559,
+            "gradient_max_absolute_error": 3.259629011154175e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 5.7443976402282715e-06,
+            "passed": true,
+            "reference_loss": 8.33253002166748,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 508428288,
+          "tokens_per_second_median": 14463.016171931018
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "7a98c47ed1fd16473e235856cc2887643a9ef8b0a7ab7d0b5308fc16bb991186",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_1m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 384,
+              "d_model": 128,
+              "expected_parameters": 1214720,
+              "n_heads": 4,
+              "n_layers": 4,
+              "name": "approx_1m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.007072609005263075,
+          "checkpoint_save_seconds": 0.010815931993420236,
+          "cold_step_seconds": 11.220295330000226,
+          "latency_median_seconds": 0.03258089401060715,
+          "numerical_parity": {
+            "candidate_loss": 8.35419750213623,
+            "gradient_cosine_similarity": 0.9999999999998549,
+            "gradient_max_absolute_error": 1.862645149230957e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 1.8802471458911896e-05,
+            "passed": true,
+            "reference_loss": 8.35419750213623,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 510095360,
+          "tokens_per_second_median": 15714.731456825937
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "f0a3cd86d486a30cd849088363d64104753a9d047e2db638a65c7fa8e3450344",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_5m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 768,
+              "d_model": 256,
+              "expected_parameters": 5052928,
+              "n_heads": 8,
+              "n_layers": 6,
+              "name": "approx_5m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.023679256002651528,
+          "checkpoint_save_seconds": 0.030888193999999203,
+          "cold_step_seconds": 12.974462999991374,
+          "latency_median_seconds": 0.04926307599816937,
+          "numerical_parity": {
+            "candidate_loss": 8.382185935974121,
+            "gradient_cosine_similarity": 0.9999999999997536,
+            "gradient_max_absolute_error": 5.029141902923584e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 3.967713564634323e-05,
+            "passed": true,
+            "reference_loss": 8.382185935974121,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 724742144,
+          "tokens_per_second_median": 5196.589835549714
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "8cd811685403b924c8253824258f407415e2cf00d42cfce07e4686b870acf9a7",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_5m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 768,
+              "d_model": 256,
+              "expected_parameters": 5052928,
+              "n_heads": 8,
+              "n_layers": 6,
+              "name": "approx_5m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.015297596997697838,
+          "checkpoint_save_seconds": 0.030677987000672147,
+          "cold_step_seconds": 13.167274502004148,
+          "latency_median_seconds": 0.08969758200692013,
+          "numerical_parity": {
+            "candidate_loss": 8.374192237854004,
+            "gradient_cosine_similarity": 0.9999999999997427,
+            "gradient_max_absolute_error": 2.8870999813079834e-08,
+            "loss_absolute_error": 9.5367431640625e-07,
+            "parameter_max_absolute_error": 4.258565604686737e-05,
+            "passed": true,
+            "reference_loss": 8.374191284179688,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 736935936,
+          "tokens_per_second_median": 5708.069142382226
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "9d6f555225ebbdbb681caa55cea0c3e97f73eafb3f2dba2dd4493d63cdf0fbd2",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_10m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 960,
+              "d_model": 320,
+              "expected_parameters": 9595520,
+              "n_heads": 8,
+              "n_layers": 8,
+              "name": "approx_10m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.0399763480090769,
+          "checkpoint_save_seconds": 0.056367402998148464,
+          "cold_step_seconds": 14.837468912010081,
+          "latency_median_seconds": 0.09075373799714725,
+          "numerical_parity": {
+            "candidate_loss": 8.35179328918457,
+            "gradient_cosine_similarity": 0.9999999999997736,
+            "gradient_max_absolute_error": 5.21540641784668e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 4.710257053375244e-05,
+            "passed": true,
+            "reference_loss": 8.35179328918457,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 963469312,
+          "tokens_per_second_median": 2820.8204493796948
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "fb60dd26e7ea20bdb7a057731319d6b58301f24dfcaf5eda9cbf5538cd8f8730",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_10m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 960,
+              "d_model": 320,
+              "expected_parameters": 9595520,
+              "n_heads": 8,
+              "n_layers": 8,
+              "name": "approx_10m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.03170061900164001,
+          "checkpoint_save_seconds": 0.06259953998960555,
+          "cold_step_seconds": 15.01155310300237,
+          "latency_median_seconds": 0.1558066009893082,
+          "numerical_parity": {
+            "candidate_loss": 8.377964973449707,
+            "gradient_cosine_similarity": 0.9999999999997502,
+            "gradient_max_absolute_error": 4.190951585769653e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 7.865577936172485e-05,
+            "passed": true,
+            "reference_loss": 8.377964973449707,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 975933440,
+          "tokens_per_second_median": 3286.1252138806017
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "196e695a1d91e9b267e70a7f1d26373eb11fb874c668d61f52e5b0632662bd21",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_20m:s128",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 128,
+            "shape": {
+              "d_ff": 1344,
+              "d_model": 448,
+              "expected_parameters": 20030080,
+              "n_heads": 8,
+              "n_layers": 9,
+              "name": "approx_20m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.08763812399411108,
+          "checkpoint_save_seconds": 0.11043787900416646,
+          "cold_step_seconds": 15.994489605989656,
+          "latency_median_seconds": 0.1692929569981061,
+          "numerical_parity": {
+            "candidate_loss": 8.366231918334961,
+            "gradient_cosine_similarity": 0.9999999999997407,
+            "gradient_max_absolute_error": 7.078051567077637e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 8.863024413585663e-05,
+            "passed": true,
+            "reference_loss": 8.366231918334961,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 1517334528,
+          "tokens_per_second_median": 1512.1715902384758
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "ff03c240583d669feff8e2b7251bffd232b5cdd7af78c8521b445ffc393d0fc5",
+      "schema_version": "tslm.receipt.v1"
+    },
+    {
+      "deterministic": {
+        "caveats": [
+          "Timing is local-machine evidence, not a portable backend claim.",
+          "CPU batch materialization is included; no GPU backend qualified for inclusion."
+        ],
+        "command": "scripts/benchmark_backends.py --config benchmarks/backend_shootout_v1.json --case-id pytorch_cpu_compiled:approx_20m:s256",
+        "configs": [
+          {
+            "lock_path": "benchmarks/backend_shootout_v1.sha256",
+            "lock_sha256": "4f9a604d1bd60015e173050426a5ba4c076b1d40f7434fab5e7551827be0f3b3",
+            "path": "benchmarks/backend_shootout_v1.json",
+            "sha256": "5a54ac968b78f70299fcb334f2d7d25f4950870987f1f590bbe84f5eaca34ac9"
+          }
+        ],
+        "inputs": [
+          {
+            "batch_size": 2,
+            "sequence_length": 256,
+            "shape": {
+              "d_ff": 1344,
+              "d_model": 448,
+              "expected_parameters": 20030080,
+              "n_heads": 8,
+              "n_layers": 9,
+              "name": "approx_20m"
+            }
+          }
+        ],
+        "metrics": {
+          "checkpoint_load_seconds": 0.0747749760048464,
+          "checkpoint_save_seconds": 0.10997201399004553,
+          "cold_step_seconds": 16.13840569400054,
+          "latency_median_seconds": 0.2901292280002963,
+          "numerical_parity": {
+            "candidate_loss": 8.372804641723633,
+            "gradient_cosine_similarity": 0.9999999999997419,
+            "gradient_max_absolute_error": 3.2247044146060944e-08,
+            "loss_absolute_error": 0.0,
+            "parameter_max_absolute_error": 2.3875385522842407e-05,
+            "passed": true,
+            "reference_loss": 8.372804641723633,
+            "tolerances": {
+              "gradient_cosine_minimum": 0.9999,
+              "gradient_max_absolute_tolerance": 0.0001,
+              "loss_absolute_tolerance": 5e-05,
+              "parameter_max_absolute_tolerance": 0.0001
+            }
+          },
+          "peak_host_rss_bytes": 1509695488,
+          "tokens_per_second_median": 1764.7308529683096
+        },
+        "outputs": [],
+        "receipt_type": "backend_benchmark_case",
+        "schema_version": "tslm.receipt.deterministic.v1",
+        "seed": 20260720
+      },
+      "observed": {
+        "dependencies": {
+          "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+          "numpy": "2.5.1",
+          "python": "3.12.3",
+          "tokenizers": "0.22.2",
+          "torch": "2.11.0+cpu"
+        },
+        "git": {
+          "branch": "main",
+          "commit": "0d1ef40341eb799989dcbd99574bd5d011d4d2cd",
+          "dirty": true,
+          "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+          "root": "/home/boggersthefish/ts-lm-genesis",
+          "status": [
+            "?? src/tslm_genesis.egg-info/PKG-INFO",
+            "?? src/tslm_genesis.egg-info/SOURCES.txt",
+            "?? src/tslm_genesis.egg-info/dependency_links.txt",
+            "?? src/tslm_genesis.egg-info/requires.txt",
+            "?? src/tslm_genesis.egg-info/top_level.txt"
+          ],
+          "status_available": true
+        },
+        "machine": {
+          "cpu_count": 8,
+          "hostname_sha256_prefix": "165d218c8a790c01",
+          "machine": "x86_64",
+          "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64"
+        },
+        "timestamp_utc": "2026-07-20T20:56:38+00:00"
+      },
+      "receipt_id": "b0e2a85312c241abb91a0b5597fda93c6c9463288d8d1a9d3827cf60f3b8ad31",
+      "schema_version": "tslm.receipt.v1"
+    }
+  ],
+  "schema_version": "tslm.backend_benchmark_results.v1",
+  "validation": {
+    "errors": [],
+    "passed": true
+  }
+}
