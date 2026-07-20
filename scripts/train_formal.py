@@ -73,6 +73,7 @@ def validate_formal_pair(
         "formal_id",
         "frozen",
         "executable",
+        "runner",
         "authorization",
         "backend",
         "tokenizer",
