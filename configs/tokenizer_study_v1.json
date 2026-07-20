@@ -1,0 +1,52 @@
+{
+  "schema_version": "tslm.tokenizer_study.v1",
+  "config_name": "tokenizer_study_v1",
+  "frozen": true,
+  "seed": 20260720,
+  "candidate_vocab_sizes": [4096, 8192, 16384],
+  "special_tokens": ["[PAD]", "[UNK]", "[BOS]", "[EOS]", "[SEP]"],
+  "tokenizer": {
+    "model": "BPE",
+    "unk_token": "[UNK]",
+    "normalizer": "NFC",
+    "pre_tokenizer": "ByteLevel(add_prefix_space=false,use_regex=true)",
+    "decoder": "ByteLevel",
+    "min_frequency": 1,
+    "initial_alphabet": "ByteLevel.alphabet"
+  },
+  "sample": {
+    "general_english_records": 512,
+    "code_records": 256,
+    "mathematics_records": 512,
+    "tslc_records": 256,
+    "exodus_tasks_per_family": 16,
+    "exodus_orbit_slots": ["canonical", "lexical_contrast", "structural_contrast", "adjudicator"],
+    "eval_modulus": 5,
+    "eval_residue": 0
+  },
+  "exodus": {
+    "repository": "BoggersTheFish/ts-exodus",
+    "tag": "exodus-phase3-orbit-observer-v1",
+    "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+    "task_file": "runs/phase3-orbit-campaign-v1/tasks.jsonl",
+    "task_file_sha256": "c4da89c5e0c79d7ebad3e398f3cea1257d409a89a3c4d73dadf55497d29f7c89"
+  },
+  "throughput_probe": {
+    "backend": "pytorch_cpu_eager",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 4,
+    "torch_interop_threads": 1,
+    "batch_size": 2,
+    "sequence_length": 128,
+    "d_model": 128,
+    "n_layers": 2,
+    "n_heads": 4,
+    "d_ff": 384,
+    "warmup_steps": 2,
+    "steady_state_repetitions": 5,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003
+  },
+  "lm_head_cost_widths": [128, 256, 384]
+}

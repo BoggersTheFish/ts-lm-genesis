@@ -20,9 +20,9 @@ logs/
 *.pth
 *.ckpt
 *.safetensors
+*.egg-info/
 
 # Temporary benchmark payloads.
 .hardware_profile_storage_probe*
 artifacts/backend_benchmark/tmp/
 artifacts/smoke/tmp/
-

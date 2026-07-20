@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://boggersthefish.github.io/ts-lm-genesis/data_manifest.schema.json",
+  "title": "TS-LM Genesis data manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "manifest_id", "files", "sources"],
+  "properties": {
+    "schema_version": {"const": "tslm.data_manifest.v1"},
+    "manifest_id": {"type": "string", "minLength": 1},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "bytes", "records", "splits", "semantic_families"],
+        "properties": {
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "bytes": {"type": "integer", "minimum": 0},
+          "records": {"type": "integer", "minimum": 0},
+          "splits": {"type": "object"},
+          "semantic_families": {"type": "object"}
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "licence", "hash", "semantic_family", "train_eval_split", "generated_or_natural", "verifier", "orbit_group", "leakage_group"],
+        "properties": {
+          "source": {"type": "string"},
+          "licence": {"type": "string"},
+          "hash": {"type": "string"},
+          "semantic_family": {"type": "string"},
+          "train_eval_split": {"type": "string"},
+          "generated_or_natural": {"enum": ["generated", "natural"]},
+          "verifier": {"type": ["string", "null"]},
+          "orbit_group": {"type": ["string", "null"]},
+          "leakage_group": {"type": "string"}
+        }
+      }
+    }
+  }
+}
