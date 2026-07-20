@@ -93,10 +93,22 @@ def english_records(config: Mapping[str, Any]) -> list[DataRecord]:
         object_name = objects[(index * 7 + 2) % len(objects)]
         place = places[(index * 11 + 3) % len(places)]
         day = 1 + (index * 13) % 28
+        # The study must support all three *actual* BPE capacities without
+        # silently padding the vocabulary with unused added tokens. A bounded
+        # identifier ledger supplies realistic proper-name/code-like long-tail
+        # forms while remaining fully generated and auditable.
+        index_terms = []
+        for term_index in range(48):
+            digest = hashlib.sha256(
+                f"{config['seed']}:index-term:{index}:{term_index}".encode("utf-8")
+            ).hexdigest()[:16]
+            index_terms.append(f"index_{index:04x}_{term_index:02x}_{digest}")
         text = (
             f"[BOS] On the {day}th morning, the {adjective} {noun} {verb} a {object_name} {place}. "
             f"The notes distinguished observation from inference, named uncertainty explicitly, and recorded sample {index:04d}. "
             "A second reader checked the measurements before the group changed its plan. "
+            "The appendix retained these opaque catalogue identifiers without assigning them meaning: "
+            f"{' '.join(index_terms)}. "
             f"Why did the group preserve the earlier record? [SEP] Because comparison requires an unchanged reference. [EOS]"
         )
         group = f"english-{index:04d}"
