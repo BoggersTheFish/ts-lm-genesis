@@ -1,0 +1,212 @@
+{
+  "schema_version": "tslm.genesis_formal_experiment.v1",
+  "config_name": "genesis_v0_formal_ts_objective_v1",
+  "formal_id": "genesis-v0-objective-trial-v1",
+  "frozen": true,
+  "executable": true,
+  "arm": "B_verifier_grounded_semantic_orbit",
+  "derived_from_sealed_sprint_config": {
+    "path": "configs/genesis_v0_ts_objective.json",
+    "sha256": "21a5837ba51d93fd184cc0ffc90ebd0077fdd1e317fa354106a4b43ce3f4eb4e",
+    "scientific_parameters_unchanged": true
+  },
+  "runner": {
+    "training": "scripts/train_formal.py",
+    "evaluation": "scripts/evaluate_formal.py",
+    "analysis": "scripts/analyze_formal.py",
+    "commit": "a173357ef99c8102613a8298c23c3bf0d3f885c1"
+  },
+  "authorization": {
+    "pilot_id": "genesis-v0-floor-pilot-v2-auxiliary-audit",
+    "gate_path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/floor_gate.json",
+    "gate_sha256": "7b7593010c95dc233cb5ac3b681f44d984134fb2d403456370d0c2b805a7f9ba",
+    "corrective_manifest_path": "artifacts/genesis_v0_floor_pilot_corrective_v2_manifest.json",
+    "corrective_manifest_sha256": "8521c29cd84b1a73ab4dc6e05faf6dfb575b49e737c2cda869bfcfa8a8a2c335",
+    "original_pilot_remains_failed": true
+  },
+  "backend": {
+    "name": "pytorch_cpu_eager",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 4,
+    "torch_interop_threads": 1,
+    "benchmark_path": "artifacts/formal_preflight/backend_benchmark.json",
+    "benchmark_sha256": "9e0af2de06f47b72e43d96bf8f49b0f6552bc01063522e8d74c237a0e1fc5988",
+    "all_runs_estimated_over_two_hours": true
+  },
+  "tokenizer": {
+    "kind": "ByteLevel_BPE",
+    "vocab_size": 4096,
+    "path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+    "sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+    "sprint_study_tokenizer_sha256": "baf2443361c1904e6b9f5212385d6fec1f5f46a9ef7175b17b52b58f2aa7b1f7",
+    "version_change_reason": "Formal tokenizer trained only on the frozen allowed corpus-v1 training split; applied identically to both arms."
+  },
+  "model": {
+    "vocab_size": 4096,
+    "context_length": 256,
+    "d_model": 256,
+    "n_layers": 6,
+    "n_heads": 8,
+    "d_ff": 768,
+    "dropout": 0.1,
+    "bias": false,
+    "auxiliary_heads": true,
+    "verifier_classes": 3
+  },
+  "parameter_accounting": {
+    "shared": 5052928,
+    "auxiliary": 1028,
+    "total": 5053956
+  },
+  "data": {
+    "artifact_root": "artifacts/dataset_v1",
+    "manifest_path": "data/manifests/genesis_corpus_v1.json",
+    "manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+    "units_path": "artifacts/dataset_v1/tokenized/units.npz",
+    "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58",
+    "same_serialized_tokens_for_both_arms": true,
+    "domain_cycle": [
+      "general_english_natural",
+      "code",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "tslc",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "code",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "tslc",
+      "general_english_natural",
+      "code",
+      "mathematics",
+      "exodus_orbit_worlds"
+    ]
+  },
+  "training": {
+    "seeds": [11, 23, 37],
+    "tokens_per_seed": 25165824,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 1,
+    "tokens_per_step": 512,
+    "optimizer_steps": 49152,
+    "sample_log_every_steps": 64,
+    "monitor_validation_every_steps": 1024,
+    "monitor_validation_steps": 40,
+    "recovery_checkpoint_every_steps": 1024,
+    "trajectory_checkpoint_steps": [0, 4096, 12288, 24576, 36864, 49152],
+    "checkpoint_root": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1",
+    "run_root": "runs/genesis-v0-formal",
+    "evaluation_root": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1",
+    "primary_checkpoint": "final_optimizer_step_49152",
+    "resume_must_preserve_sampler_state": true,
+    "deterministic_algorithms": true,
+    "planned_actual_resume": {
+      "arm": "A_next_token_only",
+      "seed": 11,
+      "stop_after_step": 4096
+    },
+    "exact_resume_probe": {
+      "arm": "A_next_token_only",
+      "seed": 11,
+      "after_step": 12288
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate_peak": 0.0003,
+      "learning_rate_minimum": 0.00003,
+      "warmup_steps": 1024,
+      "schedule": "linear_warmup_cosine_decay",
+      "betas": [0.9, 0.95],
+      "epsilon": 1e-8,
+      "weight_decay": 0.1,
+      "gradient_clip_norm": 1.0
+    }
+  },
+  "objectives": {
+    "next_token_weight": 1.0,
+    "orbit_weight": 0.1,
+    "verifier_weight": 0.2,
+    "tension_weight": 0.1,
+    "decomposition_weight": 0.1,
+    "orbit_definition": "symmetric_JS_divergence_between_answer-position_token_distributions_for_verified_equivalent_surfaces",
+    "verifier_classes": [
+      "supported_correct",
+      "unsupported_or_incorrect",
+      "schema_invalid"
+    ],
+    "tension_target": "binary_any_correctness_flip_within_available_training_orbit",
+    "decomposition_definition": "symmetric_JS_divergence_between_full_and_verified_decomposition_answer_distributions",
+    "labels_from_exact_verifier_only": true,
+    "normalization": "each_component_mean_over_eligible_examples_then_weighted_sum",
+    "ineligible_component_contributes_zero_not_missing_example_resampling": true
+  },
+  "evaluation": {
+    "manifest_path": "data/manifests/genesis_v0_formal_eval_v1.json",
+    "manifest_sha256": "52429e83c4aa101836fc616d1737f1d638ba0efb0e552bee1b9db8e27c96dcb0",
+    "all_validation_units": {
+      "path": "artifacts/floor_pilot_v2/validation_aux_units.npz",
+      "sha256": "dc9874ffe85e5116a921823b21b50124a5c8518787aa7b03b3e4dee097764d2b",
+      "manifest_path": "artifacts/floor_pilot_v2/validation_aux_manifest.json",
+      "manifest_sha256": "b04c51445fa1af14e18aa459097ee735991e06442ce5c2d4d6b3d0ac234b170d",
+      "units": 692
+    },
+    "trajectory_checkpoint_steps": [0, 4096, 12288, 24576, 36864, 49152],
+    "final_checkpoint_primary": true,
+    "primary_metric": "heldout_pair_correctness_flip_rate",
+    "primary_pair_definition": "Five of six unordered direct representation pairs per semantic task; each eligible pair contains structural_contrast or adjudicator.",
+    "diagnostic_flip_metrics": [
+      "all_six_pair_correctness_flip_rate",
+      "task_any_flip_rate"
+    ],
+    "bootstrap": {
+      "unit": "semantic_task_id_with_all_paired_seeds",
+      "seed": 20260720,
+      "replicates": 10000,
+      "confidence": 0.95
+    },
+    "exact_parser": "genesis_bare_json_v1_unchanged",
+    "diagnostic_parser": "genesis_diagnostic_tolerant_v1",
+    "maximum_new_tokens": 32,
+    "required_strata": [
+      "task_family",
+      "transformation",
+      "expected_answer_polarity",
+      "output_schema",
+      "complexity",
+      "prompt_token_length"
+    ],
+    "natural_validation_loss_reported_separately": true
+  },
+  "decision_rule": {
+    "minimum_absolute_flip_reduction": 0.02,
+    "require_upper_paired_95pct_b_minus_a_below": 0.0,
+    "verifier_accuracy_noninferiority_margin": 0.01,
+    "false_accept_rate_noninferiority_margin": 0.01,
+    "classification": {
+      "TS objective advantage": "All four registered success/noninferiority checks pass and the formal evaluation is above floor.",
+      "neutral": "The advantage rule fails without a registered harm condition or evaluation floor.",
+      "TS objective harm": "B-minus-A flip rate is at least +0.02, verifier noninferiority fails, or false-accept noninferiority fails.",
+      "evaluation floor": "Maximum final exact verifier accuracy across arms is below 0.10 or any final arm/seed semantic response validity is below 0.10.",
+      "invalid experiment": "A frozen hash, paired control, verifier, parser, receipt, checkpoint, seed, token count, or run-integrity requirement fails."
+    },
+    "no_substitute_metric_if_primary_fails": true
+  },
+  "ablation_selection_rule": {
+    "if_primary_advantage": [
+      "remove_orbit_loss",
+      "remove_verifier_head_and_loss"
+    ],
+    "maximum_ablations": 2,
+    "ablation_scope": "seed 11, 2097152 tokens, identical corpus/data order, diagnostic only",
+    "if_neutral_harm_floor_or_invalid": "run_no_ablations_because_they_cannot_rescue_or_replace_the_primary_result",
+    "no_architecture_or_data_change": true
+  },
+  "claim_boundary": "Registered synthetic representation stability only; no broad language-competence or reasoning claim."
+}

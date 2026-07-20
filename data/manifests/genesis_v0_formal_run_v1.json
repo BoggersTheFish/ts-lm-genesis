@@ -1,0 +1,195 @@
+{
+  "schema_version": "tslm.genesis_v0_formal_run_manifest.v1",
+  "manifest_id": "genesis-v0-formal-run-v1",
+  "formal_id": "genesis-v0-objective-trial-v1",
+  "frozen": true,
+  "executable": true,
+  "sealed_sprint_commit": "23109afa51e3fbd2b59ad316680d7cd528d8cda6",
+  "branch": "genesis-v0-objective-trial",
+  "runner_commit": "a173357ef99c8102613a8298c23c3bf0d3f885c1",
+  "authorization": {
+    "floor_gate_path": "runs/genesis-v0-floor-pilot-v2-auxiliary-audit/floor_gate.json",
+    "floor_gate_sha256": "7b7593010c95dc233cb5ac3b681f44d984134fb2d403456370d0c2b805a7f9ba",
+    "formal_training_authorized": true,
+    "runtime_estimate_path": "artifacts/formal_preflight/backend_benchmark.json",
+    "runtime_estimate_sha256": "9e0af2de06f47b72e43d96bf8f49b0f6552bc01063522e8d74c237a0e1fc5988",
+    "six_run_conservative_hours": 17.464604700628975,
+    "each_run_exceeds_two_hours": true
+  },
+  "configs": [
+    {
+      "arm": "A_next_token_only",
+      "path": "configs/genesis_v0_formal_baseline_v1.json",
+      "sha256": "984066850d35f24548aef3f68cc39b3608b20c823e3f9f06c3c1e212df998670"
+    },
+    {
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "path": "configs/genesis_v0_formal_ts_objective_v1.json",
+      "sha256": "5784d5cd54179f01ba03f363dc2fa643eed04d9befa4925b034d11e4973ca71b"
+    }
+  ],
+  "immutable_inputs": {
+    "corpus_manifest_path": "data/manifests/genesis_corpus_v1.json",
+    "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+    "units_path": "artifacts/dataset_v1/tokenized/units.npz",
+    "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58",
+    "tokenizer_path": "artifacts/dataset_v1/tokenizer/tokenizer.json",
+    "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+    "formal_evaluation_manifest_path": "data/manifests/genesis_v0_formal_eval_v1.json",
+    "formal_evaluation_manifest_sha256": "52429e83c4aa101836fc616d1737f1d638ba0efb0e552bee1b9db8e27c96dcb0",
+    "all_validation_units_path": "artifacts/floor_pilot_v2/validation_aux_units.npz",
+    "all_validation_units_sha256": "dc9874ffe85e5116a921823b21b50124a5c8518787aa7b03b3e4dee097764d2b"
+  },
+  "data_orders": {
+    "11": {
+      "unit_index_sequence_sha256": "990289cdd406bfb9c17432adbe65988a7bb62df40c9dcd9bc557d8fdde6f2786",
+      "steps": 49152,
+      "tokens": 25165824,
+      "domain_steps": {
+        "code": 7373,
+        "exodus_orbit_worlds": 9830,
+        "general_english_natural": 19662,
+        "mathematics": 7372,
+        "tslc": 4915
+      }
+    },
+    "23": {
+      "unit_index_sequence_sha256": "6e772c33b916d30ecf0bd9268da9eff0646cc648f7e91bf408d6a2e0d2f0a66a",
+      "steps": 49152,
+      "tokens": 25165824,
+      "domain_steps": {
+        "code": 7373,
+        "exodus_orbit_worlds": 9830,
+        "general_english_natural": 19662,
+        "mathematics": 7372,
+        "tslc": 4915
+      }
+    },
+    "37": {
+      "unit_index_sequence_sha256": "6f2de9290862cd3ef0319a25d87d950f27140c469c43d2a532d79a2a2764b74a",
+      "steps": 49152,
+      "tokens": 25165824,
+      "domain_steps": {
+        "code": 7373,
+        "exodus_orbit_worlds": 9830,
+        "general_english_natural": 19662,
+        "mathematics": 7372,
+        "tslc": 4915
+      }
+    }
+  },
+  "paired_controls": {
+    "same_seed_same_unit_order": true,
+    "same_serialized_tokens": true,
+    "same_shared_trunk_initialization_required": true,
+    "same_optimizer_schedule_and_token_count": true,
+    "only_registered_objectives_and_1028_reported_auxiliary_parameters_differ": true,
+    "final_checkpoint_primary": true
+  },
+  "runs": [
+    {
+      "execution_index": 1,
+      "run_id": "genesis-v0-formal-v1-A-seed11",
+      "arm": "A_next_token_only",
+      "seed": 11,
+      "config_sha256": "984066850d35f24548aef3f68cc39b3608b20c823e3f9f06c3c1e212df998670",
+      "data_order_sha256": "990289cdd406bfb9c17432adbe65988a7bb62df40c9dcd9bc557d8fdde6f2786",
+      "run_directory": "runs/genesis-v0-formal/seed_11/A_next_token_only",
+      "checkpoint_directory": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only",
+      "evaluation_directory": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1/seed_11/A_next_token_only",
+      "estimated_seconds": 10518.141437754784,
+      "planned_stop_after_step": 4096,
+      "actual_resume_required": true,
+      "status_at_freeze": "authorized_not_started"
+    },
+    {
+      "execution_index": 2,
+      "run_id": "genesis-v0-formal-v1-B-seed11",
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "seed": 11,
+      "config_sha256": "5784d5cd54179f01ba03f363dc2fa643eed04d9befa4925b034d11e4973ca71b",
+      "data_order_sha256": "990289cdd406bfb9c17432adbe65988a7bb62df40c9dcd9bc557d8fdde6f2786",
+      "run_directory": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit",
+      "checkpoint_directory": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit",
+      "evaluation_directory": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit",
+      "estimated_seconds": 10439.384202999985,
+      "planned_stop_after_step": null,
+      "actual_resume_required": false,
+      "status_at_freeze": "authorized_not_started"
+    },
+    {
+      "execution_index": 3,
+      "run_id": "genesis-v0-formal-v1-A-seed23",
+      "arm": "A_next_token_only",
+      "seed": 23,
+      "config_sha256": "984066850d35f24548aef3f68cc39b3608b20c823e3f9f06c3c1e212df998670",
+      "data_order_sha256": "6e772c33b916d30ecf0bd9268da9eff0646cc648f7e91bf408d6a2e0d2f0a66a",
+      "run_directory": "runs/genesis-v0-formal/seed_23/A_next_token_only",
+      "checkpoint_directory": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_23/A_next_token_only",
+      "evaluation_directory": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1/seed_23/A_next_token_only",
+      "estimated_seconds": 10518.141437754784,
+      "planned_stop_after_step": null,
+      "actual_resume_required": false,
+      "status_at_freeze": "authorized_not_started"
+    },
+    {
+      "execution_index": 4,
+      "run_id": "genesis-v0-formal-v1-B-seed23",
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "seed": 23,
+      "config_sha256": "5784d5cd54179f01ba03f363dc2fa643eed04d9befa4925b034d11e4973ca71b",
+      "data_order_sha256": "6e772c33b916d30ecf0bd9268da9eff0646cc648f7e91bf408d6a2e0d2f0a66a",
+      "run_directory": "runs/genesis-v0-formal/seed_23/B_verifier_grounded_semantic_orbit",
+      "checkpoint_directory": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_23/B_verifier_grounded_semantic_orbit",
+      "evaluation_directory": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1/seed_23/B_verifier_grounded_semantic_orbit",
+      "estimated_seconds": 10439.384202999985,
+      "planned_stop_after_step": null,
+      "actual_resume_required": false,
+      "status_at_freeze": "authorized_not_started"
+    },
+    {
+      "execution_index": 5,
+      "run_id": "genesis-v0-formal-v1-A-seed37",
+      "arm": "A_next_token_only",
+      "seed": 37,
+      "config_sha256": "984066850d35f24548aef3f68cc39b3608b20c823e3f9f06c3c1e212df998670",
+      "data_order_sha256": "6f2de9290862cd3ef0319a25d87d950f27140c469c43d2a532d79a2a2764b74a",
+      "run_directory": "runs/genesis-v0-formal/seed_37/A_next_token_only",
+      "checkpoint_directory": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_37/A_next_token_only",
+      "evaluation_directory": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1/seed_37/A_next_token_only",
+      "estimated_seconds": 10518.141437754784,
+      "planned_stop_after_step": null,
+      "actual_resume_required": false,
+      "status_at_freeze": "authorized_not_started"
+    },
+    {
+      "execution_index": 6,
+      "run_id": "genesis-v0-formal-v1-B-seed37",
+      "arm": "B_verifier_grounded_semantic_orbit",
+      "seed": 37,
+      "config_sha256": "5784d5cd54179f01ba03f363dc2fa643eed04d9befa4925b034d11e4973ca71b",
+      "data_order_sha256": "6f2de9290862cd3ef0319a25d87d950f27140c469c43d2a532d79a2a2764b74a",
+      "run_directory": "runs/genesis-v0-formal/seed_37/B_verifier_grounded_semantic_orbit",
+      "checkpoint_directory": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_37/B_verifier_grounded_semantic_orbit",
+      "evaluation_directory": "/mnt/ts-data/tslm-genesis/evaluations/genesis-v0-formal-v1/seed_37/B_verifier_grounded_semantic_orbit",
+      "estimated_seconds": 10439.384202999985,
+      "planned_stop_after_step": null,
+      "actual_resume_required": false,
+      "status_at_freeze": "authorized_not_started"
+    }
+  ],
+  "execution_order": [
+    "baseline seed 11 planned stop at step 4096",
+    "baseline seed 11 exact resume to final",
+    "TS-objective seed 11",
+    "baseline seed 23",
+    "TS-objective seed 23",
+    "baseline seed 37",
+    "TS-objective seed 37",
+    "evaluate all six trajectory checkpoints for every run",
+    "seal final-checkpoint primary result before ablations"
+  ],
+  "trajectory_checkpoint_steps": [0, 4096, 12288, 24576, 36864, 49152],
+  "large_artifact_policy": "Checkpoints, raw step metrics, and raw evaluation records remain under the explicit /mnt/ts-data paths; Git stores their manifests and SHA-256 hashes.",
+  "claim_boundary": "Run authorization only; contains no formal model output."
+}
