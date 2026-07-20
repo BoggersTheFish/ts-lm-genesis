@@ -1,0 +1,646 @@
+{
+  "candidates": [
+    {
+      "eval_fragmentation": {
+        "__all__": {
+          "characters": 285060,
+          "characters_per_token": 2.50835943824575,
+          "records": 382,
+          "single_character_token_fraction": 0.4631744746753018,
+          "single_character_tokens": 52637,
+          "tokens": 113644,
+          "tokens_per_character": 0.3986669473093384,
+          "tokens_per_utf8_byte": 0.3985858486661663,
+          "unk_tokens": 0,
+          "utf8_bytes": 285118
+        },
+        "code": {
+          "characters": 18989,
+          "characters_per_token": 3.947817047817048,
+          "records": 51,
+          "single_character_token_fraction": 0.23825363825363827,
+          "single_character_tokens": 1146,
+          "tokens": 4810,
+          "tokens_per_character": 0.25330454473642633,
+          "tokens_per_utf8_byte": 0.25330454473642633,
+          "unk_tokens": 0,
+          "utf8_bytes": 18989
+        },
+        "exodus/boolean_dag": {
+          "characters": 6676,
+          "characters_per_token": 3.94795978710822,
+          "records": 12,
+          "single_character_token_fraction": 0.29213483146067415,
+          "single_character_tokens": 494,
+          "tokens": 1691,
+          "tokens_per_character": 0.25329538645895744,
+          "tokens_per_utf8_byte": 0.25329538645895744,
+          "unk_tokens": 0,
+          "utf8_bytes": 6676
+        },
+        "exodus/deterministic_fsm": {
+          "characters": 9850,
+          "characters_per_token": 3.2551222736285523,
+          "records": 12,
+          "single_character_token_fraction": 0.4087904824851289,
+          "single_character_tokens": 1237,
+          "tokens": 3026,
+          "tokens_per_character": 0.30720812182741114,
+          "tokens_per_utf8_byte": 0.30720812182741114,
+          "unk_tokens": 0,
+          "utf8_bytes": 9850
+        },
+        "exodus/finite_constraint": {
+          "characters": 7958,
+          "characters_per_token": 3.2166531932093774,
+          "records": 12,
+          "single_character_token_fraction": 0.4280517380759903,
+          "single_character_tokens": 1059,
+          "tokens": 2474,
+          "tokens_per_character": 0.31088213118874086,
+          "tokens_per_utf8_byte": 0.31088213118874086,
+          "unk_tokens": 0,
+          "utf8_bytes": 7958
+        },
+        "exodus/labelled_graph": {
+          "characters": 8903,
+          "characters_per_token": 3.229234675371781,
+          "records": 12,
+          "single_character_token_fraction": 0.4214726151614073,
+          "single_character_tokens": 1162,
+          "tokens": 2757,
+          "tokens_per_character": 0.30967089745029763,
+          "tokens_per_utf8_byte": 0.30967089745029763,
+          "unk_tokens": 0,
+          "utf8_bytes": 8903
+        },
+        "exodus/modular_chain": {
+          "characters": 7728,
+          "characters_per_token": 2.828696925329429,
+          "records": 12,
+          "single_character_token_fraction": 0.43484626647144947,
+          "single_character_tokens": 1188,
+          "tokens": 2732,
+          "tokens_per_character": 0.35351966873706003,
+          "tokens_per_utf8_byte": 0.35351966873706003,
+          "unk_tokens": 0,
+          "utf8_bytes": 7728
+        },
+        "exodus/typed_stack_machine": {
+          "characters": 10669,
+          "characters_per_token": 4.072137404580153,
+          "records": 12,
+          "single_character_token_fraction": 0.21755725190839695,
+          "single_character_tokens": 570,
+          "tokens": 2620,
+          "tokens_per_character": 0.24557128128221953,
+          "tokens_per_utf8_byte": 0.24557128128221953,
+          "unk_tokens": 0,
+          "utf8_bytes": 10669
+        },
+        "general_english": {
+          "characters": 198630,
+          "characters_per_token": 2.2287676305247923,
+          "records": 101,
+          "single_character_token_fraction": 0.5005890867472312,
+          "single_character_tokens": 44613,
+          "tokens": 89121,
+          "tokens_per_character": 0.44867844736444645,
+          "tokens_per_utf8_byte": 0.44867844736444645,
+          "unk_tokens": 0,
+          "utf8_bytes": 198630
+        },
+        "mathematics": {
+          "characters": 10438,
+          "characters_per_token": 3.442612137203166,
+          "records": 116,
+          "single_character_token_fraction": 0.25131926121372034,
+          "single_character_tokens": 762,
+          "tokens": 3032,
+          "tokens_per_character": 0.29047710289327455,
+          "tokens_per_utf8_byte": 0.2888719512195122,
+          "unk_tokens": 0,
+          "utf8_bytes": 10496
+        },
+        "tslc": {
+          "characters": 5219,
+          "characters_per_token": 3.779145546705286,
+          "records": 42,
+          "single_character_token_fraction": 0.2939898624185373,
+          "single_character_tokens": 406,
+          "tokens": 1381,
+          "tokens_per_character": 0.26461007855911095,
+          "tokens_per_utf8_byte": 0.26461007855911095,
+          "unk_tokens": 0,
+          "utf8_bytes": 5219
+        }
+      },
+      "lm_head_cost": [
+        {
+          "d_model": 128,
+          "embedding_or_tied_head_fp32_bytes": 2097152,
+          "embedding_or_tied_head_parameters": 524288,
+          "untied_lm_head_additional_fp32_bytes": 2097152,
+          "untied_lm_head_additional_parameters": 524288
+        },
+        {
+          "d_model": 256,
+          "embedding_or_tied_head_fp32_bytes": 4194304,
+          "embedding_or_tied_head_parameters": 1048576,
+          "untied_lm_head_additional_fp32_bytes": 4194304,
+          "untied_lm_head_additional_parameters": 1048576
+        },
+        {
+          "d_model": 384,
+          "embedding_or_tied_head_fp32_bytes": 6291456,
+          "embedding_or_tied_head_parameters": 1572864,
+          "untied_lm_head_additional_fp32_bytes": 6291456,
+          "untied_lm_head_additional_parameters": 1572864
+        }
+      ],
+      "observed_vocab_size": 4096,
+      "throughput_probe": {
+        "latencies_seconds": [
+          0.014618565997807309,
+          0.016124456000397913,
+          0.02243652200559154,
+          0.013956983995740302,
+          0.015303459003916942
+        ],
+        "latency_median_seconds": 0.015303459003916942,
+        "losses": [
+          7.881063461303711,
+          7.735251426696777,
+          7.621612548828125,
+          7.524807453155518,
+          7.432315349578857
+        ],
+        "model_parameters": {
+          "auxiliary": 0,
+          "shared": 869632,
+          "total": 869632
+        },
+        "ratio_to_4096": 1.0,
+        "tokens_per_second_median": 16728.244244289897,
+        "tokens_per_step": 256
+      },
+      "tokenizer_bytes": 250579,
+      "tokenizer_path": "artifacts/tokenizer_study/tokenizers/bpe_4096.json",
+      "tokenizer_sha256": "baf2443361c1904e6b9f5212385d6fec1f5f46a9ef7175b17b52b58f2aa7b1f7",
+      "training_seconds": 0.21240514899545815,
+      "vocab_size": 4096
+    },
+    {
+      "eval_fragmentation": {
+        "__all__": {
+          "characters": 285060,
+          "characters_per_token": 2.5454967585233867,
+          "records": 382,
+          "single_character_token_fraction": 0.46626364009786936,
+          "single_character_tokens": 52215,
+          "tokens": 111986,
+          "tokens_per_character": 0.392850627937978,
+          "tokens_per_utf8_byte": 0.3927707124769394,
+          "unk_tokens": 0,
+          "utf8_bytes": 285118
+        },
+        "code": {
+          "characters": 18989,
+          "characters_per_token": 3.9725941422594144,
+          "records": 51,
+          "single_character_token_fraction": 0.23891213389121338,
+          "single_character_tokens": 1142,
+          "tokens": 4780,
+          "tokens_per_character": 0.25172468271104326,
+          "tokens_per_utf8_byte": 0.25172468271104326,
+          "unk_tokens": 0,
+          "utf8_bytes": 18989
+        },
+        "exodus/boolean_dag": {
+          "characters": 6676,
+          "characters_per_token": 3.9549763033175354,
+          "records": 12,
+          "single_character_token_fraction": 0.29265402843601895,
+          "single_character_tokens": 494,
+          "tokens": 1688,
+          "tokens_per_character": 0.25284601557819053,
+          "tokens_per_utf8_byte": 0.25284601557819053,
+          "unk_tokens": 0,
+          "utf8_bytes": 6676
+        },
+        "exodus/deterministic_fsm": {
+          "characters": 9850,
+          "characters_per_token": 3.2551222736285523,
+          "records": 12,
+          "single_character_token_fraction": 0.4087904824851289,
+          "single_character_tokens": 1237,
+          "tokens": 3026,
+          "tokens_per_character": 0.30720812182741114,
+          "tokens_per_utf8_byte": 0.30720812182741114,
+          "unk_tokens": 0,
+          "utf8_bytes": 9850
+        },
+        "exodus/finite_constraint": {
+          "characters": 7958,
+          "characters_per_token": 3.2166531932093774,
+          "records": 12,
+          "single_character_token_fraction": 0.4280517380759903,
+          "single_character_tokens": 1059,
+          "tokens": 2474,
+          "tokens_per_character": 0.31088213118874086,
+          "tokens_per_utf8_byte": 0.31088213118874086,
+          "unk_tokens": 0,
+          "utf8_bytes": 7958
+        },
+        "exodus/labelled_graph": {
+          "characters": 8903,
+          "characters_per_token": 3.229234675371781,
+          "records": 12,
+          "single_character_token_fraction": 0.4214726151614073,
+          "single_character_tokens": 1162,
+          "tokens": 2757,
+          "tokens_per_character": 0.30967089745029763,
+          "tokens_per_utf8_byte": 0.30967089745029763,
+          "unk_tokens": 0,
+          "utf8_bytes": 8903
+        },
+        "exodus/modular_chain": {
+          "characters": 7728,
+          "characters_per_token": 2.828696925329429,
+          "records": 12,
+          "single_character_token_fraction": 0.43484626647144947,
+          "single_character_tokens": 1188,
+          "tokens": 2732,
+          "tokens_per_character": 0.35351966873706003,
+          "tokens_per_utf8_byte": 0.35351966873706003,
+          "unk_tokens": 0,
+          "utf8_bytes": 7728
+        },
+        "exodus/typed_stack_machine": {
+          "characters": 10669,
+          "characters_per_token": 4.072137404580153,
+          "records": 12,
+          "single_character_token_fraction": 0.21755725190839695,
+          "single_character_tokens": 570,
+          "tokens": 2620,
+          "tokens_per_character": 0.24557128128221953,
+          "tokens_per_utf8_byte": 0.24557128128221953,
+          "unk_tokens": 0,
+          "utf8_bytes": 10669
+        },
+        "general_english": {
+          "characters": 198630,
+          "characters_per_token": 2.2698496137496,
+          "records": 101,
+          "single_character_token_fraction": 0.505085249348631,
+          "single_character_tokens": 44199,
+          "tokens": 87508,
+          "tokens_per_character": 0.44055782107435937,
+          "tokens_per_utf8_byte": 0.44055782107435937,
+          "unk_tokens": 0,
+          "utf8_bytes": 198630
+        },
+        "mathematics": {
+          "characters": 10438,
+          "characters_per_token": 3.456291390728477,
+          "records": 116,
+          "single_character_token_fraction": 0.2509933774834437,
+          "single_character_tokens": 758,
+          "tokens": 3020,
+          "tokens_per_character": 0.28932745736731175,
+          "tokens_per_utf8_byte": 0.28772865853658536,
+          "unk_tokens": 0,
+          "utf8_bytes": 10496
+        },
+        "tslc": {
+          "characters": 5219,
+          "characters_per_token": 3.779145546705286,
+          "records": 42,
+          "single_character_token_fraction": 0.2939898624185373,
+          "single_character_tokens": 406,
+          "tokens": 1381,
+          "tokens_per_character": 0.26461007855911095,
+          "tokens_per_utf8_byte": 0.26461007855911095,
+          "unk_tokens": 0,
+          "utf8_bytes": 5219
+        }
+      },
+      "lm_head_cost": [
+        {
+          "d_model": 128,
+          "embedding_or_tied_head_fp32_bytes": 4194304,
+          "embedding_or_tied_head_parameters": 1048576,
+          "untied_lm_head_additional_fp32_bytes": 4194304,
+          "untied_lm_head_additional_parameters": 1048576
+        },
+        {
+          "d_model": 256,
+          "embedding_or_tied_head_fp32_bytes": 8388608,
+          "embedding_or_tied_head_parameters": 2097152,
+          "untied_lm_head_additional_fp32_bytes": 8388608,
+          "untied_lm_head_additional_parameters": 2097152
+        },
+        {
+          "d_model": 384,
+          "embedding_or_tied_head_fp32_bytes": 12582912,
+          "embedding_or_tied_head_parameters": 3145728,
+          "untied_lm_head_additional_fp32_bytes": 12582912,
+          "untied_lm_head_additional_parameters": 3145728
+        }
+      ],
+      "observed_vocab_size": 8192,
+      "throughput_probe": {
+        "latencies_seconds": [
+          0.021017303995904513,
+          0.020810178000829183,
+          0.02099324199662078,
+          0.021580341999651864,
+          0.02138273199670948
+        ],
+        "latency_median_seconds": 0.021017303995904513,
+        "losses": [
+          8.49045181274414,
+          8.349392890930176,
+          8.236940383911133,
+          8.139571189880371,
+          8.04870891571045
+        ],
+        "model_parameters": {
+          "auxiliary": 0,
+          "shared": 1393920,
+          "total": 1393920
+        },
+        "ratio_to_4096": 0.7281361589906591,
+        "tokens_per_second_median": 12180.439510694847,
+        "tokens_per_step": 256
+      },
+      "tokenizer_bytes": 515139,
+      "tokenizer_path": "artifacts/tokenizer_study/tokenizers/bpe_8192.json",
+      "tokenizer_sha256": "0fdaa22ed80ff3288c3f9cfe73b677680e2ad92645cf40db78179d3d69f8e9bf",
+      "training_seconds": 0.2419191619992489,
+      "vocab_size": 8192
+    },
+    {
+      "eval_fragmentation": {
+        "__all__": {
+          "characters": 285060,
+          "characters_per_token": 2.560403829917186,
+          "records": 382,
+          "single_character_token_fraction": 0.4684912066394812,
+          "single_character_tokens": 52159,
+          "tokens": 111334,
+          "tokens_per_character": 0.39056339016347436,
+          "tokens_per_utf8_byte": 0.390483939982744,
+          "unk_tokens": 0,
+          "utf8_bytes": 285118
+        },
+        "code": {
+          "characters": 18989,
+          "characters_per_token": 3.9725941422594144,
+          "records": 51,
+          "single_character_token_fraction": 0.23891213389121338,
+          "single_character_tokens": 1142,
+          "tokens": 4780,
+          "tokens_per_character": 0.25172468271104326,
+          "tokens_per_utf8_byte": 0.25172468271104326,
+          "unk_tokens": 0,
+          "utf8_bytes": 18989
+        },
+        "exodus/boolean_dag": {
+          "characters": 6676,
+          "characters_per_token": 3.9549763033175354,
+          "records": 12,
+          "single_character_token_fraction": 0.29265402843601895,
+          "single_character_tokens": 494,
+          "tokens": 1688,
+          "tokens_per_character": 0.25284601557819053,
+          "tokens_per_utf8_byte": 0.25284601557819053,
+          "unk_tokens": 0,
+          "utf8_bytes": 6676
+        },
+        "exodus/deterministic_fsm": {
+          "characters": 9850,
+          "characters_per_token": 3.2551222736285523,
+          "records": 12,
+          "single_character_token_fraction": 0.4087904824851289,
+          "single_character_tokens": 1237,
+          "tokens": 3026,
+          "tokens_per_character": 0.30720812182741114,
+          "tokens_per_utf8_byte": 0.30720812182741114,
+          "unk_tokens": 0,
+          "utf8_bytes": 9850
+        },
+        "exodus/finite_constraint": {
+          "characters": 7958,
+          "characters_per_token": 3.2166531932093774,
+          "records": 12,
+          "single_character_token_fraction": 0.4280517380759903,
+          "single_character_tokens": 1059,
+          "tokens": 2474,
+          "tokens_per_character": 0.31088213118874086,
+          "tokens_per_utf8_byte": 0.31088213118874086,
+          "unk_tokens": 0,
+          "utf8_bytes": 7958
+        },
+        "exodus/labelled_graph": {
+          "characters": 8903,
+          "characters_per_token": 3.229234675371781,
+          "records": 12,
+          "single_character_token_fraction": 0.4214726151614073,
+          "single_character_tokens": 1162,
+          "tokens": 2757,
+          "tokens_per_character": 0.30967089745029763,
+          "tokens_per_utf8_byte": 0.30967089745029763,
+          "unk_tokens": 0,
+          "utf8_bytes": 8903
+        },
+        "exodus/modular_chain": {
+          "characters": 7728,
+          "characters_per_token": 2.828696925329429,
+          "records": 12,
+          "single_character_token_fraction": 0.43484626647144947,
+          "single_character_tokens": 1188,
+          "tokens": 2732,
+          "tokens_per_character": 0.35351966873706003,
+          "tokens_per_utf8_byte": 0.35351966873706003,
+          "unk_tokens": 0,
+          "utf8_bytes": 7728
+        },
+        "exodus/typed_stack_machine": {
+          "characters": 10669,
+          "characters_per_token": 4.072137404580153,
+          "records": 12,
+          "single_character_token_fraction": 0.21755725190839695,
+          "single_character_tokens": 570,
+          "tokens": 2620,
+          "tokens_per_character": 0.24557128128221953,
+          "tokens_per_utf8_byte": 0.24557128128221953,
+          "unk_tokens": 0,
+          "utf8_bytes": 10669
+        },
+        "general_english": {
+          "characters": 198630,
+          "characters_per_token": 2.286888643271622,
+          "records": 101,
+          "single_character_token_fraction": 0.5082320162107397,
+          "single_character_tokens": 44143,
+          "tokens": 86856,
+          "tokens_per_character": 0.4372753360519559,
+          "tokens_per_utf8_byte": 0.4372753360519559,
+          "unk_tokens": 0,
+          "utf8_bytes": 198630
+        },
+        "mathematics": {
+          "characters": 10438,
+          "characters_per_token": 3.456291390728477,
+          "records": 116,
+          "single_character_token_fraction": 0.2509933774834437,
+          "single_character_tokens": 758,
+          "tokens": 3020,
+          "tokens_per_character": 0.28932745736731175,
+          "tokens_per_utf8_byte": 0.28772865853658536,
+          "unk_tokens": 0,
+          "utf8_bytes": 10496
+        },
+        "tslc": {
+          "characters": 5219,
+          "characters_per_token": 3.779145546705286,
+          "records": 42,
+          "single_character_token_fraction": 0.2939898624185373,
+          "single_character_tokens": 406,
+          "tokens": 1381,
+          "tokens_per_character": 0.26461007855911095,
+          "tokens_per_utf8_byte": 0.26461007855911095,
+          "unk_tokens": 0,
+          "utf8_bytes": 5219
+        }
+      },
+      "lm_head_cost": [
+        {
+          "d_model": 128,
+          "embedding_or_tied_head_fp32_bytes": 8388608,
+          "embedding_or_tied_head_parameters": 2097152,
+          "untied_lm_head_additional_fp32_bytes": 8388608,
+          "untied_lm_head_additional_parameters": 2097152
+        },
+        {
+          "d_model": 256,
+          "embedding_or_tied_head_fp32_bytes": 16777216,
+          "embedding_or_tied_head_parameters": 4194304,
+          "untied_lm_head_additional_fp32_bytes": 16777216,
+          "untied_lm_head_additional_parameters": 4194304
+        },
+        {
+          "d_model": 384,
+          "embedding_or_tied_head_fp32_bytes": 25165824,
+          "embedding_or_tied_head_parameters": 6291456,
+          "untied_lm_head_additional_fp32_bytes": 25165824,
+          "untied_lm_head_additional_parameters": 6291456
+        }
+      ],
+      "observed_vocab_size": 16384,
+      "throughput_probe": {
+        "latencies_seconds": [
+          0.039409832999808714,
+          0.03833121900970582,
+          0.03919106199464295,
+          0.038569819007534534,
+          0.03810505000001285
+        ],
+        "latency_median_seconds": 0.038569819007534534,
+        "losses": [
+          9.223484992980957,
+          9.07316780090332,
+          8.953797340393066,
+          8.851868629455566,
+          8.75698471069336
+        ],
+        "model_parameters": {
+          "auxiliary": 0,
+          "shared": 2442496,
+          "total": 2442496
+        },
+        "ratio_to_4096": 0.3967729016547224,
+        "tokens_per_second_median": 6637.3140083958115,
+        "tokens_per_step": 256
+      },
+      "tokenizer_bytes": 1064567,
+      "tokenizer_path": "artifacts/tokenizer_study/tokenizers/bpe_16384.json",
+      "tokenizer_sha256": "a1de82454950549c340fed03bd9c1eda194d984fcb8016572abb23121fbd745e",
+      "training_seconds": 0.2852834790101042,
+      "vocab_size": 16384
+    }
+  ],
+  "caveats": [
+    "The compact sample is descriptive and deliberately not a natural-corpus proxy.",
+    "All fixture records are generated; no natural-language capability claim follows.",
+    "Throughput is a five-step local probe, not the backend shootout."
+  ],
+  "config": {
+    "lock_path": "configs/tokenizer_study_v1.sha256",
+    "lock_sha256": "4fc0e2d70cb401f2056e14e84d37109d0c393fbba116c158a460fa854354a4d7",
+    "path": "configs/tokenizer_study_v1.json",
+    "sha256": "cbe49512e09ca53afaeee877dda2f4b4adfc7afd0e17739cd13f6057584c66a7"
+  },
+  "exodus": {
+    "clean_read_only_snapshot": true,
+    "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+    "repository": "BoggersTheFish/ts-exodus",
+    "tag": "exodus-phase3-orbit-observer-v1",
+    "task_file": "runs/phase3-orbit-campaign-v1/tasks.jsonl",
+    "task_file_sha256": "c4da89c5e0c79d7ebad3e398f3cea1257d409a89a3c4d73dadf55497d29f7c89"
+  },
+  "manifest": {
+    "manifest_id": "b5cae7af5731dde26bb885e2483f4616b7b2642e25b797384373344a0ae23a4e",
+    "path": "data/manifests/tokenizer_sample_v1.json",
+    "sha256": "9af5a30dbcb1f9efca16b20ac5c898f37d58ef771ba314546f85fbb35d5af62a"
+  },
+  "observed_at_utc": "2026-07-20T21:08:04+00:00",
+  "sample": {
+    "bytes": 2463818,
+    "path": "data/tokenizer_sample/tokenizer_sample_v1.jsonl",
+    "records": 1920,
+    "semantic_families": {
+      "code": 256,
+      "exodus/boolean_dag": 64,
+      "exodus/deterministic_fsm": 64,
+      "exodus/finite_constraint": 64,
+      "exodus/labelled_graph": 64,
+      "exodus/modular_chain": 64,
+      "exodus/typed_stack_machine": 64,
+      "general_english": 512,
+      "mathematics": 512,
+      "tslc": 256
+    },
+    "sha256": "cb5da16d709a59604af525dabfbb60095af77b51f8a2ca10e50cec7a7e3012ba",
+    "splits": {
+      "eval": 382,
+      "train": 1538
+    }
+  },
+  "schema_version": "tslm.tokenizer_study_results.v1",
+  "split": {
+    "eval_records": 382,
+    "leakage_groups": 1248,
+    "train_records": 1538
+  },
+  "tokenizer_provenance": {
+    "decoder": "ByteLevel",
+    "initial_alphabet": "ByteLevel.alphabet",
+    "library": "tokenizers",
+    "library_version": "0.22.2",
+    "min_frequency": 1,
+    "model": "BPE",
+    "normalizer": "NFC",
+    "pre_tokenizer": "ByteLevel(add_prefix_space=false,use_regex=true)",
+    "special_tokens": [
+      "[PAD]",
+      "[UNK]",
+      "[BOS]",
+      "[EOS]",
+      "[SEP]"
+    ],
+    "training_split_only": true,
+    "unk_token": "[UNK]"
+  }
+}

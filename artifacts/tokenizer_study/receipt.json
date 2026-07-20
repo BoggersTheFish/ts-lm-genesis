@@ -1,0 +1,109 @@
+{
+  "deterministic": {
+    "caveats": [
+      "The compact sample is descriptive and deliberately not a natural-corpus proxy.",
+      "All fixture records are generated; no natural-language capability claim follows.",
+      "Throughput is a five-step local probe, not the backend shootout."
+    ],
+    "command": "scripts/build_tokenizer_sample.py --config configs/tokenizer_study_v1.json --exodus-root /tmp/tslm-genesis-audit.oZxSiC/ts-exodus --sample-output data/tokenizer_sample/tokenizer_sample_v1.jsonl --manifest-output data/manifests/tokenizer_sample_v1.json --artifacts-dir artifacts/tokenizer_study",
+    "configs": [
+      {
+        "lock_path": "configs/tokenizer_study_v1.sha256",
+        "lock_sha256": "4fc0e2d70cb401f2056e14e84d37109d0c393fbba116c158a460fa854354a4d7",
+        "path": "configs/tokenizer_study_v1.json",
+        "sha256": "cbe49512e09ca53afaeee877dda2f4b4adfc7afd0e17739cd13f6057584c66a7"
+      }
+    ],
+    "inputs": [
+      {
+        "clean_read_only_snapshot": true,
+        "commit": "8c8770dfedab4767fc3145ccf37d212ba969d0ac",
+        "repository": "BoggersTheFish/ts-exodus",
+        "tag": "exodus-phase3-orbit-observer-v1",
+        "task_file": "runs/phase3-orbit-campaign-v1/tasks.jsonl",
+        "task_file_sha256": "c4da89c5e0c79d7ebad3e398f3cea1257d409a89a3c4d73dadf55497d29f7c89"
+      }
+    ],
+    "metrics": {
+      "candidate_vocab_sizes": [
+        4096,
+        8192,
+        16384
+      ],
+      "eval_records": 382,
+      "records": 1920,
+      "train_records": 1538
+    },
+    "outputs": [
+      {
+        "bytes": 23166,
+        "path": "artifacts/tokenizer_study/results.json",
+        "sha256": "07b8e35c9669db926a6a1dd45ce6503989cc724c04642ba286f01b0da7631270"
+      },
+      {
+        "bytes": 1064567,
+        "path": "artifacts/tokenizer_study/tokenizers/bpe_16384.json",
+        "sha256": "a1de82454950549c340fed03bd9c1eda194d984fcb8016572abb23121fbd745e"
+      },
+      {
+        "bytes": 250579,
+        "path": "artifacts/tokenizer_study/tokenizers/bpe_4096.json",
+        "sha256": "baf2443361c1904e6b9f5212385d6fec1f5f46a9ef7175b17b52b58f2aa7b1f7"
+      },
+      {
+        "bytes": 515139,
+        "path": "artifacts/tokenizer_study/tokenizers/bpe_8192.json",
+        "sha256": "0fdaa22ed80ff3288c3f9cfe73b677680e2ad92645cf40db78179d3d69f8e9bf"
+      },
+      {
+        "bytes": 3270,
+        "path": "data/manifests/tokenizer_sample_v1.json",
+        "sha256": "9af5a30dbcb1f9efca16b20ac5c898f37d58ef771ba314546f85fbb35d5af62a"
+      },
+      {
+        "bytes": 2463818,
+        "path": "data/tokenizer_sample/tokenizer_sample_v1.jsonl",
+        "sha256": "cb5da16d709a59604af525dabfbb60095af77b51f8a2ca10e50cec7a7e3012ba"
+      }
+    ],
+    "receipt_type": "tokenizer_study",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 20260720
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "main",
+      "commit": "972fc6dea1dc6f253605dcbbda62ce093ebd4825",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/tokenizer_study/receipt.json",
+        "?? artifacts/tokenizer_study/results.json",
+        "?? artifacts/tokenizer_study/tokenizers/bpe_16384.json",
+        "?? artifacts/tokenizer_study/tokenizers/bpe_4096.json",
+        "?? artifacts/tokenizer_study/tokenizers/bpe_8192.json",
+        "?? data/manifests/tokenizer_sample_v1.json",
+        "?? data/tokenizer_sample/tokenizer_sample_v1.jsonl"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-20T21:08:04+00:00"
+  },
+  "receipt_id": "347d2f1b5c7c6858944ad58a485af7d1ff8eda71833224312ed6cc96364a8573",
+  "schema_version": "tslm.receipt.v1"
+}

@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "bytes": 2463818,
+      "path": "data/tokenizer_sample/tokenizer_sample_v1.jsonl",
+      "records": 1920,
+      "semantic_families": {
+        "code": 256,
+        "exodus/boolean_dag": 64,
+        "exodus/deterministic_fsm": 64,
+        "exodus/finite_constraint": 64,
+        "exodus/labelled_graph": 64,
+        "exodus/modular_chain": 64,
+        "exodus/typed_stack_machine": 64,
+        "general_english": 512,
+        "mathematics": 512,
+        "tslc": 256
+      },
+      "sha256": "cb5da16d709a59604af525dabfbb60095af77b51f8a2ca10e50cec7a7e3012ba",
+      "splits": {
+        "eval": 382,
+        "train": 1538
+      }
+    }
+  ],
+  "manifest_id": "b5cae7af5731dde26bb885e2483f4616b7b2642e25b797384373344a0ae23a4e",
+  "schema_version": "tslm.data_manifest.v1",
+  "sources": [
+    {
+      "generated_or_natural": "generated",
+      "hash": "per-record SHA-256 in JSONL",
+      "leakage_group": "record ID",
+      "licence": "CC0-1.0 (data/tokenizer_sample/LICENSE.md)",
+      "orbit_group": null,
+      "semantic_family": "general_english",
+      "source": "TS-LM Genesis deterministic English fixture generator v1",
+      "train_eval_split": "SHA-256 leakage-group partition from frozen config",
+      "verifier": null
+    },
+    {
+      "generated_or_natural": "generated",
+      "hash": "per-record SHA-256 in JSONL",
+      "leakage_group": "record ID",
+      "licence": "CC0-1.0 (data/tokenizer_sample/LICENSE.md)",
+      "orbit_group": null,
+      "semantic_family": "code",
+      "source": "TS-LM Genesis deterministic Python fixture generator v1",
+      "train_eval_split": "SHA-256 leakage-group partition from frozen config",
+      "verifier": "python_ast.parse"
+    },
+    {
+      "generated_or_natural": "generated",
+      "hash": "per-record SHA-256 in JSONL",
+      "leakage_group": "math semantic task ID",
+      "licence": "CC0-1.0 (data/tokenizer_sample/LICENSE.md)",
+      "orbit_group": "math semantic task ID",
+      "semantic_family": "mathematics",
+      "source": "TS-LM Genesis verified modular-arithmetic generator v1",
+      "train_eval_split": "paired forms grouped before split",
+      "verifier": "python_integer_arithmetic_v1"
+    },
+    {
+      "generated_or_natural": "generated",
+      "hash": "per-record SHA-256 in JSONL",
+      "leakage_group": "fixture world ID",
+      "licence": "CC0-1.0 (new fixture text; interface provenance recorded)",
+      "orbit_group": "fixture world ID",
+      "semantic_family": "tslc",
+      "source": "Genesis TSLC-interface fixture generator v1",
+      "train_eval_split": "paired forms grouped before split",
+      "verifier": "tslc_fixture_exact_entailment_v1"
+    },
+    {
+      "generated_or_natural": "generated",
+      "hash": "c4da89c5e0c79d7ebad3e398f3cea1257d409a89a3c4d73dadf55497d29f7c89",
+      "leakage_group": "semantic_task_id",
+      "licence": "NOASSERTION (no licence file found at pinned EXODUS commit)",
+      "orbit_group": "semantic_task_id",
+      "semantic_family": "exodus/*",
+      "source": "BoggersTheFish/ts-exodus@8c8770dfedab4767fc3145ccf37d212ba969d0ac:runs/phase3-orbit-campaign-v1/tasks.jsonl",
+      "train_eval_split": "all surface forms grouped by semantic_task_id",
+      "verifier": "exodus.orbit.tasks.evaluate_task"
+    }
+  ]
+}
