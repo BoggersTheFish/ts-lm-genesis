@@ -280,8 +280,33 @@ def exodus_records(
         records: list[DataRecord] = []
         for family in FAMILIES:
             family_tasks = by_family[family]
-            indices = [round(index * (len(family_tasks) - 1) / (count - 1)) for index in range(count)]
-            for task in (family_tasks[index] for index in indices):
+            # Choose a fixed train/eval composition per family so the compact
+            # descriptive evaluation cannot accidentally omit a family.
+            eval_count = max(1, round(count / int(config["sample"]["eval_modulus"])))
+            pools = {
+                split: [
+                    task
+                    for task in family_tasks
+                    if split_for(task.task_id, config) == split
+                ]
+                for split in ("train", "eval")
+            }
+
+            def spread(pool: list[Any], wanted: int) -> list[Any]:
+                if len(pool) < wanted:
+                    raise RuntimeError(f"Not enough {family} tasks for the frozen split")
+                if wanted == 1:
+                    return [pool[len(pool) // 2]]
+                return [
+                    pool[round(index * (len(pool) - 1) / (wanted - 1))]
+                    for index in range(wanted)
+                ]
+
+            selected = [
+                *spread(pools["train"], count - eval_count),
+                *spread(pools["eval"], eval_count),
+            ]
+            for task in selected:
                 for slot in config["sample"]["exodus_orbit_slots"]:
                     plan = build_surface_plan(task, slot, intervention="full")
                     prompt = render_task(task, plan)
