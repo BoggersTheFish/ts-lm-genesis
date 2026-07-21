@@ -1,0 +1,10 @@
+{
+  "bytes": 60714550,
+  "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_23/A_next_token_only/step_024576.pt",
+  "reason": "trajectory",
+  "save_seconds": 0.6133743279788177,
+  "sha256": "a9c25ec96cf34e557353a3677e04d3d3299a429d91b13dcd44fa1805d1e0757b",
+  "state_sha256": "73fa63ebbe2958ac59cfc6d5e66fb060ea33af7aa9b95e083521251d6736d6d1",
+  "step": 24576,
+  "tokens": 12582912
+}

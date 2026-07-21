@@ -1,0 +1,10 @@
+{
+  "bytes": 60731526,
+  "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_23/B_verifier_grounded_semantic_orbit/step_004096.pt",
+  "reason": "trajectory",
+  "save_seconds": 0.5824592830031179,
+  "sha256": "cbeb832ecf2883f9c6c4aa9980df24d48c3c61bd6b1778582b2f186e5c732183",
+  "state_sha256": "56056c5b1303964b3d48d2d65d5a955ac63caba339ddbab602e9fe463c028908",
+  "step": 4096,
+  "tokens": 2097152
+}

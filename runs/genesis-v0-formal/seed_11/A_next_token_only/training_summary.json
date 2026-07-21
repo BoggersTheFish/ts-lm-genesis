@@ -1,0 +1,260 @@
+{
+  "arm": "A_next_token_only",
+  "claim_boundary": "Training evidence only; evaluation determines the scientific result.",
+  "config_path": "configs/genesis_v0_formal_baseline_v1.json",
+  "config_sha256": "984066850d35f24548aef3f68cc39b3608b20c823e3f9f06c3c1e212df998670",
+  "corpus_manifest_sha256": "ef4d5f45995d5a999e12bb558439ed26adac25a7a29487caa5d889338cfc49fb",
+  "data_order": {
+    "domain_cycle": [
+      "general_english_natural",
+      "code",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "tslc",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "code",
+      "general_english_natural",
+      "mathematics",
+      "general_english_natural",
+      "exodus_orbit_worlds",
+      "tslc",
+      "general_english_natural",
+      "code",
+      "mathematics",
+      "exodus_orbit_worlds"
+    ],
+    "domain_steps": {
+      "code": 7373,
+      "exodus_orbit_worlds": 9830,
+      "general_english_natural": 19662,
+      "mathematics": 7372,
+      "tslc": 4915
+    },
+    "sampler": "stateless_sha256_seeded_domain_epoch_permutation_v1",
+    "schema_version": "tslm.data_order.v1",
+    "seed": 11,
+    "steps": 49152,
+    "tokens": 25165824,
+    "tokens_per_step": 512,
+    "unit_index_sequence_sha256": "990289cdd406bfb9c17432adbe65988a7bb62df40c9dcd9bc557d8fdde6f2786"
+  },
+  "determinism": {
+    "deterministic_algorithms": true,
+    "seed": 11,
+    "torch_interop_threads": 1,
+    "torch_threads": 4
+  },
+  "exact_resume_probe": {
+    "checkpoint": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_012288.pt",
+    "checkpoint_sha256": "fb4684c32caaf54c89cfe187f829e70c3e13d0096c2c89a41063d5e7dffb5fa5",
+    "exact_state_sha256": "9a18d7584527ac6a497f1187f558674952155c547628c62d174f09d1f5b05b33",
+    "learning_rate": 0.00026511712293980855,
+    "metrics_exact": true,
+    "passed": true,
+    "probed_next_step": 12289,
+    "unit": {
+      "domain": "general_english_natural",
+      "record_indices": [
+        5296,
+        5297
+      ],
+      "unit_index": 9
+    }
+  },
+  "final_checkpoint": {
+    "bytes": 60714742,
+    "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_049152.pt",
+    "reason": "primary_final",
+    "save_seconds": 0.6288467139820568,
+    "sha256": "c84dd26282d590d7c9aa091a99f7b694711c2c75a6336a8cbd421126184569d0",
+    "state_sha256": "85ed5068ded8a761ea512abbb3ebd558f61b2478a6c6f91a5c36c60bf8fb514c",
+    "step": 49152,
+    "tokens": 25165824
+  },
+  "final_state_sha256": "85ed5068ded8a761ea512abbb3ebd558f61b2478a6c6f91a5c36c60bf8fb514c",
+  "final_validation": {
+    "domain_steps": {
+      "code": 6,
+      "exodus_orbit_worlds": 8,
+      "general_english_natural": 16,
+      "mathematics": 6,
+      "tslc": 4
+    },
+    "next_token_accuracy": 0.65869140625,
+    "next_token_loss": 1.9848626727238297,
+    "steps": 40,
+    "tokens": 20480
+  },
+  "formal_id": "genesis-v0-objective-trial-v1",
+  "full_initialization_sha256": "13d70b1696ed0baeaa77dfecf4bea478c073215a4c84ada8430bbd4d6d199524",
+  "initial_validation": {
+    "domain_steps": {
+      "code": 6,
+      "exodus_orbit_worlds": 8,
+      "general_english_natural": 16,
+      "mathematics": 6,
+      "tslc": 4
+    },
+    "next_token_accuracy": 0.001708984375,
+    "next_token_loss": 8.340466713905334,
+    "steps": 40,
+    "tokens": 20480
+  },
+  "parameters": {
+    "auxiliary": 0,
+    "shared": 5052928,
+    "total": 5052928
+  },
+  "primary_checkpoint_policy": "final_step_49152_only",
+  "resume_events": [
+    {
+      "checkpoint": {
+        "bytes": 60715410,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/recovery_latest.pt",
+        "reason": "rolling_recovery",
+        "save_seconds": 0.6086184890009463,
+        "sha256": "ba9235dee704aab700a98ee80e3c0e263244f9cbf34dbeb7daac1e27bf3f1f18",
+        "state_sha256": "7888cbe14277fe22a0370ba48cd878d04cc4a6c6c9b19452a72298623aad520c",
+        "step": 1024,
+        "tokens": 524288
+      },
+      "duplicate_logged_steps": 0,
+      "loaded_state_sha256": "7888cbe14277fe22a0370ba48cd878d04cc4a6c6c9b19452a72298623aad520c",
+      "next_step": 1024,
+      "resumed_at_utc": "2026-07-21T00:01:00+00:00"
+    },
+    {
+      "checkpoint": {
+        "bytes": 60714742,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_004096.pt",
+        "reason": "trajectory",
+        "save_seconds": 0.5664897419919726,
+        "sha256": "5ebf3a6c593c239e64ebb7764b1b04091e2f7e12ecfc7f3b3ec1a04073b4f598",
+        "state_sha256": "b58e553a6f8618d344a5bdb90d329d68f5364f23bc4d931e20e495580d4d5925",
+        "step": 4096,
+        "tokens": 2097152
+      },
+      "duplicate_logged_steps": 0,
+      "loaded_state_sha256": "b58e553a6f8618d344a5bdb90d329d68f5364f23bc4d931e20e495580d4d5925",
+      "next_step": 4096,
+      "resumed_at_utc": "2026-07-21T00:10:32+00:00"
+    }
+  ],
+  "rolling_recovery_checkpoint": {
+    "bytes": 60715602,
+    "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/recovery_latest.pt",
+    "reason": "rolling_recovery",
+    "save_seconds": 0.6349676290119532,
+    "sha256": "7dc90c4787a1adfa3e1a2e625eae7712485628f555cba6eb200e15a40c44fad1",
+    "state_sha256": "fbbb74fd7100bdaad14d877214404f673943582043895398c0002d486ff495da",
+    "step": 48128,
+    "tokens": 24641536
+  },
+  "run_id": "genesis-v0-formal-v1-A-seed11",
+  "run_manifest_sha256": "c274b00851706b64a598cc9cacca4898777f5ededfe2ddee3a2d97f62292d22d",
+  "schema_version": "tslm.genesis_v0_formal_training_arm.v1",
+  "seed": 11,
+  "shared_initialization_sha256": "72a9110ae7a952e27fc99faa668a96fe9d567bed99318a015f0c1d5a320553cb",
+  "tokenizer_sha256": "dad54e1748fc8e13ed6b76ea3dc17c62f6f746d75ce2369ac0c3212f737b682e",
+  "training": {
+    "completed_at_utc": "2026-07-21T02:16:01+00:00",
+    "compute_tokens_per_second": 3096.061068631107,
+    "gradient_norms": {
+      "gradient_norm_before_clip": {
+        "maximum": 47.391048431396484,
+        "mean": 2.260270598522766,
+        "minimum": 0.30590078234672546,
+        "positive_steps": 49152
+      }
+    },
+    "maximum_instant_tokens_per_second": 3299.529503296952,
+    "mean_losses": {
+      "decomposition": 0.0015251918019100197,
+      "next_token": 2.1008284043992567,
+      "orbit": 0.003687401897644641,
+      "tension": 0.0,
+      "total": 2.1008284043992567,
+      "verifier": 0.0
+    },
+    "minimum_instant_tokens_per_second": 1220.2632191032385,
+    "nan_or_nonfinite_observed": false,
+    "peak_host_rss_bytes": 788488192,
+    "raw_metrics_path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_metrics.jsonl",
+    "raw_metrics_sha256": "d20f8b3ac94634a6ac103750aa75e824d73561895f5b0229ca493f843cece441",
+    "sampled_metrics_path": "runs/genesis-v0-formal/seed_11/A_next_token_only/sampled_metrics.jsonl",
+    "sampled_metrics_sha256": "6248c417fc8e89d19088e99c16f71d7f1cdfb803152ca3c2d1ce9cf765e27cc3",
+    "started_at_utc": "2026-07-20T23:54:40+00:00",
+    "step_compute_seconds": 8128.3357925258315,
+    "steps": 49152,
+    "tokens": 25165824,
+    "wall_seconds": 8265.155001527964,
+    "wall_tokens_per_second": 3044.8096854018636
+  },
+  "trajectory_checkpoints": [
+    {
+      "bytes": 20246969,
+      "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_000000.pt",
+      "reason": "initialization",
+      "save_seconds": 0.20531084800313693,
+      "sha256": "319d2be394c73a4c4b3e87fd6ca6330dbc77db9f8b0e44dc6d4c156f28013e06",
+      "state_sha256": "1da8e718fc53b9d2b093ab7eedf17dd6c82d79a9a154c51ace0b185d69dbe590",
+      "step": 0,
+      "tokens": 0
+    },
+    {
+      "bytes": 60714742,
+      "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_004096.pt",
+      "reason": "trajectory",
+      "save_seconds": 0.5664897419919726,
+      "sha256": "5ebf3a6c593c239e64ebb7764b1b04091e2f7e12ecfc7f3b3ec1a04073b4f598",
+      "state_sha256": "b58e553a6f8618d344a5bdb90d329d68f5364f23bc4d931e20e495580d4d5925",
+      "step": 4096,
+      "tokens": 2097152
+    },
+    {
+      "bytes": 60714742,
+      "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_012288.pt",
+      "reason": "trajectory",
+      "save_seconds": 0.5802348229917698,
+      "sha256": "fb4684c32caaf54c89cfe187f829e70c3e13d0096c2c89a41063d5e7dffb5fa5",
+      "state_sha256": "dbffdbb608f68095e417c971270584fe56aa60c380027e818641296115d66ae1",
+      "step": 12288,
+      "tokens": 6291456
+    },
+    {
+      "bytes": 60714742,
+      "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_024576.pt",
+      "reason": "trajectory",
+      "save_seconds": 0.6027046069939388,
+      "sha256": "ce3635bcc895f78b63fb0a2cc9a947d38b60ed4e5885443d50a5f136b32beb34",
+      "state_sha256": "2632ba554f1bb8efff50c6cd98f87cfa30e8be2d93a23d5840fad722de6a9e46",
+      "step": 24576,
+      "tokens": 12582912
+    },
+    {
+      "bytes": 60714742,
+      "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_036864.pt",
+      "reason": "trajectory",
+      "save_seconds": 0.632479528998374,
+      "sha256": "d311a19124cd8369628339ffed0ff4fd5a711cf9015b00004f88af97da5d9573",
+      "state_sha256": "04a8aff371c62187cba338dd3e1047f3847125685d6978728099f4a45e7e6de8",
+      "step": 36864,
+      "tokens": 18874368
+    },
+    {
+      "bytes": 60714742,
+      "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/step_049152.pt",
+      "reason": "primary_final",
+      "save_seconds": 0.6288467139820568,
+      "sha256": "c84dd26282d590d7c9aa091a99f7b694711c2c75a6336a8cbd421126184569d0",
+      "state_sha256": "85ed5068ded8a761ea512abbb3ebd558f61b2478a6c6f91a5c36c60bf8fb514c",
+      "step": 49152,
+      "tokens": 25165824
+    }
+  ],
+  "units_sha256": "c320b708911abb980fc684bb410b954f03dd0fe2cad7f2cdb9af348ed51a2c58"
+}

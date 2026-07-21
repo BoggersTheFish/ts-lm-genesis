@@ -1,0 +1,6 @@
+{"at_utc":"2026-07-20T23:54:40+00:00","event":"start","initialization_sha256":"13d70b1696ed0baeaa77dfecf4bea478c073215a4c84ada8430bbd4d6d199524","step":0}
+{"artifacts_written":true,"checkpoint_sha256":"ba9235dee704aab700a98ee80e3c0e263244f9cbf34dbeb7daac1e27bf3f1f18","event":"runner_failure","failure":"progress print requested absent loss_total key; frozen metric key is total","model_update_completed":true,"next_step":1024,"step":1024}
+{"at_utc":"2026-07-21T00:01:00+00:00","checkpoint_sha256":"ba9235dee704aab700a98ee80e3c0e263244f9cbf34dbeb7daac1e27bf3f1f18","event":"resume","state_sha256":"7888cbe14277fe22a0370ba48cd878d04cc4a6c6c9b19452a72298623aad520c","step":1024}
+{"at_utc":"2026-07-21T00:10:03+00:00","checkpoint_sha256":"5ebf3a6c593c239e64ebb7764b1b04091e2f7e12ecfc7f3b3ec1a04073b4f598","event":"planned_stop","step":4096}
+{"at_utc":"2026-07-21T00:10:32+00:00","checkpoint_sha256":"5ebf3a6c593c239e64ebb7764b1b04091e2f7e12ecfc7f3b3ec1a04073b4f598","event":"resume","state_sha256":"b58e553a6f8618d344a5bdb90d329d68f5364f23bc4d931e20e495580d4d5925","step":4096}
+{"at_utc":"2026-07-21T02:16:01+00:00","event":"complete","final_checkpoint_sha256":"c84dd26282d590d7c9aa091a99f7b694711c2c75a6336a8cbd421126184569d0","step":49152}

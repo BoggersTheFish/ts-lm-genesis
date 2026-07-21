@@ -1,0 +1,186 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Final checkpoint is primary; no evaluation-based selection."
+    ],
+    "command": "/home/boggersthefish/ts-lm-genesis/scripts/train_formal.py --config configs/genesis_v0_formal_ts_objective_v1.json --paired-config configs/genesis_v0_formal_baseline_v1.json --seed 11",
+    "configs": [
+      {
+        "lock_sha256": "4f4b16289d0810bff0fe3c2dffa9ada2c74db130f6d54b9ae1d89028765590e5",
+        "path": "configs/genesis_v0_formal_ts_objective_v1.json",
+        "sha256": "5784d5cd54179f01ba03f363dc2fa643eed04d9befa4925b034d11e4973ca71b"
+      }
+    ],
+    "inputs": [
+      {
+        "domain_cycle": [
+          "general_english_natural",
+          "code",
+          "general_english_natural",
+          "exodus_orbit_worlds",
+          "general_english_natural",
+          "mathematics",
+          "general_english_natural",
+          "tslc",
+          "general_english_natural",
+          "exodus_orbit_worlds",
+          "code",
+          "general_english_natural",
+          "mathematics",
+          "general_english_natural",
+          "exodus_orbit_worlds",
+          "tslc",
+          "general_english_natural",
+          "code",
+          "mathematics",
+          "exodus_orbit_worlds"
+        ],
+        "domain_steps": {
+          "code": 7373,
+          "exodus_orbit_worlds": 9830,
+          "general_english_natural": 19662,
+          "mathematics": 7372,
+          "tslc": 4915
+        },
+        "sampler": "stateless_sha256_seeded_domain_epoch_permutation_v1",
+        "schema_version": "tslm.data_order.v1",
+        "seed": 11,
+        "steps": 49152,
+        "tokens": 25165824,
+        "tokens_per_step": 512,
+        "unit_index_sequence_sha256": "990289cdd406bfb9c17432adbe65988a7bb62df40c9dcd9bc557d8fdde6f2786"
+      }
+    ],
+    "metrics": {
+      "compute_tokens_per_second": 2991.8490173167756,
+      "exact_resume_probe_passed": false,
+      "resume_events": 0,
+      "steps": 49152,
+      "tokens": 25165824,
+      "wall_tokens_per_second": 2944.460768379122
+    },
+    "outputs": [
+      {
+        "bytes": 319,
+        "path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/execution_events.jsonl",
+        "sha256": "e84d36dac3b77a3c4855aa6fe7bf6bb23c7695a1953b72f0738b2cb815d6ad49"
+      },
+      {
+        "bytes": 527548,
+        "path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/sampled_metrics.jsonl",
+        "sha256": "fdf374f8f210f47382b752823749520d32a809bf4e20cddc206fffb1b335c3bd"
+      },
+      {
+        "bytes": 10433,
+        "path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/training_summary.json",
+        "sha256": "9189a9bafaa2a3d5847fa788314b83bd1332961259316614673299a815de9435"
+      },
+      {
+        "bytes": 60732450,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/recovery_latest.pt",
+        "sha256": "711cc9e328f1467432ab5518b2cd38ae6692facccd142af755f48cb03cc03adc"
+      },
+      {
+        "bytes": 433,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/recovery_latest.pt.manifest.json",
+        "sha256": "a207aca2c3a8a2bf06976e5279ba2a2dd50500a4bede09536d4dc3e12fc76697"
+      },
+      {
+        "bytes": 20252329,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_000000.pt",
+        "sha256": "fd0c8a36fb82736b8b9a8a33fbae9a364ce5701dccc129111fe6fe736b78ffad"
+      },
+      {
+        "bytes": 417,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "sha256": "a26f88dc22b3deca79bb9c5733306a41e2b3e5a65dc4c0eb5efe61594aa3b999"
+      },
+      {
+        "bytes": 60731526,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_004096.pt",
+        "sha256": "b5d64e44549bbafe45d8643875571250449c0bf98d639fc200a09c14dbcee002"
+      },
+      {
+        "bytes": 420,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "sha256": "281d6367384c62374477dfe81cf134d5d2bf3173971d15c5aac5a3669e34ec8c"
+      },
+      {
+        "bytes": 60731526,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_012288.pt",
+        "sha256": "0b8d8681941afc3cc48b434b49298e6420ae623d59e4225e2bdc3452a07a94d3"
+      },
+      {
+        "bytes": 422,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "sha256": "9e4c1fb7dcb16008b195ef18386d9d4e87e9a4e9904086ca799f277f3f60e1d7"
+      },
+      {
+        "bytes": 60731526,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_024576.pt",
+        "sha256": "f953a121bdc997ee45db8013ce5d432b9f4d27141a9c06d5d00df16ff1b8c4a3"
+      },
+      {
+        "bytes": 423,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "sha256": "03d477a56659a43d9289f3bcc13d982dfd47afdd699ba76d93e4aef75c457c5b"
+      },
+      {
+        "bytes": 60731526,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_036864.pt",
+        "sha256": "cbe035220f4cbfe2c040c711923739670a3cfca2a48c8743423223231f723183"
+      },
+      {
+        "bytes": 422,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "sha256": "e871efdd560c9bb35c4920cb0d861886124f5ffb4517c5b09ab071f4e6d696fb"
+      },
+      {
+        "bytes": 60731526,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_049152.pt",
+        "sha256": "94cea6110c968a42e58a581c3800abefd7e87e99a6e8dcb7e27c4780329a74cf"
+      },
+      {
+        "bytes": 426,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "sha256": "7a191c5433352aef0530c5cc585c83ca80c814c3ff28d5ccb995511e8d07de24"
+      },
+      {
+        "bytes": 30446540,
+        "path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/B_verifier_grounded_semantic_orbit/step_metrics.jsonl",
+        "sha256": "5ad30476f740332dbf358c65d583640141a32a42cf6e70a59bd5073891569ae5"
+      }
+    ],
+    "receipt_type": "genesis_v0_formal_training_arm",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 11
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "6d61cd2d1c485bcdd7c1f4221b197b37cade0b14",
+      "dirty": false,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-21T04:39:07+00:00"
+  },
+  "receipt_id": "5cbc6e21e7c16e43ea700bfa3a75b4f1431a3333019a85343b0ce64f36130fbc",
+  "schema_version": "tslm.receipt.v1"
+}

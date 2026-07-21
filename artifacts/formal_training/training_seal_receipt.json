@@ -1,0 +1,333 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Training evidence only; no scientific comparison is made before frozen evaluation."
+    ],
+    "command": "python -m scripts.seal_formal_training --run-manifest data/manifests/genesis_v0_formal_run_v1.json --output-root artifacts/formal_training",
+    "configs": [],
+    "inputs": [
+      {
+        "path": "data/manifests/genesis_v0_formal_run_v1.json",
+        "sha256": "c274b00851706b64a598cc9cacca4898777f5ededfe2ddee3a2d97f62292d22d"
+      },
+      {
+        "path": "runs/genesis-v0-formal/seed_11/A_next_token_only/training_receipt.json",
+        "sha256": "0fadd00e508aa36940b4eba18c020841051cb82aaa2c8ba5151197ca3804313e"
+      },
+      {
+        "path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/training_receipt.json",
+        "sha256": "cdefad63a1242baa354abdd64267ad9bef19147a825247b6214aa3dc5a2458a7"
+      },
+      {
+        "path": "runs/genesis-v0-formal/seed_23/A_next_token_only/training_receipt.json",
+        "sha256": "ca4e6a5896e28f234370e1ffecf9fb17ff41f595d0a58680d173c2841183c1e2"
+      },
+      {
+        "path": "runs/genesis-v0-formal/seed_23/B_verifier_grounded_semantic_orbit/training_receipt.json",
+        "sha256": "7a26af367a87675e99a1f8997058ead7b457ec8f7b82813a98a7c391d754aab9"
+      },
+      {
+        "path": "runs/genesis-v0-formal/seed_37/A_next_token_only/training_receipt.json",
+        "sha256": "c5a7e93157d7c5661b76c1bcf0623378530ec2682d6db9c06a91174acd33fcc3"
+      },
+      {
+        "path": "runs/genesis-v0-formal/seed_37/B_verifier_grounded_semantic_orbit/training_receipt.json",
+        "sha256": "cb66b79eb1c81527379c255f2dcaec50f9f0bd2665fc79864b46bb8b140be756"
+      }
+    ],
+    "metrics": {
+      "all_final_checkpoints_primary": true,
+      "all_nonfinite_flags_false": true,
+      "checkpoint_hashes_verified": 36,
+      "exact_resume_probe_passed_runs": [
+        "genesis-v0-formal-v1-A-seed11"
+      ],
+      "paired_seeds": [
+        11,
+        23,
+        37
+      ],
+      "peak_host_rss_bytes_max": 797986816,
+      "raw_metric_rows_all_runs": 294912,
+      "receipts_verified": 6,
+      "resume_events_by_run": {
+        "genesis-v0-formal-v1-A-seed11": 2,
+        "genesis-v0-formal-v1-A-seed23": 0,
+        "genesis-v0-formal-v1-A-seed37": 0,
+        "genesis-v0-formal-v1-B-seed11": 0,
+        "genesis-v0-formal-v1-B-seed23": 0,
+        "genesis-v0-formal-v1-B-seed37": 0
+      },
+      "runs": 6,
+      "steps_all_runs": 294912,
+      "tokens_all_runs": 150994944,
+      "tokens_per_run": 25165824,
+      "trajectory_checkpoints": 36,
+      "wall_seconds_all_runs": 51019.0540661509,
+      "wall_tokens_per_second_by_run": {
+        "genesis-v0-formal-v1-A-seed11": 3044.8096854018636,
+        "genesis-v0-formal-v1-A-seed23": 3001.140445830719,
+        "genesis-v0-formal-v1-A-seed37": 2998.394011919346,
+        "genesis-v0-formal-v1-B-seed11": 2944.460768379122,
+        "genesis-v0-formal-v1-B-seed23": 2846.5609710613153,
+        "genesis-v0-formal-v1-B-seed37": 2930.429420993016
+      }
+    },
+    "outputs": [
+      {
+        "bytes": 400,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_000000.pt.manifest.json",
+        "sha256": "48e47c79614c76dd3e802be187d21593aaa01e3f0f64204f33cbb9d10c3aee26"
+      },
+      {
+        "bytes": 404,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_004096.pt.manifest.json",
+        "sha256": "709530344f8d659a4e2fd7f228a2221f6d27d21e9eacbacc03d742b9c9def6df"
+      },
+      {
+        "bytes": 405,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_012288.pt.manifest.json",
+        "sha256": "73ad1e1cf6c71b866c360c844eb625fb81c6ce5c551cc1152cfce2e1325438d9"
+      },
+      {
+        "bytes": 406,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_024576.pt.manifest.json",
+        "sha256": "56c35c89aa3120a7d0d152c6ffbd2c38ef59090008735337c761ac4f562023bd"
+      },
+      {
+        "bytes": 405,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_036864.pt.manifest.json",
+        "sha256": "01f4f12d8d170c4ab170cf93cac48ba8920e9544f155bad04785b9f5a276473d"
+      },
+      {
+        "bytes": 409,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_049152.pt.manifest.json",
+        "sha256": "a29d37e92593bb6d729a6903d06f31b0fa9b0a06b87149001febb139a07603f7"
+      },
+      {
+        "bytes": 417,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "sha256": "a26f88dc22b3deca79bb9c5733306a41e2b3e5a65dc4c0eb5efe61594aa3b999"
+      },
+      {
+        "bytes": 420,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "sha256": "281d6367384c62374477dfe81cf134d5d2bf3173971d15c5aac5a3669e34ec8c"
+      },
+      {
+        "bytes": 422,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "sha256": "9e4c1fb7dcb16008b195ef18386d9d4e87e9a4e9904086ca799f277f3f60e1d7"
+      },
+      {
+        "bytes": 423,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "sha256": "03d477a56659a43d9289f3bcc13d982dfd47afdd699ba76d93e4aef75c457c5b"
+      },
+      {
+        "bytes": 422,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "sha256": "e871efdd560c9bb35c4920cb0d861886124f5ffb4517c5b09ab071f4e6d696fb"
+      },
+      {
+        "bytes": 426,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "sha256": "7a191c5433352aef0530c5cc585c83ca80c814c3ff28d5ccb995511e8d07de24"
+      },
+      {
+        "bytes": 398,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_000000.pt.manifest.json",
+        "sha256": "f64e9bc4bca9f6ce16cea3fbaf9a771bbfd4b8271ae0110b8f81601006c22a2f"
+      },
+      {
+        "bytes": 404,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_004096.pt.manifest.json",
+        "sha256": "121ee1ae5a630e054020bdb3c6beb8c050ed8d908d868562119124b2acdab0c9"
+      },
+      {
+        "bytes": 405,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_012288.pt.manifest.json",
+        "sha256": "3559f186b4888c25528ecae592f33045488a7669eafb673b7e4e05eb67d76001"
+      },
+      {
+        "bytes": 406,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_024576.pt.manifest.json",
+        "sha256": "5248f7e7fd6dbed615ccb7882c23ecf32616e378b7f814a0aa05cf3b8f7cbe4e"
+      },
+      {
+        "bytes": 406,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_036864.pt.manifest.json",
+        "sha256": "4ce207e0e309e4ba917ab36140c9cde40e0d501647a8bddd01203c892bd1590e"
+      },
+      {
+        "bytes": 409,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_049152.pt.manifest.json",
+        "sha256": "75ad4859158036e34f2c7c2c45889a8cafdb452425bcb2fb6d1db92928b2a861"
+      },
+      {
+        "bytes": 417,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "sha256": "c718a6597b240b5d6c01d3ca8fe93c447762f7ae9769f805ec891d30d339a892"
+      },
+      {
+        "bytes": 421,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "sha256": "22677c6bfb84b6f6fbf101f973f70aaefd43c467722f83ffb1e5ea062f870386"
+      },
+      {
+        "bytes": 422,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "sha256": "3050e9549835a86ab99200f102a3c0068db07c01e1f89304ae4b120f9451dd0e"
+      },
+      {
+        "bytes": 422,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "sha256": "21368833384784f5b844c2c470c3e3069a55a0a1aa13ed3c3ee78924761c38cd"
+      },
+      {
+        "bytes": 423,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "sha256": "3aa0e2ebbdcb15a6a171409fb852a9865658c0659650d50e26eee4f6af70bcec"
+      },
+      {
+        "bytes": 426,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "sha256": "3ccded53a1e899a50dce8658d73666d73bba0788f2f6fd5aed7a13e619613d19"
+      },
+      {
+        "bytes": 400,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_000000.pt.manifest.json",
+        "sha256": "e998873041d71cedc56db73f767c01832692cbb30c2f054f8f0a168c92928e11"
+      },
+      {
+        "bytes": 404,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_004096.pt.manifest.json",
+        "sha256": "d35bff7b920e3fa8a0615b2bdb642539ca707998d5b3db51d5a529b754ff8d07"
+      },
+      {
+        "bytes": 404,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_012288.pt.manifest.json",
+        "sha256": "c1c601c6aab879830693058a89643d10b85618f46ddb44260e0c3483cc29d805"
+      },
+      {
+        "bytes": 406,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_024576.pt.manifest.json",
+        "sha256": "7b264bac4b59e817d8ebb2fb5740d85df975301e502aec37aa70fc6a9854c0da"
+      },
+      {
+        "bytes": 406,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_036864.pt.manifest.json",
+        "sha256": "89c01585b2c1f76596e7c22829549244c0fad2fd73ddf7b7f90d8ebb24c3153d"
+      },
+      {
+        "bytes": 409,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_049152.pt.manifest.json",
+        "sha256": "dc4aa760a4bf25411a2a48e572936c66ea30109eb797443f7873a3628cd76987"
+      },
+      {
+        "bytes": 417,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "sha256": "7819628d41a1a5d6b54de5325e13179d5feb16e50831b8360fa9546dcba15d55"
+      },
+      {
+        "bytes": 421,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "sha256": "19c66458d56c6b241422363cbefca892a3c12f7a00d9fbd1fd2c5a69bd80747e"
+      },
+      {
+        "bytes": 422,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "sha256": "de7102547252a80e4216b10b67839f661777533573e57e39acf0847411d6db98"
+      },
+      {
+        "bytes": 423,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "sha256": "39109a7b7eb41b1b7f4a133af4fb84bf2eae3b2e1411bb1b94fd8125a90222f4"
+      },
+      {
+        "bytes": 423,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "sha256": "a89faad6b8b8dfcee8a4362838aa2458637f2c8c076cd0bc4bfddcc2ed18e8a7"
+      },
+      {
+        "bytes": 426,
+        "path": "artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "sha256": "539f90872c2c8e33fc53003de10d9489ca5f5889bd2e00233f439e07833c3071"
+      },
+      {
+        "bytes": 91470,
+        "path": "artifacts/formal_training/training_manifest.json",
+        "sha256": "77f98aa47b9c7c5eee93ede150495b497aa560380c3dca4ebb5fc7bf7b064df4"
+      }
+    ],
+    "receipt_type": "genesis_v0_formal_training_seal",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": null
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "62865763c23d3c1053bc73c1b2dd345a49e84760",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_000000.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_004096.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_012288.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_024576.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_036864.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/A_next_token_only/step_049152.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_11/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_000000.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_004096.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_012288.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_024576.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_036864.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/A_next_token_only/step_049152.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_23/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_000000.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_004096.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_012288.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_024576.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_036864.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/A_next_token_only/step_049152.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_000000.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_004096.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_012288.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_024576.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_036864.pt.manifest.json",
+        "?? artifacts/formal_training/checkpoint_manifests/seed_37/B_verifier_grounded_semantic_orbit/step_049152.pt.manifest.json",
+        "?? artifacts/formal_training/training_manifest.json"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-21T14:16:10+00:00"
+  },
+  "receipt_id": "11f1e4e441af986d674f299ab0f97fa5098a2445973d9ec57bfedbad07d10ccd",
+  "schema_version": "tslm.receipt.v1"
+}
