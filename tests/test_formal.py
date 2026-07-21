@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import pytest
 
+from scripts.seal_formal_training import paired_invariants
 from scripts.train_formal import aggregate_training
 from tslm.formal import formal_generation_summary, paired_primary_analysis
 
@@ -114,3 +115,27 @@ def test_formal_training_aggregate_preserves_objective_losses() -> None:
         "next_token": 1.2,
         "orbit": 0.3,
     }
+
+
+def test_formal_training_pair_requires_matched_trunk_and_order() -> None:
+    def summary(arm: str, auxiliary: int) -> dict:
+        return {
+            "arm": arm,
+            "seed": 11,
+            "shared_initialization_sha256": "shared",
+            "data_order": {"unit_index_sequence_sha256": "order"},
+            "training": {"steps": 49152, "tokens": 25165824},
+            "parameters": {"shared": 5052928, "auxiliary": auxiliary},
+        }
+
+    matched = paired_invariants(
+        summary("A_next_token_only", 0),
+        summary("B_verifier_grounded_semantic_orbit", 1028),
+    )
+    assert matched["matched"] is True
+    assert matched["reported_auxiliary_parameter_difference"] == 1028
+
+    mismatched = summary("B_verifier_grounded_semantic_orbit", 1028)
+    mismatched["data_order"]["unit_index_sequence_sha256"] = "different"
+    with pytest.raises(RuntimeError, match="unit orders"):
+        paired_invariants(summary("A_next_token_only", 0), mismatched)
