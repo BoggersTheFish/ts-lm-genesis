@@ -1,0 +1,43 @@
+{
+  "schema_version": "tslm.genesis_v0_formal_runner_amendment.v1",
+  "amendment_id": "genesis-v0-formal-runner-amendment-v1",
+  "formal_id": "genesis-v0-objective-trial-v1",
+  "frozen": true,
+  "executable": true,
+  "original_run_manifest_path": "data/manifests/genesis_v0_formal_run_v1.json",
+  "original_run_manifest_sha256": "c274b00851706b64a598cc9cacca4898777f5ededfe2ddee3a2d97f62292d22d",
+  "original_runner_commit": "a173357ef99c8102613a8298c23c3bf0d3f885c1",
+  "amended_training_runner_commit": "640ede4d58775c6676a5e1f464f954c4f3ddb222",
+  "incident": {
+    "run_id": "genesis-v0-formal-v1-A-seed11",
+    "failure_boundary": "after atomic step-1024 metric, validation, checkpoint, and progress writes; before progress print",
+    "exception": "KeyError: loss_total",
+    "cause": "Progress display used loss_total while ObjectiveResult.metrics() exposes total.",
+    "optimizer_steps_completed": 1024,
+    "tokens_completed": 524288,
+    "model_update_completed": true,
+    "checkpoint_path": "/mnt/ts-data/tslm-genesis/checkpoints/genesis-v0-formal-v1/seed_11/A_next_token_only/recovery_latest.pt",
+    "checkpoint_sha256": "ba9235dee704aab700a98ee80e3c0e263244f9cbf34dbeb7daac1e27bf3f1f18",
+    "checkpoint_state_sha256": "7888cbe14277fe22a0370ba48cd878d04cc4a6c6c9b19452a72298623aad520c",
+    "progress_sha256_before_resume": "7be9f93d65b9c29a727d90f9357b425b3bae0d594394cfbff060d6aa7018a4c8",
+    "raw_metrics_sha256_before_resume": "e91ccd2f7c0d62aa3407c9a2b7f97c4448b1186c74a46981e82e45775d17dfc4",
+    "raw_metric_rows": 1024,
+    "execution_event_sha256": "064ccba6415823a1f96201833a7fbb05bc2877d2f2ee4f98af3ae0ab15f83689"
+  },
+  "code_changes": [
+    "Use metrics['total'] instead of absent metrics['loss_total'] for progress display.",
+    "Aggregate the frozen objective metric names total, next_token, orbit, verifier, tension, and decomposition in the final receipt."
+  ],
+  "scientific_state_changes": [],
+  "unchanged": [
+    "formal configs and their hashes",
+    "run manifest and its hash",
+    "model and objective implementation",
+    "model/optimizer/checkpoint state",
+    "data order and sampler",
+    "all hyperparameters, seeds, tokens, checkpoints, evaluation, and decision rules"
+  ],
+  "resume_policy": "Load the recorded step-1024 checkpoint with RNG and sampler state, trim any rows above step 1024, append an explicit resume event, and continue without restarting or duplicating a logged step.",
+  "applies_to": "training runner for this formal experiment; evaluation and analysis runners remain at their frozen implementation",
+  "claim_boundary": "Operational reporting amendment only; no model output was inspected to choose it."
+}
