@@ -1,0 +1,76 @@
+{
+  "arms": {
+    "A_next_token_only": {
+      "auxiliary_heads": false,
+      "decomposition_weight": 0.0,
+      "next_token_weight": 1.0,
+      "orbit_weight": 0.0,
+      "tension_weight": 0.0,
+      "verifier_weight": 0.0
+    },
+    "B_semantic_orbit_only": {
+      "auxiliary_heads": false,
+      "decomposition_weight": 0.0,
+      "next_token_weight": 1.0,
+      "orbit_weight": 0.1,
+      "tension_weight": 0.0,
+      "verifier_weight": 0.0
+    }
+  },
+  "branch": "genesis-v1-orbit-isolation",
+  "claim_boundary": "Synthetic held-out representation stability only; no broad language, reasoning, mechanism, or AGI claim.",
+  "derived_from_commit": "c408ebee2a3410ef4ac6a68a781017f4d6f012ea",
+  "derived_from_tag": "genesis-v0-primary-harm-v1",
+  "execution_authorization": {
+    "authorized": false,
+    "requirements": [
+      "config-driven primary and trajectory checkpoint policy",
+      "separate optimizer run horizon and learning-rate schedule horizon",
+      "v1 paired-arm validation",
+      "v1 exact-accuracy noninferiority analysis",
+      "hash-locked executable configs and run manifest",
+      "passing tests and lint",
+      "clean committed repository"
+    ]
+  },
+  "experiment_id": "genesis-v1-orbit-isolation-v1",
+  "paired_seeds": [
+    41,
+    53,
+    67
+  ],
+  "primary_analysis": {
+    "bootstrap": {
+      "confidence": 0.95,
+      "replicates": 10000,
+      "seed": 20260720,
+      "unit": "semantic_task_id_with_all_paired_seeds"
+    },
+    "metric": "primary_heldout_pair_correctness_flip_rate",
+    "pair_definition": "Five of six unordered direct representation pairs per semantic task; every eligible pair contains structural_contrast or adjudicator."
+  },
+  "research_question": "Does semantic-orbit consistency alone reduce held-out representation-dependent correctness flips without degrading protected correctness and verifier metrics?",
+  "schema_version": "tslm.genesis_v1_design_freeze.v1",
+  "status": "design_frozen_runner_not_yet_authorized",
+  "success_gates": {
+    "maximum_false_accept_rate_b_minus_a": 0.01,
+    "maximum_upper_95pct_b_minus_a_flip_bound": 0.0,
+    "minimum_absolute_flip_reduction_a_minus_b": 0.02,
+    "minimum_exact_accuracy_b_minus_a": -0.01,
+    "minimum_verifier_accuracy_b_minus_a": -0.01
+  },
+  "training": {
+    "learning_rate_schedule_total_steps": 49152,
+    "optimizer_steps": 36864,
+    "primary_checkpoint_step": 36864,
+    "tokens_per_seed": 18874368,
+    "tokens_per_step": 512,
+    "trajectory_checkpoint_steps": [
+      0,
+      4096,
+      12288,
+      24576,
+      36864
+    ]
+  }
+}
