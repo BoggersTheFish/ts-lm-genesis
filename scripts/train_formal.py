@@ -65,6 +65,70 @@ def optimizer_mapping(training: Mapping[str, Any]) -> dict[str, Any]:
     }
 
 
+OBJECTIVE_WEIGHT_NAMES = (
+    "next_token_weight",
+    "orbit_weight",
+    "verifier_weight",
+    "tension_weight",
+    "decomposition_weight",
+)
+
+BASELINE_OBJECTIVE_WEIGHTS = {
+    "next_token_weight": 1.0,
+    "orbit_weight": 0.0,
+    "verifier_weight": 0.0,
+    "tension_weight": 0.0,
+    "decomposition_weight": 0.0,
+}
+
+FORMAL_PAIR_SPECS = {
+    "genesis-v0-objective-trial-v1": {
+        "baseline_arm": "A_next_token_only",
+        "objective_arm": "B_verifier_grounded_semantic_orbit",
+        "baseline_auxiliary_heads": False,
+        "objective_auxiliary_heads": True,
+        "objective_weights": {
+            "next_token_weight": 1.0,
+            "orbit_weight": 0.1,
+            "verifier_weight": 0.2,
+            "tension_weight": 0.1,
+            "decomposition_weight": 0.1,
+        },
+    },
+    "genesis-v1-orbit-isolation-v1": {
+        "baseline_arm": "A_next_token_only",
+        "objective_arm": "B_semantic_orbit_only",
+        "baseline_auxiliary_heads": False,
+        "objective_auxiliary_heads": False,
+        "objective_weights": {
+            "next_token_weight": 1.0,
+            "orbit_weight": 0.1,
+            "verifier_weight": 0.0,
+            "tension_weight": 0.0,
+            "decomposition_weight": 0.0,
+        },
+    },
+}
+
+
+def formal_pair_spec(formal_id: str) -> Mapping[str, Any]:
+    try:
+        return FORMAL_PAIR_SPECS[formal_id]
+    except KeyError as exc:
+        raise ValueError(
+            f"Unregistered formal experiment: {formal_id}"
+        ) from exc
+
+
+def registered_objective_weights(
+    config: Mapping[str, Any],
+) -> dict[str, float]:
+    return {
+        name: float(config["objectives"][name])
+        for name in OBJECTIVE_WEIGHT_NAMES
+    }
+
+
 def validate_formal_pair(
     baseline: Mapping[str, Any], objective: Mapping[str, Any]
 ) -> None:
@@ -84,39 +148,50 @@ def validate_formal_pair(
         "claim_boundary",
     ):
         if baseline[field] != objective[field]:
-            raise ValueError(f"Formal arms differ in controlled field: {field}")
+            raise ValueError(
+                f"Formal arms differ in controlled field: {field}"
+            )
+
     if baseline["executable"] is not True:
         raise ValueError("Formal configuration is not executable")
+
+    spec = formal_pair_spec(str(baseline["formal_id"]))
+
+    if baseline["arm"] != spec["baseline_arm"]:
+        raise ValueError("Formal baseline arm identity differs")
+    if objective["arm"] != spec["objective_arm"]:
+        raise ValueError("Formal objective arm identity differs")
+
     baseline_model = dict(baseline["model"])
     objective_model = dict(objective["model"])
-    if baseline_model.pop("auxiliary_heads") is not False:
-        raise ValueError("Formal baseline unexpectedly has auxiliary heads")
-    if objective_model.pop("auxiliary_heads") is not True:
-        raise ValueError("Formal objective arm lacks auxiliary heads")
+
+    baseline_auxiliary = baseline_model.pop("auxiliary_heads")
+    objective_auxiliary = objective_model.pop("auxiliary_heads")
+
+    if baseline_auxiliary is not spec["baseline_auxiliary_heads"]:
+        raise ValueError(
+            "Formal baseline auxiliary-head policy differs"
+        )
+    if objective_auxiliary is not spec["objective_auxiliary_heads"]:
+        raise ValueError(
+            "Formal objective auxiliary-head policy differs"
+        )
     if baseline_model != objective_model:
         raise ValueError("Formal transformer trunks differ")
-    baseline_objectives = baseline["objectives"]
-    if any(
-        baseline_objectives[name] != 0.0
-        for name in (
-            "orbit_weight",
-            "verifier_weight",
-            "tension_weight",
-            "decomposition_weight",
-        )
+
+    if (
+        registered_objective_weights(baseline)
+        != BASELINE_OBJECTIVE_WEIGHTS
     ):
-        raise ValueError("Formal baseline has a non-token objective")
-    expected_ts = {
-        "next_token_weight": 1.0,
-        "orbit_weight": 0.1,
-        "verifier_weight": 0.2,
-        "tension_weight": 0.1,
-        "decomposition_weight": 0.1,
-    }
-    if {
-        name: objective["objectives"][name] for name in expected_ts
-    } != expected_ts:
-        raise ValueError("Formal TS objective weights differ from preregistration")
+        raise ValueError("Formal baseline objective weights differ")
+
+    if (
+        registered_objective_weights(objective)
+        != spec["objective_weights"]
+    ):
+        raise ValueError(
+            "Formal objective weights differ from the registered experiment"
+        )
 
 
 def validate_parent_science(config: Mapping[str, Any]) -> None:
