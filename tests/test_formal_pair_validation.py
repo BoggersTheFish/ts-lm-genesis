@@ -5,6 +5,7 @@ from copy import deepcopy
 import pytest
 
 from scripts.train_formal import (
+    formal_trajectory_steps,
     resolve_formal_pair,
     validate_formal_pair,
 )
@@ -148,3 +149,82 @@ def test_resolver_rejects_missing_registered_arm() -> None:
         match="missing a registered arm",
     ):
         resolve_formal_pair(baseline, objective)
+
+def test_v0_trajectory_checkpoint_policy_is_accepted() -> None:
+    training = {
+        "optimizer_steps": 49152,
+        "trajectory_checkpoint_steps": [
+            0,
+            4096,
+            12288,
+            24576,
+            36864,
+            49152,
+        ],
+    }
+
+    assert formal_trajectory_steps(training) == (
+        0,
+        4096,
+        12288,
+        24576,
+        36864,
+        49152,
+    )
+
+
+def test_v1_trajectory_checkpoint_policy_is_accepted() -> None:
+    training = {
+        "optimizer_steps": 36864,
+        "trajectory_checkpoint_steps": [
+            0,
+            4096,
+            12288,
+            24576,
+            36864,
+        ],
+    }
+
+    assert formal_trajectory_steps(training) == (
+        0,
+        4096,
+        12288,
+        24576,
+        36864,
+    )
+
+
+def test_trajectory_must_end_at_run_horizon() -> None:
+    with pytest.raises(
+        ValueError,
+        match="end at the run horizon",
+    ):
+        formal_trajectory_steps(
+            {
+                "optimizer_steps": 36864,
+                "trajectory_checkpoint_steps": [
+                    0,
+                    4096,
+                    12288,
+                    24576,
+                ],
+            }
+        )
+
+
+def test_trajectory_must_be_strictly_increasing() -> None:
+    with pytest.raises(
+        ValueError,
+        match="strictly increasing",
+    ):
+        formal_trajectory_steps(
+            {
+                "optimizer_steps": 36864,
+                "trajectory_checkpoint_steps": [
+                    0,
+                    4096,
+                    4096,
+                    36864,
+                ],
+            }
+        )

@@ -384,6 +384,59 @@ def aggregate_training(rows: list[Mapping[str, Any]]) -> dict[str, Any]:
     }
 
 
+
+def formal_trajectory_steps(
+    training: Mapping[str, Any],
+) -> tuple[int, ...]:
+    """Validate and return the frozen trajectory checkpoint sequence."""
+
+    run_steps = training.get("optimizer_steps")
+    if (
+        isinstance(run_steps, bool)
+        or not isinstance(run_steps, int)
+        or run_steps < 1
+    ):
+        raise ValueError(
+            "Formal optimizer-step count must be a positive integer"
+        )
+
+    raw_steps = training.get("trajectory_checkpoint_steps")
+    if not isinstance(raw_steps, list) or not raw_steps:
+        raise ValueError(
+            "Formal trajectory checkpoints must be a non-empty list"
+        )
+
+    if any(
+        isinstance(value, bool) or not isinstance(value, int)
+        for value in raw_steps
+    ):
+        raise ValueError(
+            "Formal trajectory checkpoints must contain only integers"
+        )
+
+    trajectory = tuple(raw_steps)
+
+    if trajectory[0] != 0:
+        raise ValueError(
+            "Formal trajectory checkpoints must start at zero"
+        )
+
+    if trajectory[-1] != run_steps:
+        raise ValueError(
+            "Formal trajectory checkpoints must end at the run horizon"
+        )
+
+    if any(
+        left >= right
+        for left, right in zip(trajectory, trajectory[1:])
+    ):
+        raise ValueError(
+            "Formal trajectory checkpoints must be strictly increasing"
+        )
+
+    return trajectory
+
+
 def check_clean_repository() -> None:
     status = subprocess.run(
         ["git", "status", "--porcelain=v1", "--untracked-files=all"],
@@ -502,9 +555,8 @@ def main() -> int:
         raise RuntimeError("Incomplete formal receipt exists; use --resume to seal it")
     records = load_corpus_records(experiment["data"]["artifact_root"])
     backend = Tokenizer.from_file(str(experiment["tokenizer"]["path"]))
-    trajectory_steps = set(int(value) for value in training["trajectory_checkpoint_steps"])
-    if trajectory_steps != {0, 4096, 12288, 24576, 36864, 49152}:
-        raise RuntimeError("Formal trajectory checkpoint policy differs")
+    trajectory_sequence = formal_trajectory_steps(training)
+    trajectory_steps = set(trajectory_sequence)
     run_dir.mkdir(parents=True, exist_ok=True)
     checkpoint_dir.mkdir(parents=True, exist_ok=True)
     invocation_started = datetime.now(timezone.utc).isoformat(timespec="seconds")
