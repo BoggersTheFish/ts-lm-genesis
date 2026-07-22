@@ -10,7 +10,7 @@ from pathlib import Path
 import resource
 import subprocess
 import time
-from typing import Any, Mapping
+from typing import Any
 
 from tokenizers import Tokenizer
 

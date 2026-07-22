@@ -28,7 +28,6 @@ from tslm.model import GenesisDecoder
 from tslm.receipts import (
     build_receipt,
     dependency_snapshot,
-    stable_hash,
     verify_receipt,
     write_json_atomic,
 )

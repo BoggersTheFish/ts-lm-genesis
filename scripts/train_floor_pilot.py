@@ -18,7 +18,6 @@ from tokenizers import Tokenizer
 
 from tslm.config import (
     ModelConfig,
-    config_identity,
     load_frozen_config,
     sha256_file,
 )

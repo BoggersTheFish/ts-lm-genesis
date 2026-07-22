@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import io
-import json
 import math
 from pathlib import Path
 import tempfile
@@ -277,7 +276,6 @@ def build_unit_specs(
         for record in domain_records:
             groups.setdefault(record["semantic_task_id"], []).append(record)
         for task_id in sorted(groups):
-            group = {record["record_id"].rsplit(":", 1)[-1]: record for record in groups[task_id]}
             canonical = next(
                 (
                     record

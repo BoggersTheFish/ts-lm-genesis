@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import json
 
 from tslm.config import read_json, sha256_file
 from tslm.experiment import (

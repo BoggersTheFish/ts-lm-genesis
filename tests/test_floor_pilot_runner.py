@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import torch
 
 from scripts.train_floor_pilot import (
     checkpoint_for_step,

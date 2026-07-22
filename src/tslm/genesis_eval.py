@@ -19,10 +19,8 @@ from tokenizers import Tokenizer
 from .config import canonical_json_bytes
 from .corpus_units import DOMAIN_ORDER, arrays_from_units, build_unit_specs
 from .corpus_v1 import (
-    ORBIT_FAMILIES,
     parse_strict_response,
     render_world,
-    strict_response,
     wrong_answer,
 )
 from .model import GenesisDecoder
