@@ -194,6 +194,36 @@ def validate_formal_pair(
         )
 
 
+
+def resolve_formal_pair(
+    first: Mapping[str, Any],
+    second: Mapping[str, Any],
+) -> tuple[Mapping[str, Any], Mapping[str, Any]]:
+    """Resolve and validate a registered formal experiment pair."""
+
+    if first["formal_id"] != second["formal_id"]:
+        raise ValueError("Formal pair experiment identities differ")
+
+    spec = formal_pair_spec(str(first["formal_id"]))
+    by_arm: dict[str, Mapping[str, Any]] = {}
+
+    for config in (first, second):
+        arm = str(config["arm"])
+        if arm in by_arm:
+            raise ValueError("Formal pair contains a duplicate arm")
+        by_arm[arm] = config
+
+    try:
+        baseline = by_arm[str(spec["baseline_arm"])]
+        objective = by_arm[str(spec["objective_arm"])]
+    except KeyError as exc:
+        raise ValueError(
+            "Formal pair is missing a registered arm"
+        ) from exc
+
+    validate_formal_pair(baseline, objective)
+    return baseline, objective
+
 def validate_parent_science(config: Mapping[str, Any]) -> None:
     parent_record = config["derived_from_sealed_sprint_config"]
     parent_path = Path(parent_record["path"])
@@ -382,10 +412,10 @@ def main() -> int:
     check_clean_repository()
     experiment = load_frozen_config(arguments.config)
     paired = load_frozen_config(arguments.paired_config)
-    by_arm = {experiment["arm"]: experiment, paired["arm"]: paired}
-    baseline = by_arm["A_next_token_only"]
-    objective = by_arm["B_verifier_grounded_semantic_orbit"]
-    validate_formal_pair(baseline, objective)
+    baseline, objective = resolve_formal_pair(
+        experiment,
+        paired,
+    )
     validate_parent_science(experiment)
     validate_parent_science(paired)
     seed = arguments.seed

@@ -4,7 +4,10 @@ from copy import deepcopy
 
 import pytest
 
-from scripts.train_formal import validate_formal_pair
+from scripts.train_formal import (
+    resolve_formal_pair,
+    validate_formal_pair,
+)
 
 
 def make_pair(formal_id: str) -> tuple[dict, dict]:
@@ -119,3 +122,29 @@ def test_unregistered_formal_experiment_is_rejected() -> None:
         match="Unregistered formal experiment",
     ):
         validate_formal_pair(baseline, objective)
+
+def test_resolver_accepts_reversed_v1_config_order() -> None:
+    baseline, objective = make_pair(
+        "genesis-v1-orbit-isolation-v1"
+    )
+
+    resolved_baseline, resolved_objective = resolve_formal_pair(
+        objective,
+        baseline,
+    )
+
+    assert resolved_baseline is baseline
+    assert resolved_objective is objective
+
+
+def test_resolver_rejects_missing_registered_arm() -> None:
+    baseline, objective = make_pair(
+        "genesis-v1-orbit-isolation-v1"
+    )
+    objective["arm"] = "B_unregistered_objective"
+
+    with pytest.raises(
+        ValueError,
+        match="missing a registered arm",
+    ):
+        resolve_formal_pair(baseline, objective)
