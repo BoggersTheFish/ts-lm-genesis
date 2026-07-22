@@ -209,6 +209,26 @@ def learning_rate_for_step(
     return minimum + 0.5 * (peak - minimum) * (1.0 + math.cos(math.pi * progress))
 
 
+def learning_rate_schedule_steps(
+    training: Mapping[str, Any],
+) -> int:
+    """Return the frozen LR-schedule horizon."""
+
+    run_steps = int(training["optimizer_steps"])
+    schedule_steps = int(
+        training.get("learning_rate_schedule_total_steps", run_steps)
+    )
+
+    if run_steps < 1:
+        raise ValueError("Optimizer-step count must be positive")
+    if schedule_steps < run_steps:
+        raise ValueError(
+            "Learning-rate schedule horizon cannot be shorter than the run"
+        )
+
+    return schedule_steps
+
+
 def set_learning_rate(optimizer: torch.optim.Optimizer, learning_rate: float) -> None:
     for group in optimizer.param_groups:
         group["lr"] = learning_rate

@@ -25,6 +25,7 @@ from tslm.experiment import (
     FrozenUnitDataset,
     data_order_receipt,
     learning_rate_for_step,
+    learning_rate_schedule_steps,
     set_learning_rate,
 )
 from tslm.genesis_eval import load_corpus_records, validation_metrics
@@ -170,7 +171,7 @@ def exact_resume_probe(
         raise ValueError("Resume probe needs a following step")
     learning_rate = learning_rate_for_step(
         step=step,
-        total_steps=int(training["optimizer_steps"]),
+        total_steps=learning_rate_schedule_steps(training),
         warmup_steps=int(training["optimizer"]["warmup_steps"]),
         peak=float(training["optimizer"]["learning_rate_peak"]),
         minimum=float(training["optimizer"]["learning_rate_minimum"]),

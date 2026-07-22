@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import pytest
+
 
 from tslm.config import read_json, sha256_file
 from tslm.experiment import (
@@ -7,6 +9,7 @@ from tslm.experiment import (
     FrozenUnitDataset,
     data_order_receipt,
     learning_rate_for_step,
+    learning_rate_schedule_steps,
 )
 from tslm.genesis_eval import (
     read_jsonl_dicts,
@@ -141,3 +144,52 @@ def test_generation_summary_counts_orbit_repair_and_regression() -> None:
     assert summary["orbit_correctness_flip_rate"] == 1.0
     assert summary["decomposition_regression_rate"] == 1.0
     assert summary["false_accept_numerator"] == 2
+
+def test_learning_rate_schedule_defaults_to_run_horizon() -> None:
+    training = {"optimizer_steps": 49152}
+    assert learning_rate_schedule_steps(training) == 49152
+
+
+def test_short_run_can_preserve_original_schedule() -> None:
+    training = {
+        "optimizer_steps": 36864,
+        "learning_rate_schedule_total_steps": 49152,
+    }
+
+    schedule_steps = learning_rate_schedule_steps(training)
+    assert schedule_steps == 49152
+
+    preserved = learning_rate_for_step(
+        step=36863,
+        total_steps=schedule_steps,
+        warmup_steps=1024,
+        peak=3e-4,
+        minimum=3e-5,
+    )
+    original = learning_rate_for_step(
+        step=36863,
+        total_steps=49152,
+        warmup_steps=1024,
+        peak=3e-4,
+        minimum=3e-5,
+    )
+    compressed = learning_rate_for_step(
+        step=36863,
+        total_steps=36864,
+        warmup_steps=1024,
+        peak=3e-4,
+        minimum=3e-5,
+    )
+
+    assert preserved == original
+    assert preserved != compressed
+
+
+def test_schedule_horizon_cannot_be_shorter_than_run() -> None:
+    with pytest.raises(ValueError, match="cannot be shorter"):
+        learning_rate_schedule_steps(
+            {
+                "optimizer_steps": 36864,
+                "learning_rate_schedule_total_steps": 24576,
+            }
+        )

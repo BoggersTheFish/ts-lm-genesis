@@ -28,6 +28,7 @@ from tslm.experiment import (
     FrozenUnitDataset,
     data_order_receipt,
     learning_rate_for_step,
+    learning_rate_schedule_steps,
     set_learning_rate,
 )
 from tslm.genesis_eval import load_corpus_records, validation_metrics
@@ -351,6 +352,7 @@ def main() -> int:
         domain_cycle=experiment["data"]["domain_cycle"],
     )
     steps = int(training["optimizer_steps"])
+    schedule_steps = learning_rate_schedule_steps(training)
     if steps * dataset.tokens_per_step != int(training["tokens_per_seed"]):
         raise RuntimeError("Formal token and optimizer-step counts differ")
     stop_after = arguments.stop_after_step
@@ -538,7 +540,7 @@ def main() -> int:
         else:
             learning_rate = learning_rate_for_step(
                 step=completed,
-                total_steps=steps,
+                total_steps=schedule_steps,
                 warmup_steps=int(training["optimizer"]["warmup_steps"]),
                 peak=float(training["optimizer"]["learning_rate_peak"]),
                 minimum=float(training["optimizer"]["learning_rate_minimum"]),
