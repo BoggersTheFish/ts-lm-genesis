@@ -1,0 +1,120 @@
+{
+  "claim_boundary": "Registered synthetic held-outs only; no broad language or reasoning claim.",
+  "classification": "TS objective harm",
+  "classification_rules": {
+    "TS objective advantage": "All four registered success/noninferiority checks pass and the formal evaluation is above floor.",
+    "TS objective harm": "B-minus-A flip rate is at least +0.02, verifier noninferiority fails, or false-accept noninferiority fails.",
+    "evaluation floor": "Maximum final exact verifier accuracy across arms is below 0.10 or any final arm/seed semantic response validity is below 0.10.",
+    "invalid experiment": "A frozen hash, paired control, verifier, parser, receipt, checkpoint, seed, token count, or run-integrity requirement fails.",
+    "neutral": "The advantage rule fails without a registered harm condition or evaluation floor."
+  },
+  "formal_id": "genesis-v0-objective-trial-v1",
+  "inputs": [
+    {
+      "evaluation_manifest_path": "runs/genesis-v0-formal/seed_11/A_next_token_only/evaluation/evaluation_manifest.json",
+      "evaluation_manifest_sha256": "ea57cae7b9a039f7927f3a44a535320db33195f28bd794a57529d497a8aa5b31",
+      "final_checkpoint_sha256": "c84dd26282d590d7c9aa091a99f7b694711c2c75a6336a8cbd421126184569d0",
+      "primary_summary_path": "runs/genesis-v0-formal/seed_11/A_next_token_only/evaluation/step_049152/evaluation_summary.json",
+      "primary_summary_sha256": "86cfa5946d449f95704aabe9c3baa698493014e9a0ce6757ce600d0271267002",
+      "run_id": "genesis-v0-formal-v1-A-seed11"
+    },
+    {
+      "evaluation_manifest_path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/evaluation/evaluation_manifest.json",
+      "evaluation_manifest_sha256": "a08a818a90ebbc135ec4a1eb5ba3a706451405a7e8be254e2a69e6858dc346d9",
+      "final_checkpoint_sha256": "94cea6110c968a42e58a581c3800abefd7e87e99a6e8dcb7e27c4780329a74cf",
+      "primary_summary_path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/evaluation/step_049152/evaluation_summary.json",
+      "primary_summary_sha256": "772d28368742db632a73d5c1b57aa7c86a05226e17128396956a537e3373c9bb",
+      "run_id": "genesis-v0-formal-v1-B-seed11"
+    },
+    {
+      "evaluation_manifest_path": "runs/genesis-v0-formal/seed_23/A_next_token_only/evaluation/evaluation_manifest.json",
+      "evaluation_manifest_sha256": "e958469be06e6d0ae9d3dbad5042fc502e35678b306b8a7da05155af9b86b7bd",
+      "final_checkpoint_sha256": "6e23328f256eb8eb208fe0c82c11b2ff599f0065412d9372dec5d9e8e1d248aa",
+      "primary_summary_path": "runs/genesis-v0-formal/seed_23/A_next_token_only/evaluation/step_049152/evaluation_summary.json",
+      "primary_summary_sha256": "68a1fa023a34f4baab461b1b7b07d0221f1927f2797764a433fa987a6171e4bf",
+      "run_id": "genesis-v0-formal-v1-A-seed23"
+    },
+    {
+      "evaluation_manifest_path": "runs/genesis-v0-formal/seed_23/B_verifier_grounded_semantic_orbit/evaluation/evaluation_manifest.json",
+      "evaluation_manifest_sha256": "6ac795e8f6919210a96f5e813d2689deff9d8af73ffc186aca3f2e8d30dfe7c3",
+      "final_checkpoint_sha256": "553e4ebfbfec3203462ca1499c7589f7873b79cd0463361ab7dcdaade6e3f2fe",
+      "primary_summary_path": "runs/genesis-v0-formal/seed_23/B_verifier_grounded_semantic_orbit/evaluation/step_049152/evaluation_summary.json",
+      "primary_summary_sha256": "1ca43e3c88f64c260014476e27b7109249813f471dd856a39a746e18f6bf3065",
+      "run_id": "genesis-v0-formal-v1-B-seed23"
+    },
+    {
+      "evaluation_manifest_path": "runs/genesis-v0-formal/seed_37/A_next_token_only/evaluation/evaluation_manifest.json",
+      "evaluation_manifest_sha256": "64364e51e3964ad7f55a7851972f79fdb014829e562d4a5b9e5278fe4625f265",
+      "final_checkpoint_sha256": "007d01e2703de3f6dec1f03f59b5c45318d69fccc6cd808bb1add31894d5e457",
+      "primary_summary_path": "runs/genesis-v0-formal/seed_37/A_next_token_only/evaluation/step_049152/evaluation_summary.json",
+      "primary_summary_sha256": "0b02dc9b5d7cc44eed4935f57bdc656f099bba2f6f7ce4e7700c26d912f2e571",
+      "run_id": "genesis-v0-formal-v1-A-seed37"
+    },
+    {
+      "evaluation_manifest_path": "runs/genesis-v0-formal/seed_37/B_verifier_grounded_semantic_orbit/evaluation/evaluation_manifest.json",
+      "evaluation_manifest_sha256": "517c8ad1c745a314cc96897f9ea37f2b08451e61ed1c8507e2d44a853b688f67",
+      "final_checkpoint_sha256": "8a7c5bbefdeaaf1edc69cce0ec8f94b4960f1ddba390e92349106f5dbaeca182",
+      "primary_summary_path": "runs/genesis-v0-formal/seed_37/B_verifier_grounded_semantic_orbit/evaluation/step_049152/evaluation_summary.json",
+      "primary_summary_sha256": "06b9747f1655a5988d7481833b2e3ff5047bc6c6ffdc2d2d6aed2d4de99fcfdc",
+      "run_id": "genesis-v0-formal-v1-B-seed37"
+    }
+  ],
+  "primary_analysis": {
+    "absolute_flip_reduction_a_minus_b": -0.017499999999999988,
+    "b_minus_a_flip_rate": 0.017499999999999988,
+    "baseline_flip_rate": 0.13520833333333335,
+    "false_accept_rate": {
+      "b_minus_a": 0.16825999001340675,
+      "baseline": 0.8309959623675457,
+      "ts": 0.9992559523809524
+    },
+    "paired_bootstrap": {
+      "confidence": 0.95,
+      "lower": 0.006875,
+      "replicates": 10000,
+      "seed": 20260720,
+      "unit": "semantic_task_id_with_all_paired_seeds",
+      "upper": 0.02791666666666667
+    },
+    "paired_observations": 960,
+    "per_seed": {
+      "11": {
+        "baseline_flip_rate": 0.120625,
+        "ts_flip_rate": 0.175625
+      },
+      "23": {
+        "baseline_flip_rate": 0.07625,
+        "ts_flip_rate": 0.1325
+      },
+      "37": {
+        "baseline_flip_rate": 0.20875,
+        "ts_flip_rate": 0.15
+      }
+    },
+    "primary_success": false,
+    "schema_version": "tslm.genesis_v0_paired_primary_analysis.v1",
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "semantic_tasks": 320,
+    "success_checks": {
+      "absolute_flip_reduction_at_least_0_02": false,
+      "false_accept_no_worse_than_0_01": false,
+      "upper_paired_95pct_bound_below_zero": false,
+      "verifier_accuracy_no_worse_than_0_01": false
+    },
+    "ts_flip_rate": 0.15270833333333333,
+    "verifier_accuracy": {
+      "b_minus_a": -0.041874999999999996,
+      "baseline": 0.203125,
+      "ts": 0.16125
+    }
+  },
+  "primary_checkpoint_step": 49152,
+  "primary_result_sealed_before_ablation": true,
+  "run_manifest_path": "data/manifests/genesis_v0_formal_run_v1.json",
+  "run_manifest_sha256": "c274b00851706b64a598cc9cacca4898777f5ededfe2ddee3a2d97f62292d22d",
+  "schema_version": "tslm.genesis_v0_primary_result.v1"
+}

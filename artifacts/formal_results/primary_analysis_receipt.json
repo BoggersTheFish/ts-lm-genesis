@@ -1,0 +1,122 @@
+{
+  "deterministic": {
+    "caveats": [
+      "Final checkpoints only; synthetic held-outs do not establish general reasoning."
+    ],
+    "command": "/home/boggersthefish/ts-lm-genesis/scripts/analyze_formal.py",
+    "configs": [
+      {
+        "lock_sha256": "01ad0b0a9097f41648229946afae509f2cd175093a6ab31692203942e8c5efe4",
+        "path": "configs/genesis_v0_formal_baseline_v1.json",
+        "sha256": "984066850d35f24548aef3f68cc39b3608b20c823e3f9f06c3c1e212df998670"
+      },
+      {
+        "lock_sha256": "4f4b16289d0810bff0fe3c2dffa9ada2c74db130f6d54b9ae1d89028765590e5",
+        "path": "configs/genesis_v0_formal_ts_objective_v1.json",
+        "sha256": "5784d5cd54179f01ba03f363dc2fa643eed04d9befa4925b034d11e4973ca71b"
+      }
+    ],
+    "inputs": [
+      {
+        "evaluation_manifest_path": "runs/genesis-v0-formal/seed_11/A_next_token_only/evaluation/evaluation_manifest.json",
+        "evaluation_manifest_sha256": "ea57cae7b9a039f7927f3a44a535320db33195f28bd794a57529d497a8aa5b31",
+        "final_checkpoint_sha256": "c84dd26282d590d7c9aa091a99f7b694711c2c75a6336a8cbd421126184569d0",
+        "primary_summary_path": "runs/genesis-v0-formal/seed_11/A_next_token_only/evaluation/step_049152/evaluation_summary.json",
+        "primary_summary_sha256": "86cfa5946d449f95704aabe9c3baa698493014e9a0ce6757ce600d0271267002",
+        "run_id": "genesis-v0-formal-v1-A-seed11"
+      },
+      {
+        "evaluation_manifest_path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/evaluation/evaluation_manifest.json",
+        "evaluation_manifest_sha256": "a08a818a90ebbc135ec4a1eb5ba3a706451405a7e8be254e2a69e6858dc346d9",
+        "final_checkpoint_sha256": "94cea6110c968a42e58a581c3800abefd7e87e99a6e8dcb7e27c4780329a74cf",
+        "primary_summary_path": "runs/genesis-v0-formal/seed_11/B_verifier_grounded_semantic_orbit/evaluation/step_049152/evaluation_summary.json",
+        "primary_summary_sha256": "772d28368742db632a73d5c1b57aa7c86a05226e17128396956a537e3373c9bb",
+        "run_id": "genesis-v0-formal-v1-B-seed11"
+      },
+      {
+        "evaluation_manifest_path": "runs/genesis-v0-formal/seed_23/A_next_token_only/evaluation/evaluation_manifest.json",
+        "evaluation_manifest_sha256": "e958469be06e6d0ae9d3dbad5042fc502e35678b306b8a7da05155af9b86b7bd",
+        "final_checkpoint_sha256": "6e23328f256eb8eb208fe0c82c11b2ff599f0065412d9372dec5d9e8e1d248aa",
+        "primary_summary_path": "runs/genesis-v0-formal/seed_23/A_next_token_only/evaluation/step_049152/evaluation_summary.json",
+        "primary_summary_sha256": "68a1fa023a34f4baab461b1b7b07d0221f1927f2797764a433fa987a6171e4bf",
+        "run_id": "genesis-v0-formal-v1-A-seed23"
+      },
+      {
+        "evaluation_manifest_path": "runs/genesis-v0-formal/seed_23/B_verifier_grounded_semantic_orbit/evaluation/evaluation_manifest.json",
+        "evaluation_manifest_sha256": "6ac795e8f6919210a96f5e813d2689deff9d8af73ffc186aca3f2e8d30dfe7c3",
+        "final_checkpoint_sha256": "553e4ebfbfec3203462ca1499c7589f7873b79cd0463361ab7dcdaade6e3f2fe",
+        "primary_summary_path": "runs/genesis-v0-formal/seed_23/B_verifier_grounded_semantic_orbit/evaluation/step_049152/evaluation_summary.json",
+        "primary_summary_sha256": "1ca43e3c88f64c260014476e27b7109249813f471dd856a39a746e18f6bf3065",
+        "run_id": "genesis-v0-formal-v1-B-seed23"
+      },
+      {
+        "evaluation_manifest_path": "runs/genesis-v0-formal/seed_37/A_next_token_only/evaluation/evaluation_manifest.json",
+        "evaluation_manifest_sha256": "64364e51e3964ad7f55a7851972f79fdb014829e562d4a5b9e5278fe4625f265",
+        "final_checkpoint_sha256": "007d01e2703de3f6dec1f03f59b5c45318d69fccc6cd808bb1add31894d5e457",
+        "primary_summary_path": "runs/genesis-v0-formal/seed_37/A_next_token_only/evaluation/step_049152/evaluation_summary.json",
+        "primary_summary_sha256": "0b02dc9b5d7cc44eed4935f57bdc656f099bba2f6f7ce4e7700c26d912f2e571",
+        "run_id": "genesis-v0-formal-v1-A-seed37"
+      },
+      {
+        "evaluation_manifest_path": "runs/genesis-v0-formal/seed_37/B_verifier_grounded_semantic_orbit/evaluation/evaluation_manifest.json",
+        "evaluation_manifest_sha256": "517c8ad1c745a314cc96897f9ea37f2b08451e61ed1c8507e2d44a853b688f67",
+        "final_checkpoint_sha256": "8a7c5bbefdeaaf1edc69cce0ec8f94b4960f1ddba390e92349106f5dbaeca182",
+        "primary_summary_path": "runs/genesis-v0-formal/seed_37/B_verifier_grounded_semantic_orbit/evaluation/step_049152/evaluation_summary.json",
+        "primary_summary_sha256": "06b9747f1655a5988d7481833b2e3ff5047bc6c6ffdc2d2d6aed2d4de99fcfdc",
+        "run_id": "genesis-v0-formal-v1-B-seed37"
+      }
+    ],
+    "metrics": {
+      "b_minus_a_flip_rate": 0.017499999999999988,
+      "classification": "TS objective harm",
+      "paired_95pct_upper": 0.02791666666666667,
+      "primary_success": false
+    },
+    "outputs": [
+      {
+        "bytes": 6496,
+        "path": "artifacts/formal_results/primary_analysis.json",
+        "sha256": "47b7d4e0695354c50bc75ead0a631932a8b180f7dddabdea4d31898bd92cbb7c"
+      },
+      {
+        "bytes": 1332,
+        "path": "docs/GENESIS_V0_PRIMARY_RESULT.md",
+        "sha256": "ac52d6782eedbba75a3ccfd49368130e147764edfd08df04d3f751bdea20e616"
+      }
+    ],
+    "receipt_type": "genesis_v0_formal_primary_analysis",
+    "schema_version": "tslm.receipt.deterministic.v1",
+    "seed": 20260720
+  },
+  "observed": {
+    "dependencies": {
+      "executable": "/home/boggersthefish/ts-lm-genesis/.venv/bin/python",
+      "numpy": "2.5.1",
+      "python": "3.12.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0+cpu"
+    },
+    "git": {
+      "branch": "genesis-v0-objective-trial",
+      "commit": "ac303ba56e96f0058b077ace89c6db887222819d",
+      "dirty": true,
+      "origin": "https://github.com/BoggersTheFish/ts-lm-genesis.git",
+      "root": "/home/boggersthefish/ts-lm-genesis",
+      "status": [
+        "?? artifacts/formal_results/primary_analysis.json",
+        "?? docs/GENESIS_V0_PRIMARY_RESULT.md"
+      ],
+      "status_available": true
+    },
+    "machine": {
+      "cpu_count": 8,
+      "hostname_sha256_prefix": "165d218c8a790c01",
+      "machine": "x86_64",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "processor": "x86_64"
+    },
+    "timestamp_utc": "2026-07-22T16:08:38+00:00"
+  },
+  "receipt_id": "163b71102b6d29a3f42d1607807ef8eb3fd1278c52c7f17ea45c8d7c8b795e29",
+  "schema_version": "tslm.receipt.v1"
+}
